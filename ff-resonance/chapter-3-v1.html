@@ -23,7 +23,59 @@ ul{padding-left:20px;margin:6px 0}li{margin:3px 0}
 .stats{font-size:13px;color:var(--mute)}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line)}
 a{color:var(--acc)}
-</style></head><body><main>
+</style><!--gs-motion--><style>:root{--gm-fast:110ms;--gm-mid:220ms;--gm-slow:320ms;--gm-out:cubic-bezier(.2,.8,.2,1);
+ --gm-in:cubic-bezier(.4,0,1,1);--gm-spring:cubic-bezier(.3,1.45,.55,1);--gm-acc:var(--acc,var(--a1,#e0a))}
+/* rendering: skip work for what is off screen (size is remembered once seen) */
+section.chapter,section.topic,section.vids,.ffw section,main>section.sec{content-visibility:auto;contain-intrinsic-size:auto 1600px}
+.vgc{content-visibility:auto;contain-intrinsic-size:auto 220px}
+section:target,section:has(:target){content-visibility:visible}
+/* lazy images fade in once decoded */
+html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ html.gm img.gm-ld{animation:gm-fade var(--gm-slow) var(--gm-out)}
+ ::view-transition-old(root){animation:gm-out var(--gm-fast) var(--gm-in) both}
+ ::view-transition-new(root){animation:gm-rise var(--gm-slow) var(--gm-out) both}
+ /* a view opening (plain :target, so it works with JavaScript off) */
+ .view:target,.view:has(:target),main:not(:has(.view:target,.view :target)) #home{animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ /* first screen: hero and home cards settle in, at most a short stagger */
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(-n+8){animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(2){animation-delay:30ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(3){animation-delay:60ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(4){animation-delay:90ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(n+5){animation-delay:120ms}
+ /* press: compress fast, spring back on release */
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,summary,.quick a,[role=button]){transition:transform var(--gm-mid) var(--gm-spring),background-color var(--gm-mid) var(--gm-out),color var(--gm-mid) var(--gm-out),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,.quick a,[role=button]):active,:where(button,.act,.chip,.vgchip,.btn,[role=button]).gm-p{transform:scale(.95);transition-duration:var(--gm-fast);transition-timing-function:var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a):active{transform:scale(.985);transition:transform var(--gm-fast) var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a){transition:transform var(--gm-mid) var(--gm-spring),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ /* ticked boxes pop */
+ input[type=checkbox]:checked{animation:gm-pop var(--gm-mid) var(--gm-spring)}
+ /* a jumped-to row glows once */
+ :where(.step,.trow,.tcard,tr,li.vg,.cfi):target{animation:gm-glow 1.4s var(--gm-out) .15s backwards}
+ /* popups: dialogs and their backdrop */
+ dialog[open]:not(#peek){animation:gm-pop-in var(--gm-mid) var(--gm-out)}
+ dialog[open]::backdrop{animation:gm-fade var(--gm-mid) var(--gm-out)}
+ #results:not([hidden]){animation:gm-drop var(--gm-mid) var(--gm-out)}
+}
+/* disclosures open by height (browsers that can animate to auto) */
+@supports (interpolate-size:allow-keywords){
+ @media (prefers-reduced-motion:no-preference){
+  :root{interpolate-size:allow-keywords}
+  details::details-content{block-size:0;overflow-y:clip;opacity:0;transition:block-size var(--gm-mid) var(--gm-out),opacity var(--gm-mid) var(--gm-out),content-visibility var(--gm-mid) allow-discrete}
+  details[open]::details-content{block-size:auto;opacity:1}
+ }
+}
+@media (prefers-reduced-motion:reduce){
+ .view:target,.view:has(:target){animation:gm-fade 120ms linear backwards}
+}
+@keyframes gm-rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes gm-out{to{opacity:0}}
+@keyframes gm-fade{from{opacity:0}}
+@keyframes gm-drop{from{opacity:0;transform:translateY(-6px)}}
+@keyframes gm-pop-in{from{opacity:0;transform:translateY(8px) scale(.97)}}
+@keyframes gm-pop{0%{transform:scale(.8)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes gm-glow{0%{box-shadow:0 0 0 3px color-mix(in oklab,var(--gm-acc) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}</style><!--/gs-motion--></head><body><main>
 <h1>Final Fantasy Resonance: Chapter 3, “Wardens of the Aquapolis”</h1>
 <p class="sub">Olderion, the Continent of Water · 4 story bosses · 15 Tablet Shards · ends heading for Zoldaad</p>
 
@@ -313,4 +365,23 @@ p.addEventListener('click',function(e){var x=e.target.closest('button');if(!x)re
   .catch(function(){cm.className='gsc-con gsc-bad';cm.textContent='Cannot reach '+server()+'. Is the server running?'});return}});
 paintStatus();
 })();
-</script><!--/gs-chat--></body></html>
+</script><!--/gs-chat--><!--gs-motion--><script>(function(){var d=document,r=d.documentElement;r.classList.add('gm');
+function ld(i){i.classList.add('gm-ld')}
+function sweep(root){var im=(root||d).querySelectorAll('img');for(var k=0;k<im.length;k++){var i=im[k];
+ if(!i.hasAttribute('loading'))i.setAttribute('loading','lazy');if(!i.hasAttribute('decoding'))i.setAttribute('decoding','async');
+ if(i.complete)ld(i)}
+ var fr=(root||d).querySelectorAll('iframe:not([loading])');for(k=0;k<fr.length;k++)fr[k].setAttribute('loading','lazy')}
+d.addEventListener('load',function(e){if(e.target.tagName==='IMG')ld(e.target)},true);
+d.addEventListener('error',function(e){if(e.target.tagName==='IMG')ld(e.target)},true);
+/* views the guide inflates later bring new images: watch for them, cheaply */
+if('MutationObserver' in window){new MutationObserver(function(ms){for(var k=0;k<ms.length;k++){var a=ms[k].addedNodes;
+ for(var j=0;j<a.length;j++){var n=a[j];if(n.nodeType!==1)continue;if(n.tagName==='IMG'){if(n.complete)ld(n)}else if(n.querySelector&&n.querySelector('img,iframe'))sweep(n)}}})
+ .observe(d.body||r,{childList:true,subtree:true})}
+/* quick taps still show the press for a moment */
+d.addEventListener('pointerdown',function(e){var b=e.target.closest&&e.target.closest('button,.act,.chip,.vgchip,.btn,[role=button]');if(!b)return;
+ b.classList.add('gm-p');var t0=Date.now();function up(){setTimeout(function(){b.classList.remove('gm-p')},Math.max(0,90-(Date.now()-t0)))}
+ d.addEventListener('pointerup',up,{once:true});d.addEventListener('pointercancel',up,{once:true})},{passive:true});
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',function(){sweep()});else sweep();
+/* the safety net: never leave an image invisible */
+setTimeout(function(){var im=d.querySelectorAll('img:not(.gm-ld)');for(var k=0;k<im.length;k++)if(im[k].complete)ld(im[k])},4000);
+})();</script><!--/gs-motion--></body></html>
