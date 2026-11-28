@@ -163,7 +163,11 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 @keyframes gm-drop{from{opacity:0;transform:translateY(-6px)}}
 @keyframes gm-pop-in{from{opacity:0;transform:translateY(8px) scale(.97)}}
 @keyframes gm-pop{0%{transform:scale(.8)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
-@keyframes gm-glow{0%{box-shadow:0 0 0 3px color-mix(in oklab,var(--gm-acc) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}</style><!--/gs-motion--></head><body>
+@keyframes gm-glow{0%{box-shadow:0 0 0 3px color-mix(in oklab,var(--gm-acc) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}@media (prefers-reduced-motion:no-preference){
+ .leaflet-popup-content-wrapper,.leaflet-popup-tip-container{animation:gm-pop-in var(--gm-mid) var(--gm-out);transform-origin:50% 100%}
+ .leaflet-control-layers-expanded .leaflet-control-layers-list{animation:gm-drop var(--gm-mid) var(--gm-out)}
+ .leaflet-tooltip{animation:gm-fade var(--gm-fast) var(--gm-out)}
+}</style><!--/gs-motion--></head><body>
 <div id="map" aria-label="Interactive map"></div>
 <nav class="gnav" aria-label="Guide pages"><a id="gn-home" href="#">Guide home</a><a id="gn-maps" href="#">Guide maps</a><a id="gn-wt" href="#">Walkthrough</a><span>Map</span></nav>
 <aside class="side" aria-label="Map layers"><div class="sh"><h1>GTA 6 Map</h1><div class="sub">Interactive map</div>
@@ -234,6 +238,11 @@ var TZ=[0,0,0,0],FORCE='',FLAY='';(function(){var a=map.getMinZoom(),b=map.getMa
 function tierZ(m){if(m._pid===FORCE||m._gid===FLAY)return -1;var t=m._t||1,u=t<2&&m._u&&byId[m._u];
  return u&&map.hasLayer(layers[u._gid].lg)?TZ[2]:TZ[t]}
 function tierHid(m,z){return z<tierZ(m)}
+// Pins of a tier fade in when a zoom change brings them on screen (instead of popping in); off with reduced motion.
+var FA={},RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,PZ=map.getZoom();
+function fa(m){var v=FA[tierZ(m)];return v===undefined?1:v}
+map.on('zoomend',function(){var z=map.getZoom(),was=PZ;PZ=z;if(RM)return;[TZ[2],TZ[3]].forEach(function(t){if(was<t&&z>=t){var t0=performance.now();FA[t]=0;
+ (function step(){var k=Math.min(1,(performance.now()-t0)/280);FA[t]=1-Math.pow(1-k,3);RDR();if(k<1)requestAnimationFrame(step);else delete FA[t]})()}})});
 // Text labels for districts and landmarks, styled like the in-game map: white type with a dark outline (no plate) that grows
 // with zoom; water and nature names are thin and pale blue; overlapping labels are skipped per frame.
 var OCC={};(function(){var od=rend._draw;rend._draw=function(){OCC={};return od.apply(this,arguments)}})();
@@ -245,7 +254,7 @@ var Lab=L.CircleMarker.extend({_hid:function(){if(!this._map)return true;var z=t
   ctx.font=(o.w?'500 ':o.sm?'700 ':'800 ')+fs+'px '+LFONT;var ls=0;if(o.w&&'letterSpacing' in ctx){ls=+(fs*.05).toFixed(1);ctx.letterSpacing=ls+'px'}var w=ctx.measureText(t).width-ls,h=fs+6,x0=p.x-w/2-3.5,y0=p.y-h/2;
   var c0=Math.floor(x0/24),c1=Math.floor((x0+w+7)/24),r0=Math.floor(y0/16),r1=Math.floor((y0+h)/16),i,j;
   if(!fz)for(i=c0;i<=c1;i++)for(j=r0;j<=r1;j++)if(OCC[i+','+j])return;for(i=c0;i<=c1;i++)for(j=r0;j<=r1;j++)OCC[i+','+j]=1;
-  this._box=[x0,y0,w+7,h];ctx.globalAlpha=o.opacity*(HD?1:.94);ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';if(!o.w){ctx.lineWidth=Math.max(2.6,fs*.3);ctx.strokeStyle='rgba(27,34,66,.92)';ctx.strokeText(t,p.x+ls/2,p.y+.5)}
+  this._box=[x0,y0,w+7,h];ctx.globalAlpha=o.opacity*(HD?1:.94)*fa(this);ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';if(!o.w){ctx.lineWidth=Math.max(2.6,fs*.3);ctx.strokeStyle='rgba(27,34,66,.92)';ctx.strokeText(t,p.x+ls/2,p.y+.5)}
   ctx.fillStyle=o.ink;if(o.w){ctx.shadowColor='rgba(8,14,40,.9)';ctx.shadowBlur=4}ctx.fillText(t,p.x+ls/2,p.y+.5);ctx.shadowBlur=0;
   if('letterSpacing' in ctx)ctx.letterSpacing='0px';ctx.globalAlpha=1},
  _containsPoint:function(pt){var b=this._box;return !!b&&pt.x>=b[0]&&pt.x<=b[0]+b[2]&&pt.y>=b[1]&&pt.y<=b[1]+b[3]}});
@@ -253,7 +262,7 @@ function lab(ll,text,ink,op,dup,sm,w){return new Lab(ll,{renderer:rend,radius:9,
 var Blip=L.CircleMarker.extend({_hid:function(){return !!this._map&&tierHid(this,this._map.getZoom())},
  _updateBounds:function(){var p=this._point;this._pxBounds=new L.Bounds(p.subtract([16,32]),p.add([16,4]))},
  _updatePath:function(){var r=this._renderer;if(!r._drawing||this._empty()||this._hid())return;var p=this._point,s=pinSize(this._map.getZoom()),ctx=r._ctx;
- var sp=this.options.spr;if(HD){var a=sp._a;sp=sprite(a[0],a[1],a[2],HD+1)}ctx.globalAlpha=this.options.opacity;ctx.drawImage(sp,p.x-s/2,p.y-s*1.25,s,s*1.25);ctx.globalAlpha=1},
+ var sp=this.options.spr;if(HD){var a=sp._a;sp=sprite(a[0],a[1],a[2],HD+1)}ctx.globalAlpha=this.options.opacity*fa(this);ctx.drawImage(sp,p.x-s/2,p.y-s*1.25,s,s*1.25);ctx.globalAlpha=1},
  _containsPoint:function(pt){if(this._hid())return false;var s=pinSize(this._map.getZoom()),c=this._point;return Math.abs(pt.x-c.x)<=s*.55&&pt.y<=c.y+2&&pt.y>=c.y-s*1.3}});
 function blip(ll,spr,op){return new Blip(ll,{renderer:rend,radius:9,spr:spr,opacity:op||1,stroke:true,fill:true})}
 var POP={maxWidth:320,offset:[0,-20]};
