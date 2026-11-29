@@ -192,6 +192,9 @@ background:var(--surface);padding:var(--s4) var(--s5);margin-top:var(--s6)}
 .step:target,.trow:target,.vlist li:target{border-color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.prog i{transition:none}}
 @media print{.bar,.toc,.side .box:not(.end){display:none}.wrap{display:block}}
+.pfigs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.pfigs figure{margin:0;width:min(240px,48%)}
+.pfigs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line,#333);display:block;background:#0004}
+.pfigs figcaption{font-size:12px;opacity:.75;margin-top:3px}
 
 .resume{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--s3);max-width:680px;margin-top:var(--s4)}
 @media(max-width:640px){.resume{grid-template-columns:minmax(0,1fr)}}
