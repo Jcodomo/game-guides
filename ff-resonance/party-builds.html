@@ -163,18 +163,21 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 .gm-res button{border:0;background:none;color:inherit;font-size:18px;line-height:1;cursor:pointer;padding:2px 6px;border-radius:6px}
 @media (prefers-reduced-motion:no-preference){.gm-res{animation:gm-res-in .22s cubic-bezier(.2,.7,.2,1)}
  .gm-res.gm-res-out{opacity:0;transition:opacity .3s}@keyframes gm-res-in{from{opacity:0;transform:translate(-50%,-8px)}}}
-@media print{.gm-res{display:none}}</style><!--/gs-motion--></head><body class="p-guide"><main>
+@media print{.gm-res{display:none}}.qf{position:fixed;top:62px;left:50%;transform:translateX(-50%);z-index:900;display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(10,10,14,.88);border:1px solid #2a2a34;backdrop-filter:blur(8px);font:600 13px system-ui,sans-serif}
+.qf button{border:0;background:none;color:#b9bdd0;padding:6px 12px;border-radius:99px;cursor:pointer;font:inherit;white-space:nowrap}.qf button[aria-pressed=true]{background:#ff5fa8;color:#0b0b10}
+@media(max-width:600px){.qf{top:auto;bottom:74px;font-size:12px}.qf button{padding:6px 9px}}
+html[data-qf=main] [data-qk]:not([data-qk=main]),html[data-qf=sub] [data-qk=side],html[data-qf=side] [data-qk]:not([data-qk=side]){display:none!important}</style><!--/gs-motion--></head><body class="p-guide"><main>
 
 <header class="mast">
   <p class="kicker">Final Fantasy Resonance · Build guide for your party · researched in 5 passes</p>
   <h1>Rain, Lasswell, Fina, Nichol + Jake</h1>
   <p class="lede">Almost every build guide and video agrees your four main characters are the best story party. Rain <b>tanks</b>, Lasswell <b>staggers</b>, Fina <b>heals</b> and Nichol <b>buffs</b>, and none of their jobs overlap. This page covers which Visions to equip and level, what to buy and equip, how to open each fight, and when to bring in Jake.</p>
   <div class="party">
-    <button class="pm" data-go="rain"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-01-art.B64cLvHa_Z1qAk4.webp" alt=""><b>Rain</b><span class="role tank">Tank</span></button>
-    <button class="pm" data-go="lass"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-02-art.IB3GAug3_1KUyKc.webp" alt=""><b>Lasswell</b><span class="role break">Stagger</span></button>
-    <button class="pm" data-go="fina"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-03-art.CYPnWIIt_ZTYYS9.webp" alt=""><b>Fina</b><span class="role heal">Healer</span></button>
-    <button class="pm" data-go="nichol"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-07-art.DNeUf-y7_ZgFrvV.webp" alt=""><b>Nichol</b><span class="role buff">Support</span></button>
-    <button class="pm alt" data-go="jake"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-08-art.VDEsfiAF_2obTeI.webp" alt=""><b>Jake</b><span class="role dps">Sub · DPS</span></button>
+    <button class="pm" data-go="rain">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-01-art.B64cLvHa_Z1qAk4.webp" alt=""><b>Rain</b><span class="role tank">Tank</span></button>
+    <button class="pm" data-go="lass">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-02-art.IB3GAug3_1KUyKc.webp" alt=""><b>Lasswell</b><span class="role break">Stagger</span></button>
+    <button class="pm" data-go="fina">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-03-art.CYPnWIIt_ZTYYS9.webp" alt=""><b>Fina</b><span class="role heal">Healer</span></button>
+    <button class="pm" data-go="nichol">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-07-art.DNeUf-y7_ZgFrvV.webp" alt=""><b>Nichol</b><span class="role buff">Support</span></button>
+    <button class="pm alt" data-go="jake">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-08-art.VDEsfiAF_2obTeI.webp" alt=""><b>Jake</b><span class="role dps">Sub · DPS</span></button>
   </div>
   <div class="pathbar">
     <span class="lbl">Build path:</span>
@@ -255,14 +258,14 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 <section class="panel" id="rain">
   <h2>Rain: cover tank</h2>
   <div class="sheet">
-    <div class="portrait"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-01-art.B64cLvHa_Z1qAk4.webp" alt="Rain">
+    <div class="portrait">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-01-art.B64cLvHa_Z1qAk4.webp" alt="Rain">
       <div><div class="job"><span class="mut">His one job</span><b>Take every hit so nobody else does</b></div>
       <div class="stats"><div><b>200</b>HP</div><div><b>35</b>MP</div><div><b>35</b>Str</div><div><b>28</b>Sta</div></div>
       <p class="sm mut">Greatsword · Heavy/Light armor · Fire · most HP in the party</p></div></div>
     <div class="stack">
-      <div class="vis main only-guide"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-01.DC4EjoA1_14U11J.webp" alt=""><div><span class="tag">EQUIP · Sentinel · Ch 1, Sanctum NW of Kol</span><h3>Warrior of Light</h3>
+      <div class="vis main only-guide">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-01.DC4EjoA1_14U11J.webp" alt=""><div><span class="tag">EQUIP · Sentinel · Ch 1, Sanctum NW of Kol</span><h3>Warrior of Light</h3>
         <p class="sm">Physical Def +20% and Stagger +30%. <b>Vanguard Glaive</b> also Provokes. Thunder/Stone Blade hit <span class="el bolt">Lightning</span> and <span class="el earth">Earth</span> weaknesses. 1★ Protectga · 2★ Regen, Resist Dark · 3★ <b>Curaga, Dark Immunity</b>. Use it against Dark enemies: WoL is immune and his counters add Light damage.</p></div></div>
-      <div class="vis main only-akimbo"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-02.BAMf2vDw_1i3Roe.webp" alt=""><div><span class="tag">EQUIP · Breaker · Ch 3, Sanctum NW of the Olderion beach</span><h3>Firion</h3>
+      <div class="vis main only-akimbo">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-02.BAMf2vDw_1i3Roe.webp" alt=""><div><span class="tag">EQUIP · Breaker · Ch 3, Sanctum NW of the Olderion beach</span><h3>Firion</h3>
         <p class="sm"><b>Fulminating Strike</b> gives Rain a temporary stagger boost. Bladeblitz (MR 3) is a free-MP group attack. At <b>MR 9, Arms Akimbo</b> lets him use Multi-Cover and attack in the same turn, and since Firion is equipped it costs no AP. Watch out: a Light attack can give his physical hits a Light imbue, which heals enemies that absorb Light.</p></div></div>
       <div class="vis"><div class="ph"></div><div><span class="tag">ENDGAME TANK · Ch 5 quest "O General! My General!"</span><h3>Wilhelm</h3>
         <p class="sm">His kit includes <b>Supreme Defense</b> (−80%) and <b>Unmoving Bulwark</b> (−25% physical damage when he hasn't hit an enemy that round). <b>Guard</b> (MR 5) cuts damage taken by 75% until his next turn. Late-game combo: <b>Multi-Cover → Guard → Arms Akimbo</b> makes the unkillable tank (GamerFuzion, Jay Dunna).</p></div></div>
@@ -291,16 +294,16 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 <section class="panel" id="lass">
   <h2>Lasswell: stagger breaker</h2>
   <div class="sheet">
-    <div class="portrait"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-02-art.IB3GAug3_1KUyKc.webp" alt="Lasswell">
+    <div class="portrait">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-02-art.IB3GAug3_1KUyKc.webp" alt="Lasswell">
       <div><div class="job"><span class="mut">His one job</span><b>Break the stagger bar fast</b></div>
       <div class="stats"><div><b>170</b>HP</div><div><b>40</b>MP</div><div><b>28</b>Str</div><div><b>11</b>Spd</div></div>
       <p class="sm mut">Katana · Heavy/Light armor · Ice · fastest in the party</p></div></div>
     <div class="stack">
-      <div class="vis only-guide"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-07.SATQ5QpA_7yVHI.webp" alt=""><div><span class="tag">EARLY · Breaker · Ch 1, Sanctum SW of the Cavern of Swords</span><h3>Cloud</h3>
+      <div class="vis only-guide">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-07.SATQ5QpA_7yVHI.webp" alt=""><div><span class="tag">EARLY · Breaker · Ch 1, Sanctum SW of the Cavern of Swords</span><h3>Cloud</h3>
         <p class="sm">Crit +10%, <b>Braver</b> (1★), <b>Cross-Slash</b> (2★, big stagger), <span class="el bolt">Thunder</span>/<span class="el water">Water</span> Surge. Train him to <b>MR 7</b> for <b>Critical Stagger</b> (+40% stagger on crits), then keep it equipped after you switch.</p></div></div>
-      <div class="vis main only-guide"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-02.BAMf2vDw_1i3Roe.webp" alt=""><div><span class="tag">EQUIP NOW · Breaker · Ch 3</span><h3>Firion</h3>
+      <div class="vis main only-guide">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-02.BAMf2vDw_1i3Roe.webp" alt=""><div><span class="tag">EQUIP NOW · Breaker · Ch 3</span><h3>Firion</h3>
         <p class="sm">Stagger +30%. <b>Fulminating Strike</b> gives +50% stagger power for 3 turns. <span class="el wind">Aero</span>/<span class="el bolt">Thunder</span> Knife, plus Light. <b>Aero Knife is physical Wind</b>, exactly what you need for Tellus in Chapter 5. MR 9 gives <b>Arms Akimbo</b>. KeenGamer's #1 pick.</p></div></div>
-      <div class="vis main only-akimbo"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-08.Bffx0gsy_17Qk7c.webp" alt=""><div><span class="tag">EQUIP · Commando · Ch 3, NE Olderion</span><h3>Squall</h3>
+      <div class="vis main only-akimbo">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-08.Bffx0gsy_17Qk7c.webp" alt=""><div><span class="tag">EQUIP · Commando · Ch 3, NE Olderion</span><h3>Squall</h3>
         <p class="sm">Improvement (MR 1) and <b>Trigger</b> (MR 5): +30% damage and stagger on standard attacks and battle skills. <b>Gut Rip</b> (MR 3). At MR 9, <b>Double Action</b> is free while Squall is equipped. 1★ adds <b>Deprotect</b> for longer fights. Pair with Bladeblitz (free MP), and later Mug (Zidane MR 5) for 0-MP turns.</p></div></div>
       <div class="vis"><div class="ph"></div><div><span class="tag">ENDGAME · Ch 5, Sanctum north of Mysidia</span><h3>Bartz</h3>
         <p class="sm"><b>Spellblade Mastery</b> halves Spellblade MP costs. Wind, Lightning and Stone Spellblades get +30% stagger at full HP. <b>Dual Spellblade</b> (Mastery) casts each Spellblade twice. games.gg rates him SSS. Jay Dunna's endgame Lasswell uses him.</p></div></div>
@@ -329,7 +332,7 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 <section class="panel" id="fina">
   <h2>Fina: healer</h2>
   <div class="sheet">
-    <div class="portrait"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-03-art.CYPnWIIt_ZTYYS9.webp" alt="Fina">
+    <div class="portrait">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-03-art.CYPnWIIt_ZTYYS9.webp" alt="Fina">
       <div><div class="job"><span class="mut">Her one job</span><b>Nobody stays down</b></div>
       <div class="stats"><div><b>160</b>HP</div><div><b>65</b>MP</div><div><b>35</b>Spr</div><div><b>8</b>Spd</div></div>
       <p class="sm mut">Bow · Robe/Light armor · Light · Spirit and Sanctity power her heals</p></div></div>
@@ -363,7 +366,7 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 <section class="panel" id="nichol">
   <h2>Nichol: synergist</h2>
   <div class="sheet">
-    <div class="portrait"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-07-art.DNeUf-y7_ZgFrvV.webp" alt="Nichol">
+    <div class="portrait">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-07-art.DNeUf-y7_ZgFrvV.webp" alt="Nichol">
       <div><div class="job"><span class="mut">His one job</span><b>Make the other three stronger</b></div>
       <div class="stats"><div><b>170</b>HP</div><div><b>55</b>MP</div><div><b>30</b>Mag</div><div><b>10</b>Spd</div></div>
       <p class="sm mut">Grimoire · Robe/Light armor · Water · the game's only Synergist</p></div></div>
@@ -403,14 +406,14 @@ html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
 <section class="panel" id="jake">
   <h2>Jake: Luck-based physical attacker (sub)</h2>
   <div class="sheet">
-    <div class="portrait"><img decoding="async" src="https://ffresonanceguide.com/_astro/character-08-art.VDEsfiAF_2obTeI.webp" alt="Jake">
+    <div class="portrait">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/character-08-art.VDEsfiAF_2obTeI.webp" alt="Jake">
       <div><div class="job"><span class="mut">His one job</span><b>Build Luck, then cash it in on the weakness</b></div>
       <div class="stats"><div><b>190</b>HP</div><div><b>36</b>MP</div><div><b>30</b>Str</div><div><b>7</b>Spd</div></div>
       <p class="sm mut">Gun · Light/Heavy armor · Wind &amp; Lightning · joins Ch 4</p></div></div>
     <div class="stack">
       <div class="vis main"><div class="ph"></div><div><span class="tag">OPTION A · Breaker · Ch 5 quest "Forger of Wills", Dilmagia</span><h3>Aileen</h3>
         <p class="sm">KeenGamer and Gaming ProMax's pick. Stagger +30%. <span class="el ice">Ice</span>/<span class="el earth">Earth</span> Surge gives him four elements total. <b>Crust Driver</b> Deprotects staggered enemies. Protect and Shell. Her Mastery (LB Charge Opener, Observe &amp; Charge LB) also feeds Nichol and Rain's builds.</p></div></div>
-      <div class="vis"><img decoding="async" src="https://ffresonanceguide.com/_astro/vision-08.Bffx0gsy_17Qk7c.webp" alt=""><div><span class="tag">OPTION B · Commando · Ch 3</span><h3>Squall</h3>
+      <div class="vis">< loading="lazy" decoding="async" decoding="async" src="https://ffresonanceguide.com/_astro/vision-08.Bffx0gsy_17Qk7c.webp" alt=""><div><span class="tag">OPTION B · Commando · Ch 3</span><h3>Squall</h3>
         <p class="sm">AllThingsHow and ffresonanceguide's pick. <b>Physical Attack +30%</b>, Fire/Water magic, <b>Fated Circle</b> (2★). MR 9 gives <b>Double Action</b>. Better if Jake is going to be a long-term damage dealer.</p></div></div>
       <p class="sm mut">Endgame alternatives: <b>Sephiroth</b> (crit; Whirlpool Hollow fight) or <b>Cecil</b> (games.gg).</p>
       <h4>The Luck system (from Gaming ProMax and KeenGamer)</h4>
@@ -953,4 +956,8 @@ function start(){var s=get(K),h=location.hash,fresh=!h||h==='#'||h==='#home',rec
  setTimeout(function(){ready=true},1700)}
 var moved=false;['wheel','touchmove','keydown'].forEach(function(e){addEventListener(e,function(){moved=true},{once:true,passive:true})});
 if(d.readyState==='complete')start();else addEventListener('load',start);
-})();</script><!--/gs-motion--></body></html>
+})();/*gs-qf*/(function(){var d=document;if(!d.querySelector('[data-qk]')||d.querySelector('.qf'))return;var r=d.documentElement,
+o=[['all','All'],['main','Main story'],['sub','Main + sub'],['side','Side']],n=d.createElement('div');n.className='qf';n.setAttribute('role','group');n.setAttribute('aria-label','Show missions');
+function set(v){r.setAttribute('data-qf',v);[].forEach.call(n.children,function(b){b.setAttribute('aria-pressed',b.value===v)});try{localStorage.setItem('gs-qf',v)}catch(e){}}
+o.forEach(function(x){var b=d.createElement('button');b.type='button';b.value=x[0];b.textContent=x[1];b.onclick=function(){set(x[0])};n.appendChild(b)});
+d.body.appendChild(n);var v='all';try{v=localStorage.getItem('gs-qf')||'all'}catch(e){}set(v)})();</script><!--/gs-motion--></body></html>
