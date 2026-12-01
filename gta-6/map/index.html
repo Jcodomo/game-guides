@@ -23,7 +23,7 @@
 @keyframes cc-in{from{opacity:0;transform:translateY(4px)}}
 @media(prefers-reduced-motion:reduce){.ccard{animation:none}}
 :root{--bg:#000;--panel:#000;--panel2:#0c0c10;--fg:#e4e4ea;--gold:#cfcfd8;--pink:#ff5fa8;--cyan:#38c6f4;--sun:#ffb347;--mut:#8b8b98;--line:#1d1d24;--edge:#34343e;--a1:#ff5fa8;--a2:#38c6f4;
- --round:"Arial Rounded MT Bold","Nunito","Varela Round","Segoe UI",system-ui,sans-serif;--cond:"GT Vice City Sans","GT Vice City",'Inter Tight',"Arial Narrow","Roboto Condensed",sans-serif;--disp:"Pricedown","Pricedown Bl","GT Vice City Sans",'Inter Tight',"Arial Narrow",sans-serif}
+ --round:"Arial Rounded MT Bold","Nunito","Varela Round","Segoe UI",system-ui,sans-serif;--cond:"GT Vice City Sans","GT Vice City","Inter Tight","Arial Narrow","Roboto Condensed",sans-serif;--disp:"Pricedown","Pricedown Bl","GT Vice City Sans","Inter Tight","Arial Narrow",sans-serif}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:#000;color:var(--gold);font:300 15px/1.4 var(--cond)}
 #map{position:absolute;inset:0;background:#2a8bb0}
 html.oled,html.oled body{background:#000}html.oled #map{background:#000}html.oled .leaflet-tile-pane{filter:brightness(.62) contrast(1.15) saturate(.85)}
@@ -249,7 +249,7 @@ function sprite(ic,col,num,sc){sc=sc||1;var k=ic+'|'+col+'|'+(num||'')+'|'+sc;if
  var r=8.5;x.beginPath();x.moveTo(3+r,2.5);x.lineTo(29-r,2.5);x.quadraticCurveTo(29,2.5,29,2.5+r);x.lineTo(29,28.5-r);x.quadraticCurveTo(29,28.5,29-r,28.5);x.lineTo(20.5,28.5);x.lineTo(16,38.5);x.lineTo(11.5,28.5);x.lineTo(3+r,28.5);x.quadraticCurveTo(3,28.5,3,28.5-r);x.lineTo(3,2.5+r);x.quadraticCurveTo(3,2.5,3+r,2.5);x.closePath();
  x.fillStyle=col;x.fill();x.lineWidth=1.7;x.lineJoin='round';x.strokeStyle='rgba(24,26,48,.88)';x.stroke();
  var ink=lum(col)>.5?'#23243a':'#ffffff';x.shadowColor=ink==='#ffffff'?'rgba(0,0,0,.55)':'transparent';x.shadowBlur=2;
- if(num){x.fillStyle=ink;x.font='700 16px "GT Vice City Sans",'Inter Tight',"Arial Narrow",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(String(num),16,16.5)}
+ if(num){x.fillStyle=ink;x.font='700 16px "GT Vice City Sans","Inter Tight","Arial Narrow",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(String(num),16,16.5)}
  else{x.save();x.translate(6.4,5.9);x.scale(.8,.8);x.fillStyle=ink;x.fill(new Path2D(D.icons[ic]||D.icons.dot),'evenodd');x.restore()}
  return SPR[k]=c}
 function pinSize(z){return z<1?12:z<1.5?14:z<2.5?17:z<3.5?20:23}
