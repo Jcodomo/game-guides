@@ -7,8 +7,8 @@
 --k-finale:oklch(50% 0.15 300);--k-money:oklch(55% 0.13 150);--k-loot:oklch(58% 0.13 95);--k-choice:oklch(55% 0.14 320);
 --k-setup:oklch(55% 0.06 230);--k-optional:oklch(65% 0.02 230);
 --r1:6px;--r2:12px;--r3:18px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
---display:"Anton",Georgia,serif;--sign:"Anton","Arial Narrow",sans-serif;
---body:"Inter Tight",Verdana,sans-serif;--t-sm:14px;--t-base:16px;--t-md:19px;--t-lg:24px;--t-xl:clamp(34px,6vw,56px);
+--display:"Marcellus",Georgia,serif;--sign:"Big Shoulders Display","Arial Narrow",sans-serif;
+--body:"Atkinson Hyperlegible",Verdana,sans-serif;--t-sm:14px;--t-base:16px;--t-md:19px;--t-lg:24px;--t-xl:clamp(34px,6vw,56px);
 --ease:cubic-bezier(.2,.7,.2,1);--d-fast:120ms;--d-base:200ms;
 --ui-focus-color:var(--accent)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:oklch(17% 0.015 230);--surface:oklch(21% 0.016 230);
@@ -215,8 +215,8 @@ background:var(--surface);padding:var(--s4) var(--s5);margin-top:var(--s6)}
 --border:#2a1d3a;--border-strong:#ff3d8b80;--fg:#eee8f6;--muted:#a99cbc;
 --brand:#27d3c3;--accent:#ff3d8b;--hit:#ff5fa833;--gone:oklch(75% 0.16 20);--risk:oklch(85% 0.13 80);
 --night:#000;--night-2:#000;--sun-a:#ffb347;--sun-b:#ff5fa8;
---display:"Anton","Pricedown","Anton",Impact,sans-serif;--body:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
---sign:"Anton","Arial Narrow",sans-serif}
+--display:"Anton","Pricedown","Big Shoulders Display",Impact,sans-serif;--body:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+--sign:"GT Vice City Sans","GT Vice City","Big Shoulders Display","Arial Narrow",sans-serif}
 [data-game="gta"] h1,[data-game="gta"] h2,[data-game="gta"] h3{font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1.02}
 [data-game="gta"] h4{font-family:var(--body);font-weight:600;text-transform:none}
 [data-game="gta"] body{background:radial-gradient(1200px 600px at 80% -10%,#3a1450 0%,transparent 60%),var(--bg);background-attachment:fixed}
@@ -727,9 +727,6 @@ html[data-qf=main] [data-qk]:not([data-qk=main]),html[data-qf=sub] [data-qk=side
 @media (max-width:1180px){#gs-pend{top:auto;right:auto;left:14px;bottom:86px;width:min(300px,calc(100vw - 28px));max-height:50vh}#gs-pend:not(.open) .pn-body{display:none}}
 @media (prefers-reduced-motion:no-preference){#gs-pend{animation:gm-rise .32s cubic-bezier(.2,.8,.2,1) backwards}}
 @media print{#gs-pend{display:none}}
-/*gs-tocq*/.toc-q{margin:0 0 4px 10px}.toc-q summary{cursor:pointer;padding:3px 10px;font-size:13px;color:var(--muted)}.toc-q a{font-size:13px;padding:3px 10px}
-/*gs-fonts*/html:root,html[data-game],html[data-game][data-theme]{--display:'Anton','Impact','Arial Narrow',sans-serif;--sign:'Anton','Impact','Arial Narrow',sans-serif;--cond:'Inter Tight',system-ui,sans-serif;--body:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace}body{font-family:var(--body)}h1,h2,.mast h1{font-family:var(--display);font-weight:400;letter-spacing:.01em}.num,.facts b,.stat span,time,code,kbd{font-family:var(--mono);font-variant-numeric:tabular-nums}
-/*gs-oneview*/main:has(>section:target,>section :target)>section:not(:target):not(:has(:target)),main:has(>section:target,>section :target)>#maps,body:has(main>section:target,main>section :target) #home{display:none}main:not(:has(>section:target,>section :target))>section{display:none}
 .qp{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding:24px 16px 64px}
 .qp-nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;font-size:15px}
 .qp-nav>p{margin:0 0 8px;color:var(--muted);font-size:13px}
