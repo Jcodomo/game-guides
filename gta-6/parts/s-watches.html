@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en" data-base="../" data-game="gta"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Part · GTA 6 Walkthrough: missables, secret items and every chapter</title><meta name="description" content="Fan-made GTA 6 walkthrough: all five chapters in order, per-chapter missables and secret items, choices, unique weapons, topic pages, video guides and a companion map."><meta name="color-scheme" content="light dark"><meta property="og:title" content="GTA 6 Walkthrough: missables, secret items and every chapter"><meta property="og:description" content="Fan-made GTA 6 walkthrough: all five chapters in order, per-chapter missables and secret items, choices, unique weapons, topic pages, video guides and a companion map."><meta property="og:type" content="website"><meta property="og:url" content="https://jcodomo.github.io/game-guides/gta-6/"><meta property="og:image" content="https://jcodomo.github.io/game-guides/gta-6/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>
+:root{--bg:oklch(97.5% 0.006 220);--surface:oklch(99.5% 0.003 220);--surface-2:oklch(95% 0.01 220);--fg:oklch(24% 0.03 230);
+--muted:oklch(46% 0.02 230);--border:oklch(88% 0.012 225);--border-strong:oklch(70% 0.02 225);--brand:oklch(42% 0.07 210);
+--accent:oklch(70% 0.14 75);--hit:oklch(88% 0.09 85);--gta:oklch(62% 0.21 355);--gta-2:oklch(74% 0.16 55);--ff:oklch(36% 0.06 215);
+--gone:oklch(52% 0.19 25);--risk:oklch(55% 0.13 70);
+--k-story:oklch(55% 0.12 250);--k-missable:oklch(55% 0.19 25);--k-time:oklch(62% 0.15 60);--k-ponr:oklch(45% 0.17 15);
+--k-finale:oklch(50% 0.15 300);--k-money:oklch(55% 0.13 150);--k-loot:oklch(58% 0.13 95);--k-choice:oklch(55% 0.14 320);
+--k-setup:oklch(55% 0.06 230);--k-optional:oklch(65% 0.02 230);
+--r1:6px;--r2:12px;--r3:18px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
+--display:"Anton",Georgia,serif;--sign:"Anton","Arial Narrow",sans-serif;
+--body:"Inter Tight",Verdana,sans-serif;--t-sm:14px;--t-base:16px;--t-md:19px;--t-lg:24px;--t-xl:clamp(34px,6vw,56px);
+--ease:cubic-bezier(.2,.7,.2,1);--d-fast:120ms;--d-base:200ms;
+--ui-focus-color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:oklch(17% 0.015 230);--surface:oklch(21% 0.016 230);
+--surface-2:oklch(25% 0.018 230);--fg:oklch(93% 0.01 220);--muted:oklch(72% 0.02 225);--border:oklch(32% 0.02 230);
+--border-strong:oklch(48% 0.02 230);--brand:oklch(78% 0.08 205);--accent:oklch(80% 0.12 80);--hit:oklch(42% 0.08 80);
+--gone:oklch(72% 0.15 25);--risk:oklch(80% 0.12 75)}}
+:root[data-theme="dark"]{--bg:oklch(17% 0.015 230);--surface:oklch(21% 0.016 230);--surface-2:oklch(25% 0.018 230);
+--fg:oklch(93% 0.01 220);--muted:oklch(72% 0.02 225);--border:oklch(32% 0.02 230);--border-strong:oklch(48% 0.02 230);
+--brand:oklch(78% 0.08 205);--accent:oklch(80% 0.12 80);--hit:oklch(42% 0.08 80);--gone:oklch(72% 0.15 25);--risk:oklch(80% 0.12 75)}
+:root[data-theme="light"]{color-scheme:light}:root[data-theme="dark"],:root[data-game="gta"]:not([data-theme="light"]){color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--t-base)/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}a:hover{text-decoration-thickness:2px}
+h1,h2,h3{text-wrap:balance}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:var(--s4);top:-60px;background:var(--surface);padding:var(--s2) var(--s3);border-radius:var(--r1);z-index:50}
+.skip:focus{top:var(--s2)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--bg) 88%,transparent);backdrop-filter:blur(10px);
+border-bottom:1px solid var(--border)}
+.bar-in{max-width:1180px;margin:0 auto;padding:var(--s3) var(--s4);display:flex;gap:var(--s4);align-items:center}
+.brandmark{font:400 var(--t-md)/1 var(--display);color:var(--fg);text-decoration:none;white-space:nowrap;padding:6px 4px;border-radius:var(--r1)}.brandmark:hover{background:var(--surface-2)}
+.bar nav{display:flex;gap:var(--s1);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.bar nav a{padding:6px 10px;border-radius:var(--r1);color:var(--muted);text-decoration:none;font-size:var(--t-sm);white-space:nowrap}
+.bar nav a:hover{color:var(--fg);background:var(--surface-2)}
+.bar .sp{flex:1}
+.bar nav{min-width:0}.themebtn{flex:none}
+@media(max-width:640px){.bar nav{display:none}.bar .sp{display:none}.search.compact{max-width:none;flex:1}.bar-in{gap:var(--s3)}}
+.themebtn{border:1px solid var(--border);background:var(--surface);color:var(--fg);border-radius:var(--r1);padding:6px 10px;font:inherit;font-size:var(--t-sm);cursor:pointer}
+/* search */
+.search{position:relative;width:100%}
+.search input{width:100%;font:inherit;font-size:var(--t-md);color:var(--fg);background:var(--surface);border:1px solid var(--border-strong);
+border-radius:var(--r2);padding:14px 16px 14px 46px;outline:none}
+.search.compact input{font-size:var(--t-base);padding:8px 12px 8px 38px;border-radius:var(--r1)}
+.search svg.mag{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search.compact svg.mag{left:12px}
+.search kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:12px/1 var(--body);color:var(--muted);
+border:1px solid var(--border);border-radius:4px;padding:3px 6px}
+.search input:focus~kbd,.search input:not(:placeholder-shown)~kbd{display:none}
+.results{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--r2);
+box-shadow:0 18px 40px -18px oklch(20% 0.03 230 / .35);max-height:min(70vh,560px);overflow:auto;z-index:30;padding:var(--s1)}
+.results[hidden]{display:none}
+.results a{display:block;padding:10px 12px;border-radius:var(--r1);color:var(--fg);text-decoration:none}
+.results a[aria-selected="true"],.results a:hover{background:var(--surface-2)}
+.results .rt{font-weight:700}
+.results .rs{display:block;font-size:13px;color:var(--muted)}
+.results .rx{display:block;font-size:var(--t-sm);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.results mark{background:var(--hit);color:inherit;border-radius:2px}
+.results .none{padding:12px;color:var(--muted);font-size:var(--t-sm)}
+.search.compact{max-width:340px}
+/* layout */
+main{max-width:1180px;margin:0 auto;padding:var(--s7) var(--s4) var(--s8)}
+.hub{max-width:1040px}
+.hub h1{font:400 var(--t-xl)/1.05 var(--display);margin:0}
+.lede{color:var(--muted);max-width:60ch;margin:var(--s3) 0 var(--s5)}
+.hub .search{max-width:680px}
+.game{margin-top:var(--s8)}
+.game-h{display:flex;align-items:baseline;gap:var(--s3);flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:var(--s2);margin-bottom:var(--s5)}
+.game-h h2{font:400 var(--t-lg)/1.2 var(--display);margin:0}
+.game-h p{margin:0;color:var(--muted);font-size:var(--t-sm)}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s5);align-items:stretch}
+@media(max-width:820px){.feature{grid-template-columns:minmax(0,1fr)}}
+a.lead{display:block;border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;background:var(--surface);color:inherit;text-decoration:none}
+a.lead svg{display:block;width:100%;height:auto}
+a.lead div{padding:var(--s4) var(--s5) var(--s5)}
+a.lead b{display:block;font:400 var(--t-lg)/1.2 var(--display)}
+a.lead span{display:block;color:var(--muted);margin-top:var(--s1)}
+a.lead:hover,a.card:hover{border-color:var(--border-strong)}
+.jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);align-content:start}
+.jump a{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:12px 14px;border:1px solid var(--border);
+border-radius:var(--r2);background:var(--surface);color:var(--fg);text-decoration:none;min-height:64px}
+.jump a span{font-weight:700}
+.jump a small{color:var(--muted);font-size:13px;line-height:1.3}
+.jump a.wide{grid-column:1/-1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--s4)}
+a.card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;background:var(--surface);color:inherit;text-decoration:none}
+a.card svg{display:block;width:100%;height:auto}
+a.card div{padding:var(--s3) var(--s4) var(--s4)}
+a.card b{display:block;font:400 var(--t-md)/1.25 var(--display)}
+a.card span{display:block;font-size:var(--t-sm);color:var(--muted);margin-top:var(--s1)}
+a.card em{display:inline-block;margin-top:var(--s2);font-style:normal;font-size:12px;font-weight:700;border:1px solid var(--border-strong);border-radius:99px;padding:1px 8px}
+footer.site{max-width:1180px;margin:0 auto;padding:var(--s5) var(--s4) var(--s7);border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+footer.site p{margin:0 0 var(--s2);max-width:90ch}
+/* walkthrough page */
+.hero{border-bottom:1px solid var(--border);background:var(--surface)}
+.hero-in{max-width:1180px;margin:0 auto;padding:var(--s7) var(--s4) var(--s6);display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:var(--s6);align-items:end}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.hero-in svg{display:none}}
+.hero h1{font:800 clamp(44px,8vw,84px)/.92 var(--sign);letter-spacing:.01em;margin:0;text-transform:uppercase}
+.hero p{color:var(--muted);max-width:62ch;margin:var(--s3) 0 0}
+.hero svg{width:100%;height:auto;border-radius:var(--r2)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.chips a{display:inline-flex;gap:var(--s2);align-items:center;padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--fg);
+text-decoration:none;font-size:var(--t-sm);background:var(--bg)}
+.chips a b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--s4);display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--s6)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.toc{position:sticky;top:72px;align-self:start;max-height:calc(100vh - 90px);overflow:auto;padding:var(--s6) 0;font-size:var(--t-sm)}
+.toc p{margin:var(--s4) 0 var(--s1);color:var(--muted);font-size:13px}
+.toc a{display:block;padding:5px 10px;border-radius:var(--r1);color:var(--fg);text-decoration:none;line-height:1.35}
+.toc a:hover{background:var(--surface-2)}
+.toc a[aria-current="true"]{background:var(--surface-2);box-shadow:inset 2px 0 0 var(--gta)}
+.chapter,.topic,.vids{padding:var(--s7) 0 var(--s4);border-bottom:1px solid var(--border)}
+.chapter>header h2,.topic>h2,.vids>h2{font:800 clamp(32px,4.5vw,46px)/1 var(--sign);text-transform:uppercase;letter-spacing:.01em;margin:0}
+.chapter>header .num{display:block;font:700 var(--t-sm)/1 var(--body);color:var(--muted);margin-bottom:var(--s2)}
+.chapter>header p,.topic>p.sub{color:var(--muted);max-width:70ch;margin:var(--s3) 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);margin:var(--s4) 0 0;padding:0}
+.facts div{display:flex;flex-direction:column}
+.facts dt{font-size:13px;color:var(--muted)}.facts dd{margin:0;font-weight:700}
+.prog{height:4px;background:var(--surface-2);border-radius:99px;margin-top:var(--s4);overflow:hidden;max-width:480px}
+.prog i{display:block;height:100%;width:0;background:var(--gta);border-radius:99px;transition:width var(--d-base) var(--ease)}
+.progtxt{font-size:13px;color:var(--muted);margin-top:var(--s1)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--s6);margin-top:var(--s6);align-items:start}
+@media(max-width:1100px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+h3.sec{font:700 var(--t-md)/1.3 var(--body);margin:var(--s6) 0 var(--s3)}
+h3.sec:first-child{margin-top:0}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s2)}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:var(--s3);padding:var(--s4);border:1px solid var(--border);border-radius:var(--r2);background:var(--surface)}
+.step .n{display:flex;flex-direction:column;align-items:center;gap:6px;font:700 var(--t-sm)/1 var(--body);color:var(--muted);font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--gta);margin:0;cursor:pointer;flex:none;transition:transform 90ms var(--ease),box-shadow var(--d-fast) var(--ease)}input[type=checkbox]:active{transition-duration:0s;transform:scale(.84);box-shadow:0 0 0 4px color-mix(in oklch,var(--gta) 25%,transparent)}input[type=checkbox]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media (prefers-reduced-motion:reduce){input[type=checkbox]:active{transform:none}}
+.step h4{font:700 var(--t-base)/1.35 var(--body);margin:0}
+.step p,.step .pd{margin:var(--s2) 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
+.kind{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--fg)}
+.kind::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--kc,var(--k-optional))}
+.k-story{--kc:var(--k-story)}.k-missable{--kc:var(--k-missable)}.k-timesensitive{--kc:var(--k-time)}.k-pointofnoreturn{--kc:var(--k-ponr)}
+.k-finale{--kc:var(--k-finale)}.k-money{--kc:var(--k-money)}.k-loot{--kc:var(--k-loot)}.k-choice{--kc:var(--k-choice)}.k-setup{--kc:var(--k-setup)}
+.pri-high{color:var(--fg);font-weight:700}
+.rew{font-size:var(--t-sm)}.rew b{font-weight:700}
+.vid{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-sm);font-weight:700;text-decoration:none;margin-top:var(--s2)}
+.vid svg{flex:none}
+.done:not(.step){opacity:.55}.step.done>.n,.step.done>div>:not(.aft){opacity:.55}.done h4,.done .tt{text-decoration:line-through;text-decoration-thickness:1px}
+.side{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-gutter:stable;padding-right:4px;display:flex;flex-direction:column;gap:var(--s4)}
+@media(max-width:1100px){.side{position:static}}
+.box{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.box.end{border-color:var(--border-strong)}
+.box h3{font:700 var(--t-base)/1.3 var(--body);margin:0}
+.box h4{font:700 13px/1.3 var(--body);margin:var(--s4) 0 var(--s2);display:flex;justify-content:space-between;gap:var(--s2)}
+.box h4 small{font-weight:400;color:var(--muted)}
+.box .intro{font-size:var(--t-sm);color:var(--muted);margin:var(--s2) 0 0}
+.box ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s2)}
+.box li label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);align-items:start;font-size:var(--t-sm);line-height:1.4;cursor:pointer}
+.box li small{display:block;color:var(--muted);font-size:12px}
+.h-gone{color:var(--gone)}.h-secret{color:var(--brand)}.h-rec{color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.tag.gone{color:var(--gone)}.tag.risk{color:var(--risk)}
+.wrap>main,.cgrid>div,.side{min-width:0}.wrap>main{margin:0}
+.tw{position:relative;max-width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:var(--r2);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:var(--t-sm)}
+th{text-align:left;font-size:13px;color:var(--muted);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:12px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.what{min-width:220px}td.what label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);cursor:pointer}
+td.what small{display:block;color:var(--muted);margin-top:2px}
+td .ty{font-size:12px;font-weight:700;color:var(--muted)}
+details.choice{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s3) var(--s4)}
+details.choice+details.choice{margin-top:var(--s2)}
+details.choice summary{cursor:pointer;font-weight:700}
+details.choice summary small{display:block;font-weight:400;color:var(--muted)}
+details.choice p{margin:var(--s2) 0 0}
+ul.plain{margin:0;padding-left:1.1em}ul.plain li+li{margin-top:var(--s1)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.trows{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--s3)}
+.trow{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.trow label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);font-weight:700;cursor:pointer;line-height:1.35}
+.trow p,.trow .pd{margin:var(--s2) 0 0;font-size:var(--t-sm)}
+.topic h3.sec small{display:block;font-weight:400;color:var(--muted);font-size:var(--t-sm);margin-top:2px}
+.vlist{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;gap:var(--s3)}
+.vlist li{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.vlist h4{margin:0;font:700 var(--t-base)/1.35 var(--body)}
+.vlist p{margin:var(--s1) 0 0;font-size:var(--t-sm);color:var(--muted)}
+.pts{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);margin-top:var(--s2)}
+.pts a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:99px;padding:2px 10px;color:var(--fg)}
+.pts a b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400;margin-right:4px}
+.mapcta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s4);align-items:center;border:1px solid var(--border-strong);border-radius:var(--r2);
+background:var(--surface);padding:var(--s4) var(--s5);margin-top:var(--s6)}
+.mapcta p{margin:var(--s1) 0 0;color:var(--muted);font-size:var(--t-sm)}
+.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:10px 16px;border-radius:var(--r1);background:var(--fg);color:var(--bg);font-weight:700;text-decoration:none;white-space:nowrap}
+.mut{color:var(--muted)}
+.step:target,.trow:target,tr:target td,.vlist li:target{background:color-mix(in oklch,var(--accent) 16%,var(--surface))}
+.step:target,.trow:target,.vlist li:target{border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.prog i{transition:none}}
+@media print{.bar,.toc,.side .box:not(.end){display:none}.wrap{display:block}}
+.pfigs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.pfigs figure{margin:0;width:min(240px,48%)}
+.pfigs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line,#333);display:block;background:#0004}
+.pfigs figcaption{font-size:12px;opacity:.75;margin-top:3px}
+
+.resume{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--s3);max-width:680px;margin-top:var(--s4)}
+@media(max-width:640px){.resume{grid-template-columns:minmax(0,1fr)}}
+.resume a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);color:var(--fg);text-decoration:none}
+.resume a small{color:var(--muted);font-size:12px;font-weight:700}.resume a b{font:400 var(--t-md)/1.25 var(--display)}.resume a span{color:var(--muted);font-size:var(--t-sm)}
+.mine{display:flex;flex-direction:column;justify-content:center;gap:6px;font-size:var(--t-sm);color:var(--muted)}
+.mine div{display:flex;justify-content:space-between;gap:8px}.mine b{color:var(--fg);font-variant-numeric:tabular-nums}
+.road{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:0 0 var(--s5)}
+@media(max-width:820px){.road{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.road .rd{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border:1px dashed var(--border);border-radius:var(--r2);color:var(--muted);text-decoration:none;min-height:58px}
+.road .rd b{font:400 20px/1 var(--display)}.road .rd small{font-size:12px;line-height:1.25}
+.road a.rd.on{border-style:solid;color:var(--fg);background:var(--surface)}.road a.rd.on:hover{border-color:var(--border-strong)}
+.subh{font:700 var(--t-sm)/1.3 var(--body);color:var(--muted);margin:var(--s6) 0 var(--s3);text-transform:none}
+.jump.ffj{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.jump.ffj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+:root[data-game="gta"]{--bg:#0b0712;--surface:#130c1d;--surface-2:#1c1229;
+--border:#2a1d3a;--border-strong:#ff3d8b80;--fg:#eee8f6;--muted:#a99cbc;
+--brand:#27d3c3;--accent:#ff3d8b;--hit:#ff5fa833;--gone:oklch(75% 0.16 20);--risk:oklch(85% 0.13 80);
+--night:#000;--night-2:#000;--sun-a:#ffb347;--sun-b:#ff5fa8;
+--display:"Anton","Pricedown","Anton",Impact,sans-serif;--body:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+--sign:"Anton","Arial Narrow",sans-serif}
+[data-game="gta"] h1,[data-game="gta"] h2,[data-game="gta"] h3{font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1.02}
+[data-game="gta"] h4{font-family:var(--body);font-weight:600;text-transform:none}
+[data-game="gta"] body{background:radial-gradient(1200px 600px at 80% -10%,#3a1450 0%,transparent 60%),var(--bg);background-attachment:fixed}
+[data-game="gta"] .meta span,[data-game="gta"] small,[data-game="gta"] .crumb{font-family:var(--mono);font-size:.78em;letter-spacing:.04em}
+[data-game="gta"] .step,[data-game="gta"] .ql-q,[data-game="gta"] .tcard{border-radius:14px}
+.codechip{position:relative;display:inline-block;margin-left:4px;padding:0 6px;border-radius:4px;border:1px solid color-mix(in oklch,var(--accent) 55%,transparent);
+color:var(--accent);font:700 .92em/1.5 ui-monospace,Consolas,monospace;cursor:help;white-space:nowrap}
+.codechip .ctip{display:none;margin-top:4px;padding:7px 9px;border-radius:8px;background:var(--bg);border:1px solid var(--brand);color:var(--fg);
+font:400 14px/1.45 var(--body);white-space:normal}
+.codechip:hover,.codechip:focus{white-space:normal}.codechip:hover .ctip,.codechip:focus .ctip{display:block}
+.rew.find{color:var(--muted)}.rew.find b{color:var(--fg)}
+.clbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#000}
+.cl main p:not(.wl),.cl main .acts,.cl main .meta,.cl main details,.cl main figure,.cl main img,.cl main .lo,.cl main small,.cl main .rew.find,.cl main .lede{display:none!important}
+.cl main .step{padding-top:6px;padding-bottom:6px}.cl main .step h4{margin:0}.cl main .wl{margin:2px 0 0}
+.ref.rl::before{content:"";display:inline-block;width:.95em;height:.95em;margin-right:3px;vertical-align:-.12em;background:var(--brand);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 5l6-2.5 8 2.5 6-2.5v16.5l-6 2.5-8-2.5-6 2.5zm6 .3v12.4l8 2.5V7.8z' fill-rule='evenodd'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 5l6-2.5 8 2.5 6-2.5v16.5l-6 2.5-8-2.5-6 2.5zm6 .3v12.4l8 2.5V7.8z' fill-rule='evenodd'/%3E%3C/svg%3E") center/contain no-repeat}
+html .cf{font-size:12px}
+@media (max-width:600px){html .ipb{position:fixed;left:10px;right:10px;top:auto;bottom:10px;width:auto;max-width:none;max-height:62vh;overflow:auto;z-index:90;box-shadow:0 -6px 30px #000c}input[type=checkbox]{width:24px;height:24px}a.vid,a.src{min-height:34px;display:inline-flex;align-items:center;padding-top:0;padding-bottom:0}small{font-size:13px}}
+:root[data-game="gta"][data-theme="light"]{--bg:oklch(97% 0.014 75);--surface:oklch(99.3% 0.006 75);--surface-2:oklch(94% 0.022 70);
+--border:oklch(87% 0.025 60);--border-strong:oklch(66% 0.07 25);--fg:oklch(23% 0.045 310);--muted:oklch(46% 0.04 320);
+--brand:oklch(47% 0.17 355);--accent:oklch(64% 0.17 45);--hit:oklch(88% 0.1 60);--gone:oklch(50% 0.19 25);--risk:oklch(50% 0.13 65)}
+[data-game="gta"] .bar{background:color-mix(in oklch,var(--bg) 82%,transparent)}
+[data-game="gta"] .hero{position:relative;overflow:hidden;background:var(--night);border-bottom:0;color:#fff}
+[data-game="gta"] .hero .sun{position:absolute;right:-40px;bottom:0;width:min(520px,62vw);height:auto;pointer-events:none}
+[data-game="gta"] .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:var(--night-2);
+border-top:2px solid var(--sun-b)}
+[data-game="gta"] .hero-in{position:relative;z-index:1;grid-template-columns:minmax(0,1fr);padding-bottom:104px}
+[data-game="gta"] .hero h1{color:#fff;font-size:clamp(52px,9vw,104px)}
+[data-game="gta"] .hero p{color:#f4d9e8;max-width:56ch}
+[data-game="gta"] .hero .chips a{background:rgb(36 17 58 / .88);border-color:rgb(255 255 255 / .22);color:#fff}
+[data-game="gta"] .hero .chips a b{color:#ffc9de}
+[data-game="gta"] .hero .chips a:hover{background:rgb(255 255 255 / .12)}
+[data-game="gta"] .chapter>header .num{font:800 var(--t-md)/1 var(--sign);color:var(--accent);letter-spacing:.02em}
+[data-game="gta"] .chapter>header h2,[data-game="gta"] .topic>h2,[data-game="gta"] .vids>h2{font-size:clamp(38px,5.5vw,60px)}
+[data-game="gta"] .chapter>header h2::after,[data-game="gta"] .topic>h2::after,[data-game="gta"] .vids>h2::after{content:"";display:block;
+width:72px;height:3px;margin-top:12px;background:linear-gradient(90deg,var(--sun-b),var(--sun-a));border-radius:2px}
+[data-game="gta"] .step .n span{font:800 26px/1 var(--sign);color:var(--accent)}
+[data-game="gta"] .step{transition:border-color var(--d-base) var(--ease)}
+[data-game="gta"] .step:hover{border-color:var(--border-strong)}
+[data-game="gta"] .box.end{background:var(--surface-2);border-color:var(--border-strong)}
+[data-game="gta"] .box.end>h3{font:800 24px/1.05 var(--sign);text-transform:uppercase}
+[data-game="gta"] .mapcta{background:var(--surface-2)}
+[data-game="gta"] .btn{background:var(--accent);color:var(--night-2)}
+[data-game="gta"] .prog i{background:linear-gradient(90deg,var(--sun-b),var(--sun-a))}
+[data-game="gta"] .acts{display:flex;flex-wrap:wrap;gap:4px 16px}
+[data-game="gta"] .maplk{color:var(--accent)}
+.acts{display:flex;flex-wrap:wrap;gap:4px 16px}
+.stl>summary{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;text-decoration:none;padding:1px 9px;
+border-radius:99px;border:1px solid var(--border-strong);color:var(--fg)}
+.stl>summary::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--fg);opacity:.35;box-shadow:inset 0 0 0 2px var(--bg)}
+.stl[open]>summary{background:var(--surface-2)}
+.ipb ul{margin:0;padding-left:1.1em;font-size:13px}.ipb li+li{margin-top:4px}
+.lo{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--surface-2);font-size:14px}
+.lo b{display:block;font-size:13px;margin-bottom:4px}.lo ul{margin:0;padding-left:1.1em}.lo li+li{margin-top:2px}
+.ipop{display:inline;position:relative}.ipop>summary{display:inline;cursor:pointer;list-style:none;font-weight:700;text-decoration:underline dotted;text-underline-offset:3px}.ipop>summary::-webkit-details-marker{display:none}.ipop[open]>summary{text-decoration-style:solid}.ipop:not([open])>.ipb{display:none}.ipop::details-content{display:inline}.ipb{position:absolute;z-index:40;left:0;top:calc(100% + 6px);width:min(320px,80vw);display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:12px;font-weight:400;line-height:1.45;background:var(--ip-bg,#1d1530);color:var(--ip-fg,#f4ecf7);border:1px solid var(--ip-line,#ffffff33);box-shadow:0 16px 36px -14px #000a}.rl{font-size:.86em;opacity:.7}.ipb i{font-style:normal;font-size:12px;opacity:.75}.ipa{display:flex;flex-wrap:wrap;gap:6px}.ipm a{display:block;font-size:12.5px;color:inherit;padding:2px 0;text-decoration:underline dotted;text-underline-offset:2px}.ipm a:hover{text-decoration-style:solid}.ipb{max-height:min(70vh,520px);overflow:auto}.ipa a{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid var(--ip-line,#ffffff44);color:inherit;text-decoration:none}.ipa a:hover{background:#ffffff1a}.igt>summary{font-weight:600}.ipb img{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:8px;margin:2px 0 6px;background:#0003}.igl .ipop>summary{font-weight:600}.igsep{opacity:.5}.igfig{display:block;margin:6px 0 8px;border-radius:10px;border:1px solid var(--line,#8884);position:relative}.igfig>summary{list-style:none;cursor:pointer;position:relative;display:block;border-radius:10px;overflow:hidden}.igfig>summary::-webkit-details-marker{display:none}.igfig>summary:focus-visible{outline:2px solid var(--acc,#e86);outline-offset:2px}.igfig img{display:block;width:100%;max-height:520px;object-fit:contain;background:#0004;transition:transform .25s ease}.igfig>summary:hover img{transform:scale(1.015)}.igfig .igm{position:absolute;left:8px;bottom:8px;padding:4px 10px;border-radius:99px;background:#000c;color:#fff;font-size:12px;font-weight:600}.igfig[open] .igm{background:var(--acc,#e86);color:#111}.igmenu{display:flex;flex-direction:column;gap:6px;padding:10px 12px 12px;animation:igin .18s ease-out}@keyframes igin{from{opacity:0;transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.igmenu{animation:none}}.igmenu>a{font-weight:600}.igmenu .igb1{align-self:flex-start;padding:6px 12px;border-radius:99px;background:var(--acc,#e86);color:#111;text-decoration:none}.igh{margin-top:4px;font-size:13px}.igul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}.igul li{display:flex;gap:10px;justify-content:space-between;align-items:baseline;font-size:13px;border-top:1px solid var(--line,#8883);padding-top:4px}.igla{display:flex;gap:10px;flex:none;font-weight:600}.igcr{font-size:12px;opacity:.8;margin:0 0 6px}.ipb .ipa a+a{margin-left:10px}.igfig .ign{position:absolute;right:8px;top:8px;padding:2px 8px;border-radius:99px;background:#000c;color:#fff;font-size:12px;font-weight:600}.igstrip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scroll-snap-type:x mandatory}.igstrip a{flex:none;width:88px;scroll-snap-align:start;border-radius:6px;overflow:hidden;border:1px solid var(--line,#8884)}.igstrip img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .2s ease}.igstrip a:hover img{transform:scale(1.05)}.igg{margin:10px 0 22px}.igg-h{font-size:14px;margin:0 0 8px;opacity:.9}.igg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}.igg-c{position:relative;display:block;aspect-ratio:1;border-radius:8px;overflow:hidden;border:1px solid var(--line,#8884);background:#0003}.igg-c img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s ease}.igg-c:hover img,.igg-c:focus-visible img{transform:scale(1.06)}.igg-c:focus-visible{outline:2px solid var(--acc,#e86);outline-offset:2px}.igg-n{position:absolute;right:4px;top:4px;padding:0 6px;border-radius:99px;background:#000c;color:#fff;font:600 11px/18px system-ui,sans-serif}@media(prefers-reduced-motion:reduce){.igg-c img{transition:none}}.igdone{opacity:.6}.igdone .igfig>summary::after{content:'\2713  done';position:absolute;right:8px;bottom:8px;padding:3px 9px;border-radius:99px;background:#2a9d4a;color:#fff;font:600 12px system-ui,sans-serif}.igg-c.igdone::after{content:'\2713';position:absolute;left:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#2a9d4a;color:#fff;font:700 12px/18px system-ui,sans-serif;text-align:center}.igg-c.igdone{opacity:.5}
+#peek{width:min(1000px,96vw);max-width:none;max-height:92vh;padding:0;border:1px solid var(--border,var(--line));border-radius:16px;
+background:var(--surface,var(--panel));color:var(--fg);box-shadow:0 30px 90px #000c;overflow:hidden;flex-direction:column}
+#peek[open]{display:flex;animation:pkin .2s cubic-bezier(.2,.7,.2,1)}
+#peek::backdrop{background:#000b}
+@keyframes pkin{from{opacity:0;transform:translateY(10px) scale(.985)}}
+@media(prefers-reduced-motion:reduce){#peek[open]{animation:pkfade .15s linear}@keyframes pkfade{from{opacity:0}}}
+#peek.pk-map{width:96vw;height:92vh}#peek.pk-map .pk-b{padding:0;overflow:hidden;display:flex}
+.pk-map iframe{flex:1;width:100%;border:0;background:#000}
+.pk-h{display:flex;gap:8px;align-items:center;padding:10px 12px 10px 16px;border-bottom:1px solid var(--border,var(--line));flex:none}
+.pk-h h2{flex:1;min-width:0;margin:0;font-size:17px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-h button,.pk-h a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;
+border:1px solid var(--border,var(--line));background:var(--surface-2,var(--panel2));color:var(--fg);font:600 13px/1 inherit;font-family:inherit;
+text-decoration:none;cursor:pointer;transition:transform .09s cubic-bezier(.2,.7,.2,1),border-color .12s}
+.pk-h button:hover,.pk-h a:hover{border-color:var(--accent,var(--a1))}
+.pk-h button:active,.pk-h a:active{transform:scale(.95)}
+.pk-h .pk-x{width:36px;padding:0;justify-content:center;font-size:20px}
+.pk-h [hidden]{display:none}
+.pk-b{flex:1;overflow:auto;padding:16px 20px 24px;overscroll-behavior:contain}
+.pk-vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;margin:0 0 16px}
+.pk-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pk-yt .vg-play{display:none}.pk-b .wthero{border:0;background:none;border-radius:0}.pk-b .wth{padding:0 0 6px}.pk-b .wth h1{display:none}.pk-b .wtbg{display:none}.pk-b .crumb,.pk-b .pn,.pk-b noscript{display:none}.pk-b .view{display:block}
+.pk-b>div>.step,.pk-b>div>li{list-style:none}.pk-b h1{font-size:26px;margin:.1em 0 .3em}
+.pk-note{font-size:13px;color:var(--muted,var(--mut));margin:-8px 0 14px}
+@media(max-width:640px){#peek{width:100vw;max-height:94vh;margin:auto 0 0;border-radius:16px 16px 0 0}
+#peek.pk-map{height:94vh}.pk-b{padding:14px 14px 22px}}
+.vgchip{display:inline-flex;align-items:center;gap:4px;margin:6px 6px 0 0;font-size:12.5px;font-weight:650;padding:4px 11px;border-radius:999px;
+text-decoration:none;border:1px solid color-mix(in srgb,#ff5fa8 50%,transparent);color:#ff8fc0;background:#ff5fa814}
+.vgchip:hover{background:#ff5fa82a}
+.vgcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:8px 0 4px}
+.vgc{display:grid;grid-template-columns:124px minmax(0,1fr);gap:12px;align-items:start;padding:10px;border-radius:12px;text-decoration:none;
+color:var(--fg);background:var(--surface,var(--panel));border:1px solid var(--border,var(--line));transition:border-color .12s,transform .09s}
+.vgc:hover{border-color:var(--accent,var(--a1))}.vgc:active{transform:scale(.985)}
+.vgc-i{position:relative;display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000}
+.vgc-i img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.vgc-ph{display:grid;place-items:center;color:var(--accent,var(--a1));background:var(--surface-2,var(--panel2))}
+.vgc-b{display:flex;flex-direction:column;gap:3px;min-width:0}.vgc-b b{font-size:14px;line-height:1.3}
+.vgc-m{font-size:12px;color:var(--muted,var(--mut));font-variant-numeric:tabular-nums}
+.vgc-w{font-size:12.5px;line-height:1.4;color:var(--muted,var(--mut));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vg{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:22px;align-items:start}
+.vg-play{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;color:#fff;text-decoration:none}
+.vg-play img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .15s}.vg-play:hover img{opacity:1}
+.vg-pb{position:absolute;left:12px;bottom:12px;display:inline-flex;gap:6px;align-items:center;padding:9px 16px;border-radius:999px;background:#ff5fa8;color:#000;font-weight:700;font-size:14px}
+.vg-txt h3{margin:14px 0 6px;font-size:16px}.vg-fit{margin:0 0 6px}.vg-why{margin:0 0 6px}
+.vhow{margin:6px 0;padding-left:1.4em;font-size:15px;line-height:1.55}.vhow li{margin:5px 0}
+.vpts{margin:6px 0;padding-left:1.4em;font-size:14.5px;line-height:1.55}.vpts li{margin:5px 0}
+.vpts .ts{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;text-decoration:none;padding:1px 7px;border-radius:6px;
+background:var(--surface-2,var(--panel2));margin-right:4px;font-variant-numeric:tabular-nums}
+.pk-b .vg{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.vg{grid-template-columns:minmax(0,1fr)}.vgc{grid-template-columns:96px minmax(0,1fr)}}
+
+.cfinds{display:grid;gap:12px}.cfind{padding:14px 16px;border-radius:14px;background:var(--panel,var(--surface));border:1px solid var(--line,var(--border))}
+.cfind h3{margin:0 0 4px;font-size:16px}.cfind p{margin:.35em 0;font-size:14.6px}.cfind ul{margin:.35em 0;padding-left:1.2em;font-size:14.6px}
+.cmeta{font-size:12.5px!important;color:var(--mut,var(--muted))}.csrc summary{cursor:pointer;font-size:13px;font-weight:600}
+
+.vgchips{margin:6px 0 0}.vg{grid-template-columns:minmax(0,1fr);gap:8px}.vg .vg-play{aspect-ratio:auto;background:none;color:inherit;display:inline-block}
+.vg .vg-pb{position:static}.vlist>li>.vg{margin-top:6px}.vg-txt h3{font:700 15px/1.3 var(--body);text-transform:none;letter-spacing:0}
+.vlist>li{margin-bottom:var(--s5)}[data-game="gta"] .vg-pb{background:var(--accent);color:#000}
+
+.ch-ic{vertical-align:-3px;margin-right:4px;color:var(--pink,var(--accent,var(--a1,#ff5fa8)))}
+.ch-rw{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:.78rem;font-weight:700;
+ color:#1b1400;background:#f3c64b;white-space:nowrap;vertical-align:1px}
+.rw-ic{flex:none}
+.ql-flag{display:inline-flex;align-items:center;margin-left:4px;color:#f3c64b}.ql-flag.c{color:var(--pink,var(--accent,var(--a1,#ff5fa8)))}
+
+.ql{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b))}
+.ql-intro{color:var(--qm);margin:0 0 14px}.ql-h{margin:22px 0 10px;font-size:1.1rem}
+.ql-open,.ql-chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:8px;border:1px solid var(--qa);background:transparent;color:var(--qa);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;text-decoration:none;transition:background .15s,color .15s,transform .09s}
+.ql-open:hover,.ql-chip:hover{background:var(--qa);color:#0b0b10}.ql-open:active,.ql-chip:active{transform:scale(.97)}
+.ql-chip{--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));min-height:30px;padding:3px 10px;font-size:.84rem;margin:6px 6px 0 0}
+.ql-chips{display:block;margin:2px 0 0}
+.ql-lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ql-line,.ql-q{border:1px solid var(--qb);border-radius:10px;background:var(--qp)}
+.ql-line>summary,.ql-q>summary{cursor:pointer;padding:9px 12px;list-style-position:inside}.ql-line small,.ql-q small{color:var(--qm);font-weight:400}
+.ql-line ol{margin:0;padding:0 12px 10px 34px}.ql-line li{margin:3px 0}.ql-line a.done::after{content:" \2713";color:var(--qa)}
+.ql-all{display:grid;gap:8px}.ql-q[open]>summary{border-bottom:1px solid var(--qb)}
+.ql-body{padding:10px 14px 12px}.ql-meta{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:0 0 10px;font-size:.92rem}
+.ql-meta dt{color:var(--qm)}.ql-meta dd{margin:0}
+.ql-steps{margin:0;padding-left:22px}.ql-steps li{margin:0 0 10px}.ql-steps p,.ql-steps .pd{margin:2px 0 0}
+.ql-imgs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ql-imgs img{width:160px;max-width:48%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--qb);background:var(--qp2);cursor:zoom-in}
+.ql-imgs img.big{width:100%;max-width:100%;cursor:zoom-out}
+.ql-src,.ql-none{color:var(--qm);font-size:.86rem;margin:8px 0 0}
+#ql-pop{position:fixed;inset:0;z-index:4000;display:grid;place-items:center;background:#000a;padding:16px}#ql-pop[hidden]{display:none}
+.ql-box{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b));
+ width:min(760px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--qp);color:var(--fg,#e4e4ea);border:1px solid var(--qb);border-top:2px solid var(--qa);border-radius:12px;box-shadow:0 24px 60px #000c;animation:qlin .18s cubic-bezier(.2,.8,.2,1)}
+@keyframes qlin{from{opacity:0;transform:translateY(10px) scale(.985)}}
+.ql-top{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;padding:12px;border-bottom:1px solid var(--qb)}
+.ql-top label{display:grid;gap:3px;font-size:.74rem;color:var(--qm);text-transform:uppercase;letter-spacing:.06em;min-width:0}
+.ql-top select{width:100%;min-height:38px;padding:6px 8px;border-radius:8px;border:1px solid var(--qb);background:var(--qp2);color:inherit;font:inherit;font-size:.95rem;text-transform:none;letter-spacing:0}
+.ql-x{align-self:end;width:38px;height:38px;border-radius:8px;border:1px solid var(--qb);background:transparent;color:inherit;font-size:20px;cursor:pointer}.ql-x:hover{border-color:var(--qa);color:var(--qa)}
+.ql-main{overflow:auto;padding:14px 16px;overscroll-behavior:contain}.ql-main h2{margin:0 0 2px;font-size:1.35rem}.ql-main .ql-sub{color:var(--qm);margin:0 0 12px}
+.ql-main .ql-body{padding:0}
+.ql-foot{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--qb)}
+.ql-foot button{min-height:38px;padding:6px 14px;border-radius:8px;border:1px solid var(--qb);background:var(--qp2);color:inherit;font:inherit;font-weight:600;cursor:pointer;transition:transform .09s,border-color .15s}
+.ql-foot button:hover:not(:disabled){border-color:var(--qa)}.ql-foot button:active:not(:disabled){transform:scale(.97)}.ql-foot button:disabled{opacity:.4;cursor:default}
+.ql-foot .ql-pos{flex:1;text-align:center;color:var(--qm);font-size:.88rem}.ql-foot label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:.92rem}
+.ql-foot input{width:18px;height:18px;accent-color:var(--qa)}
+.ql-top select:focus-visible,.ql-x:focus-visible,.ql-foot button:focus-visible,.ql-open:focus-visible,.ql-chip:focus-visible{outline:2px solid var(--qa);outline-offset:2px}
+@media(max-width:600px){#ql-pop{padding:0;place-items:end stretch}.ql-box{width:100%;max-height:92vh;border-radius:14px 14px 0 0}.ql-top{grid-template-columns:1fr auto}.ql-top label:first-child{grid-column:1/-1}.ql-x{grid-row:2;grid-column:2}.ql-imgs img{width:calc(50% - 3px)}}
+.ql-treebox{margin:12px 0 0;border:1px solid var(--qb);border-radius:10px}
+.ql-treebox>summary{cursor:pointer;padding:8px 12px;font-weight:700;display:flex;align-items:center;gap:6px}
+.ql-treebox[open]>summary{border-bottom:1px solid var(--qb)}.ql-treebox>.ql-tree,.ql-treebox>.ql-award{margin:10px 12px}
+.ql-tree{margin:12px 0 0;padding:10px 12px;border:1px solid var(--qb);border-radius:10px;background:var(--qp2,var(--qp))}
+.ql-tree ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}.ql-tree li{display:grid;gap:2px}
+.qt-ln{color:var(--qm);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.qt-ln small{text-transform:none;letter-spacing:0}
+.qt-path{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.qt-path a{color:var(--qa)}.qt-path i{color:var(--qm)}.qt-me{color:inherit}
+.ql-award{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--qa);border-radius:6px;background:color-mix(in oklab,var(--qa) 10%,transparent)}
+.ql-award p{margin:2px 0}.qt-none{color:var(--qm)}
+.qt-ch ul{margin:4px 0 8px;padding-left:20px}.qt-ch li{margin:3px 0}.qt-why{display:block;color:var(--qm);font-size:.9em}
+.qt-all{margin:6px 0 0}.qt-all>summary{cursor:pointer;color:var(--qa);font-weight:600}.qt-all ul{margin:6px 0 0;padding-left:20px}.qt-all li{margin:3px 0}
+.ql-line .qt-all{padding:0 12px 10px}
+.ql-subms{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b));
+ margin:10px 0 0;border:1px solid var(--qb);border-radius:10px;background:var(--qp)}
+.ql-subms>summary{cursor:pointer;padding:9px 12px;font-weight:600}.ql-subms>summary small{color:var(--qm);font-weight:400}
+.ql-sm{padding:10px 14px 12px;border-top:1px solid var(--qb)}.ql-sm h4{margin:0 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ql-sm h4 small{color:var(--qm);font-weight:400}.ql-sm .ql-chip{margin:0}
+@media(prefers-reduced-motion:reduce){.ql-box{animation:none}.ql-open,.ql-chip,.ql-foot button{transition:none}}
+
+/*
+ * better-design · interaction kit (CSS)
+ * The baseline motion every interactive element ships with. Not optional and not a polish
+ * pass: adopt it at the start of a UI, map the --ui-* tokens to DESIGN.md motion roles,
+ * then build components on top. Pair with interaction-kit.js (pointer highlight, size-aware
+ * press depth, keyboard press, segmented indicator, button states).
+ *
+ * Press model (all three layers together; one layer alone reads as "dead"):
+ *   1. Down, immediately (≤ 90 ms): the element compresses by a constant ~3 px per side
+ *      (scale set per element by JS; CSS fallback 0.96) and its fill shifts one step.
+ *   2. A soft highlight blooms from the exact press point.
+ *   3. Release: it springs back with a small overshoot (~16% of the travel, ≈ 1.006 scale),
+ *      settling in ~500 ms. The action itself never waits for the animation.
+ */
+
+:root {
+  /* Durations */
+  --ui-press-down: 80ms;
+  --ui-release: 520ms;
+  --ui-hover: 200ms;
+  --ui-focus: 160ms;
+  --ui-state: 260ms;
+  /* Easing */
+  --ui-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ui-ease-color: cubic-bezier(0.25, 0.1, 0.25, 1);
+  /* Damped springs as linear() curves (zeta 0.5 → 16% overshoot; zeta 0.75 → 3%). */
+  --ui-spring-pop: linear(0, 0.044, 0.155, 0.307, 0.475, 0.642, 0.794, 0.922, 1.023, 1.094, 1.139, 1.16, 1.162, 1.15, 1.129, 1.103, 1.075, 1.049, 1.025, 1.006, 0.991, 0.981, 0.976, 0.973, 0.974, 0.977, 0.981, 0.985, 0.989, 0.994, 0.997, 1, 1.002, 1.003, 1.004, 1.004, 1.004, 1.004, 1.003, 1.002, 1);
+  --ui-spring-snap: linear(0, 0.03, 0.105, 0.207, 0.32, 0.435, 0.545, 0.644, 0.732, 0.806, 0.867, 0.915, 0.953, 0.981, 1.001, 1.015, 1.023, 1.027, 1.028, 1.028, 1.026, 1.023, 1.02, 1.016, 1.013, 1.01, 1.008, 1.006, 1.004, 1.003, 1);
+  /* Colors (map to DESIGN.md roles) */
+  --ui-focus-ring: #2997ff;
+  --ui-highlight: rgb(255 255 255 / 0.22);      /* bloom on dark fills */
+  --ui-highlight-on-light: rgb(0 0 0 / 0.12);   /* bloom on light fills */
+}
+
+/* ── Press: the base for every button, link-button, chip, tile and icon button ──────── */
+.ui-press {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transform: scale(1);
+  transition:
+    transform var(--ui-release) var(--ui-spring-pop),
+    background-color var(--ui-hover) var(--ui-ease-color),
+    color var(--ui-hover) var(--ui-ease-color),
+    box-shadow var(--ui-hover) var(--ui-ease-color),
+    filter var(--ui-hover) var(--ui-ease-color),
+    outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out);
+}
+.ui-press:active:not(:disabled):not([aria-disabled="true"]),
+.ui-press[data-pressed] {
+  transform: scale(var(--ui-press-scale, 0.96));
+  filter: brightness(var(--ui-press-brightness, 0.92));
+  transition-duration: var(--ui-press-down);
+  transition-timing-function: var(--ui-ease-out);
+}
+/* Dark fills brighten instead of darkening. */
+.ui-press--on-dark { --ui-press-brightness: 1.18; }
+/* Large surfaces (tiles, cards, list rows) move less. */
+.ui-press--surface { --ui-press-scale: 0.985; }
+
+/* Highlight bloom from the press point (coordinates set by interaction-kit.js). */
+.ui-press::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--ui-px, 50%) var(--ui-py, 50%), var(--ui-bloom, var(--ui-highlight-on-light)) 0%, transparent var(--ui-bloom-r, 70%));
+  opacity: 0;
+  transition: opacity 600ms var(--ui-ease-out);
+}
+.ui-press--on-dark::after { --ui-bloom: var(--ui-highlight); }
+.ui-press[data-pressed]::after { opacity: 1; transition-duration: 90ms; }
+
+/* Hover: a fill step and the content's own micro-motion, never a lift. */
+@media (hover: hover) and (pointer: fine) {
+  .ui-press:hover:not(:disabled) { filter: brightness(var(--ui-hover-brightness, 0.96)); }
+  .ui-press--on-dark:hover:not(:disabled) { --ui-hover-brightness: 1.1; }
+  .ui-press:hover .ui-icon-nudge { transform: translateX(3px); }
+}
+.ui-icon-nudge { display: inline-block; transition: transform 300ms var(--ui-spring-snap); }
+
+/* Disabled: no press, no hover, visibly unavailable. */
+.ui-press:disabled, .ui-press[aria-disabled="true"] { cursor: not-allowed; opacity: 0.45; filter: none; }
+
+/* ── Focus: the ring grows into place instead of popping ─────────────────────────────── */
+.ui-focus { outline: 2px solid transparent; outline-offset: 6px; }
+/* Components below list the ring in their own transition; a bare .ui-focus gets its own.
+   Never give an element a second `transition` shorthand: the later one wins and silently
+   deletes the press and release animation. */
+.ui-focus:not(.ui-press, .ui-dim, .ui-switch, .ui-check, .ui-link, .ui-field, .ui-segmented > button) { transition: outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-focus:focus-visible { outline-color: var(--ui-focus-ring); outline-offset: 2px; }
+
+/* ── Link: underline draws from the reading start; press dims ───────────────────────── */
+.ui-link {
+  color: inherit; text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 320ms var(--ui-ease-out), opacity 120ms linear, outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out);
+}
+@media (hover: hover) and (pointer: fine) { .ui-link:hover { background-size: 100% 1px; } }
+.ui-link:focus-visible { background-size: 100% 1px; }
+.ui-link:active { opacity: 0.6; transition-duration: 320ms, 40ms, var(--ui-focus), var(--ui-focus); }
+
+/* ── Text action (nav links, "Learn more ›"): dims under the finger, eases back ───── */
+.ui-dim { transition: opacity 320ms var(--ui-ease-out), color var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-dim:active, .ui-dim[data-pressed] { opacity: 0.5; transition-duration: 40ms, var(--ui-hover), var(--ui-focus), var(--ui-focus); }
+@media (hover: hover) and (pointer: fine) { .ui-dim:hover .ui-icon-nudge { transform: translateX(3px); } }
+
+/* ── Switch: the thumb stretches under the finger, then travels with a snap spring ───── */
+.ui-switch { position: relative; width: 51px; height: 31px; border-radius: 99px; border: 0; padding: 0; cursor: pointer; flex: none;
+  background: var(--ui-switch-off, #39393d); transition: background-color var(--ui-state) var(--ui-ease-color), filter var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-switch[aria-checked="true"] { background: var(--ui-switch-on, #30d158); }
+.ui-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 99px; background: #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.25); transition: left 420ms var(--ui-spring-snap), width 160ms var(--ui-ease-out); }
+.ui-switch[aria-checked="true"]::after { left: 22px; }
+.ui-switch:active::after, .ui-switch[data-pressed]::after { width: 33px; }
+.ui-switch[aria-checked="true"]:active::after, .ui-switch[aria-checked="true"][data-pressed]::after { left: 16px; }
+
+/* ── Checkbox: the box compresses on press; the tick draws itself ───────────────────── */
+.ui-check { position: relative; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; flex: none; cursor: pointer;
+  border: 1.5px solid var(--ui-check-border, #86868b); background: transparent;
+  transition: background-color 180ms var(--ui-ease-color), border-color 180ms var(--ui-ease-color), transform var(--ui-release) var(--ui-spring-pop), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out), box-shadow 300ms var(--ui-ease-out); }
+.ui-check:active { transform: scale(0.88); box-shadow: 0 0 0 5px var(--ui-check-halo, rgb(255 255 255 / 0.14)); transition-duration: 180ms, 180ms, var(--ui-press-down), var(--ui-focus), var(--ui-focus), 60ms; }
+.ui-check[aria-checked="true"] { background: var(--ui-check-on, #2997ff); border-color: var(--ui-check-on, #2997ff); }
+.ui-check svg { width: 14px; height: 14px; overflow: visible; }
+.ui-check path { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset 120ms var(--ui-ease-out); }
+.ui-check[aria-checked="true"] path { stroke-dashoffset: 0; transition: stroke-dashoffset 260ms var(--ui-ease-out) 60ms; }
+
+/* ── Segmented control / tabs: one indicator slides between options ─────────────────── */
+.ui-segmented { position: relative; display: inline-flex; padding: 3px; border-radius: 99px; background: var(--ui-seg-track, rgb(255 255 255 / 0.08)); isolation: isolate; }
+.ui-segmented > button { position: relative; z-index: 1; border: 0; background: none; color: inherit; font: inherit; padding: 8px 16px; border-radius: 99px; cursor: pointer;
+  opacity: 0.7; transition: opacity var(--ui-hover) var(--ui-ease-color), transform var(--ui-release) var(--ui-spring-pop), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-segmented > button[aria-selected="true"], .ui-segmented > button[aria-pressed="true"] { opacity: 1; }
+.ui-segmented > button:active { transform: scale(0.95); opacity: 0.55; transition-duration: var(--ui-hover), var(--ui-press-down), var(--ui-focus), var(--ui-focus); }
+.ui-segmented__indicator { position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 0; width: 0; border-radius: 99px; background: var(--ui-seg-indicator, rgb(255 255 255 / 0.16));
+  transform: translateX(var(--ui-seg-x, 0)); width: var(--ui-seg-w, 0); transition: transform 460ms var(--ui-spring-snap), width 460ms var(--ui-spring-snap); }
+
+@media (hover: hover) and (pointer: fine) {
+  .ui-switch:hover { filter: brightness(1.12); }
+  .ui-check:hover:not([aria-checked="true"]) { border-color: var(--ui-check-hover, #c7c7cc); }
+  .ui-segmented > button:hover:not([aria-selected="true"]):not([aria-pressed="true"]) { opacity: 0.9; }
+  /* A hover rule with :not() chains outranks a plain :active rule: restate the press after
+     it with the same chain, or the press is invisible while the pointer is over the item. */
+  .ui-segmented > button:hover:not([aria-selected="true"]):not([aria-pressed="true"]):active { opacity: 0.55; }
+}
+
+/* ── Button states: pending keeps its width; success confirms once ──────────────────── */
+.ui-btn-state { display: inline-grid; place-items: center; }
+.ui-btn-state > * { grid-area: 1 / 1; transition: opacity 180ms var(--ui-ease-out), transform 260ms var(--ui-spring-snap); }
+.ui-btn-state > .ui-state-pending, .ui-btn-state > .ui-state-done { opacity: 0; transform: translateY(6px) scale(0.9); }
+.ui-btn-state[data-state="pending"] > .ui-state-label, .ui-btn-state[data-state="done"] > .ui-state-label { opacity: 0; transform: translateY(-6px) scale(0.96); }
+.ui-btn-state[data-state="pending"] > .ui-state-pending, .ui-btn-state[data-state="done"] > .ui-state-done { opacity: 1; transform: none; }
+.ui-spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: ui-spin 700ms linear infinite; }
+@keyframes ui-spin { to { transform: rotate(360deg); } }
+
+/* ── Icon swap (copy → check, play → pause): the old icon leaves, the new one lands ─── */
+.ui-swap { display: inline-grid; place-items: center; }
+.ui-swap > * { grid-area: 1 / 1; transition: opacity 160ms var(--ui-ease-out), transform 380ms var(--ui-spring-pop); }
+.ui-swap > :last-child { opacity: 0; transform: scale(0.5) rotate(-30deg); }
+.ui-swap[data-swapped] > :first-child { opacity: 0; transform: scale(0.5) rotate(30deg); }
+.ui-swap[data-swapped] > :last-child { opacity: 1; transform: none; }
+
+/* ── Toggle icon pop (like, bookmark, star): one pop when it turns on ───────────────── */
+@keyframes ui-pop { 0% { transform: scale(1); } 35% { transform: scale(1.28); } 100% { transform: scale(1); } }
+[aria-pressed="true"] > .ui-pop-icon { animation: ui-pop 420ms var(--ui-ease-out); }
+
+/* ── Field: focus grows the ring; an error shakes once, with its text ───────────────── */
+.ui-field { transition: border-color var(--ui-hover) var(--ui-ease-color), box-shadow var(--ui-focus) var(--ui-ease-out); }
+.ui-field:focus-visible, .ui-field:focus { outline: none; border-color: var(--ui-focus-ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ui-focus-ring) 35%, transparent); }
+@keyframes ui-shake { 0%, 100% { transform: none; } 20% { transform: translateX(-5px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(2px); } }
+.ui-shake { animation: ui-shake 320ms var(--ui-ease-out); }
+
+/* ── Menus, popovers, dialogs: grow from their origin, leave faster ─────────────────── */
+.ui-pop-in {
+  transform-origin: var(--ui-origin, top center);
+  transition: opacity 200ms var(--ui-ease-out), transform 260ms var(--ui-spring-snap), overlay 200ms allow-discrete, display 200ms allow-discrete;
+}
+.ui-pop-in:not(:popover-open):not([open]) { opacity: 0; transform: scale(0.96) translateY(-4px); transition-duration: 140ms; }
+.ui-pop-in:popover-open, .ui-pop-in[open] { opacity: 1; transform: none; }
+@starting-style { .ui-pop-in:popover-open, .ui-pop-in[open] { opacity: 0; transform: scale(0.96) translateY(-4px); } }
+dialog.ui-pop-in::backdrop { background: rgb(0 0 0 / 0); transition: background-color 260ms var(--ui-ease-out), overlay 260ms allow-discrete, display 260ms allow-discrete; }
+dialog.ui-pop-in[open]::backdrop { background: rgb(0 0 0 / 0.5); }
+@starting-style { dialog.ui-pop-in[open]::backdrop { background: rgb(0 0 0 / 0); } }
+
+/* ── Disclosure: height animates to auto ────────────────────────────────────────────── */
+:root { interpolate-size: allow-keywords; }
+.ui-disclosure::details-content { block-size: 0; overflow: clip; transition: block-size 320ms var(--ui-ease-out), content-visibility 320ms allow-discrete; }
+.ui-disclosure[open]::details-content { block-size: auto; }
+.ui-disclosure summary { transition: background-color var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+@media (hover: hover) and (pointer: fine) { .ui-disclosure summary:hover { background-color: var(--ui-row-hover, rgb(255 255 255 / 0.04)); } }
+.ui-disclosure summary:active { background-color: var(--ui-row-press, rgb(255 255 255 / 0.08)); transition-duration: 60ms, var(--ui-focus), var(--ui-focus); }
+.ui-disclosure summary .ui-chevron { display: inline-block; transition: transform 320ms var(--ui-spring-snap); }
+.ui-disclosure[open] summary .ui-chevron { transform: rotate(90deg); }
+
+/* ── Reduced motion: keep every state change visible, drop travel, scale and springs ── */
+@media (prefers-reduced-motion: reduce) {
+  .ui-press, .ui-check, .ui-segmented > button, .ui-icon-nudge, .ui-swap > *, .ui-btn-state > * { transition-property: background-color, color, filter, opacity, box-shadow, outline-offset, outline-color; }
+  .ui-press:active:not(:disabled):not([aria-disabled="true"]), .ui-press[data-pressed], .ui-check:active, .ui-segmented > button:active { transform: none; }
+  .ui-switch::after, .ui-segmented__indicator, .ui-pop-in, .ui-disclosure::details-content { transition-duration: 0.01ms; }
+  [aria-pressed="true"] > .ui-pop-icon, .ui-shake { animation: none; }
+  .ui-swap > :last-child, .ui-swap[data-swapped] > :first-child, .ui-btn-state > * { transform: none; }
+}
+
+:root[data-game="gta"][data-pal="vice86"]:not([data-theme="light"]){--bg:oklch(17% 0.04 215);--surface:oklch(21% 0.045 215);--surface-2:oklch(25.5% 0.05 212);--border:oklch(33% 0.05 210);--border-strong:oklch(58% 0.09 190);--fg:oklch(96% 0.012 200);--muted:oklch(81% 0.04 195);--brand:oklch(86% 0.12 180);--accent:oklch(75% 0.17 350);--hit:oklch(42% 0.1 190);--night:#0b3442;--night-2:#062530;--sun-a:#ffd1a9;--sun-b:#ff6fae;--ip-bg:#0f3a47;--ip-line:#7fe3d055}:root[data-game="gta"][data-pal="vice86"][data-theme="light"]{--bg:oklch(97.5% 0.02 50);--surface:oklch(99.5% 0.006 60);--surface-2:oklch(94% 0.03 185);--border:oklch(87% 0.03 190);--border-strong:oklch(62% 0.1 190);--fg:oklch(25% 0.05 220);--muted:oklch(45% 0.045 210);--brand:oklch(48% 0.11 190);--accent:oklch(57% 0.2 355);--hit:oklch(88% 0.08 185);--night:#0b3442;--night-2:#062530;--sun-a:#ffd1a9;--sun-b:#ff6fae}:root[data-game="gta"][data-pal="vicenow"]:not([data-theme="light"]){--bg:oklch(13% 0.02 265);--surface:oklch(17% 0.025 265);--surface-2:oklch(21% 0.03 268);--border:oklch(29% 0.035 268);--border-strong:oklch(55% 0.16 320);--fg:oklch(96% 0.01 260);--muted:oklch(77% 0.03 260);--brand:oklch(86% 0.14 200);--accent:oklch(69% 0.26 330);--hit:oklch(40% 0.16 320);--night:#070a1a;--night-2:#04050f;--sun-a:#2de2ff;--sun-b:#ff2bd6;--ip-bg:#101530;--ip-line:#2de2ff44}:root[data-game="gta"][data-pal="vicenow"][data-theme="light"]{--bg:oklch(98% 0.005 260);--surface:oklch(100% 0 0);--surface-2:oklch(95% 0.012 260);--border:oklch(89% 0.012 260);--border-strong:oklch(60% 0.18 320);--fg:oklch(18% 0.03 265);--muted:oklch(44% 0.03 265);--brand:oklch(50% 0.2 330);--accent:oklch(52% 0.14 225);--hit:oklch(90% 0.08 320);--night:#070a1a;--night-2:#04050f;--sun-a:#2de2ff;--sun-b:#ff2bd6}
+.sun stop:first-child{stop-color:var(--sun-a)}.sun stop:last-child{stop-color:var(--sun-b)}.sun rect{fill:var(--night)}
+[data-game="gta"] .hero .chips a{background:color-mix(in oklch,var(--night) 88%,transparent)}
+.pal{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;font-size:13px;color:#fff}
+.pal>span{opacity:.8;margin-right:2px}
+.pal button{font:700 13px/1 inherit;font-family:inherit;color:#fff;background:color-mix(in oklch,var(--night) 70%,transparent);border:1px solid rgb(255 255 255 / .25);
+ border-radius:99px;padding:8px 12px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.pal button i{width:22px;height:10px;border-radius:99px;display:inline-block}
+.pal button[aria-pressed="true"]{border-color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.pal button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+:root[data-pal="vice86"] [data-game="gta"] .hero h1,[data-pal="vice86"] .hero h1{text-shadow:3px 3px 0 var(--sun-b),6px 6px 0 #0fb9b1}
+[data-pal="vicenow"] .hero h1{text-shadow:0 0 18px color-mix(in oklch,var(--sun-b) 70%,transparent)}
+.ref{position:relative;display:inline;text-decoration:underline dotted;text-decoration-color:var(--accent);text-underline-offset:3px;cursor:help;border-radius:3px}
+.ref:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ref.cc{text-decoration-color:var(--brand)}
+.ref.cc.first::after{content:"new";font:800 9px/1 var(--body,inherit);text-transform:uppercase;letter-spacing:.04em;vertical-align:super;margin-left:2px;color:var(--brand)}
+html[data-game="gta"]{overflow-x:clip}
+.ref .refb{display:none;max-width:calc(100vw - 24px);text-decoration:none;cursor:auto}
+.ref .refb::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
+.ref:hover>.refb,.ref:focus>.refb,.ref:focus-within>.refb{display:flex}
+.refb b{font-size:14px}.refb>span{font-size:13px}
+.aft{margin-top:12px;border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-2)}
+.aft>summary{cursor:pointer;list-style:none;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-height:44px}
+.aft>summary::-webkit-details-marker{display:none}
+.aft>summary span{font-weight:800;color:var(--accent)}.aft>summary span::before{content:"+ ";}.aft[open]>summary span::before{content:"– "}
+.aft>summary small{color:var(--muted);font-size:13px}
+.aft>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:12px}
+.aftb{padding:0 14px 14px;font-size:14px}
+.aftb h5,.acard h5{margin:14px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.aftb ul,.acard ul{margin:0;padding-left:1.1em}.aftb li+li,.acard li+li{margin-top:4px}
+.aftb a,.acard a,.todo a{font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;margin-left:6px;white-space:nowrap}
+.aftb a:hover,.acard a:hover,.todo a:hover{text-decoration:underline}
+.aftb .nb,.acard .nb{margin:8px 0 0;font-size:12px}
+.todo{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.todo li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.todo.ord{counter-reset:o}.todo.ord li::before{counter-increment:o;content:counter(o);font:800 14px/1 var(--sign,inherit);color:var(--accent);min-width:1.2em}
+.cf{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 6px;border-radius:99px;border:1px solid var(--border-strong);flex:none}
+.cf-high{background:color-mix(in oklch,var(--brand) 22%,transparent)}.cf-medium{opacity:.9}.cf-low{opacity:.65;border-style:dashed}
+.code{font:700 13px/1 ui-monospace,Consolas,monospace;padding:2px 6px;border-radius:6px;background:var(--surface);border:1px solid var(--border-strong)}
+.box.rlbox ul,.box.cast ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.box.rlbox small,.box.cast small{display:block;color:var(--muted);font-size:12px}
+.box.cast a{font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;margin-right:8px}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin-top:20px}
+.acard{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:16px;min-width:0}
+.acard h3{margin:0;font-size:22px}.acard header p{margin:4px 0 0;font-size:14px}
+.stars{display:block;color:var(--risk);font-size:13px;letter-spacing:1px}.stars i{font-style:normal;opacity:.25}
+.also{font-size:14px;margin:10px 0 0}.robt td{vertical-align:top}.robt td:nth-child(2){min-width:220px}.robt td:nth-child(3){min-width:150px}
+a.src{display:inline-block;margin:2px 8px 0 0;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}a.src:hover{text-decoration:underline}
+.jt td:nth-child(2){min-width:0}.jt td:nth-child(3){min-width:0;white-space:nowrap}.jt td:nth-child(4){min-width:210px}
+.jtips{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.gd{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px}.gd a{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;border:1px solid var(--border-strong);color:var(--fg);text-decoration:none;white-space:nowrap}.gd a:hover{border-color:var(--accent)}
+.m-stealth{color:var(--brand)}.m-loud{color:var(--gone)}.how{display:block;margin-top:4px;color:var(--muted)}
+</style><script>try{var p=localStorage.getItem("gg-pal");if(p)document.documentElement.setAttribute("data-pal",p)}catch(e){}</script><!--gs-motion--><style>:root{--gm-fast:110ms;--gm-mid:220ms;--gm-slow:320ms;--gm-out:cubic-bezier(.2,.8,.2,1);
+ --gm-in:cubic-bezier(.4,0,1,1);--gm-spring:cubic-bezier(.3,1.45,.55,1);--gm-acc:var(--acc,var(--a1,#e0a))}
+/* rendering: skip work for what is off screen (size is remembered once seen) */
+section.chapter,section.topic,section.vids,.ffw section,main>section.sec{content-visibility:auto;contain-intrinsic-size:auto 1600px}
+.vgc{content-visibility:auto;contain-intrinsic-size:auto 220px}
+section:target,section:has(:target){content-visibility:visible}
+/* lazy images fade in once decoded */
+html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ html.gm img.gm-ld{animation:gm-fade var(--gm-slow) var(--gm-out)}
+ ::view-transition-old(root){animation:gm-out var(--gm-fast) var(--gm-in) both}
+ ::view-transition-new(root){animation:gm-rise var(--gm-slow) var(--gm-out) both}
+ /* a view opening (plain :target, so it works with JavaScript off) */
+ .view:target,.view:has(:target),main:not(:has(.view:target,.view :target)) #home{animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ /* first screen: hero and home cards settle in, at most a short stagger */
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(-n+8){animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(2){animation-delay:30ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(3){animation-delay:60ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(4){animation-delay:90ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(n+5){animation-delay:120ms}
+ /* press: compress fast, spring back on release */
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,summary,.quick a,[role=button]){transition:transform var(--gm-mid) var(--gm-spring),background-color var(--gm-mid) var(--gm-out),color var(--gm-mid) var(--gm-out),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,.quick a,[role=button]):active,:where(button,.act,.chip,.vgchip,.btn,[role=button]).gm-p{transform:scale(.95);transition-duration:var(--gm-fast);transition-timing-function:var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a):active{transform:scale(.985);transition:transform var(--gm-fast) var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a){transition:transform var(--gm-mid) var(--gm-spring),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ /* ticked boxes pop */
+ input[type=checkbox]:checked{animation:gm-pop var(--gm-mid) var(--gm-spring)}
+ /* a jumped-to row glows once */
+ :where(.step,.trow,.tcard,tr,li.vg,.cfi):target{animation:gm-glow 1.4s var(--gm-out) .15s backwards}
+ /* popups: dialogs and their backdrop */
+ dialog[open]:not(#peek){animation:gm-pop-in var(--gm-mid) var(--gm-out)}
+ dialog[open]::backdrop{animation:gm-fade var(--gm-mid) var(--gm-out)}
+ #results:not([hidden]){animation:gm-drop var(--gm-mid) var(--gm-out)}
+}
+/* disclosures open by height (browsers that can animate to auto) */
+@supports (interpolate-size:allow-keywords){
+ @media (prefers-reduced-motion:no-preference){
+  :root{interpolate-size:allow-keywords}
+  details::details-content{block-size:0;overflow-y:clip;opacity:0;transition:block-size var(--gm-mid) var(--gm-out),opacity var(--gm-mid) var(--gm-out),content-visibility var(--gm-mid) allow-discrete}
+  details[open]::details-content{block-size:auto;opacity:1}
+ }
+}
+@media (prefers-reduced-motion:reduce){
+ .view:target,.view:has(:target){animation:gm-fade 120ms linear backwards}
+}
+@keyframes gm-rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes gm-out{to{opacity:0}}
+@keyframes gm-fade{from{opacity:0}}
+@keyframes gm-drop{from{opacity:0;transform:translateY(-6px)}}
+@keyframes gm-pop-in{from{opacity:0;transform:translateY(8px) scale(.97)}}
+@keyframes gm-pop{0%{transform:scale(.8)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes gm-glow{0%{box-shadow:0 0 0 3px color-mix(in oklab,var(--gm-acc) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}.gm-res{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:99990;display:flex;gap:10px;align-items:center;
+ width:max-content;max-width:min(640px,calc(100vw - 32px));padding:9px 10px 9px 14px;border-radius:12px;font:14px/1.4 system-ui,sans-serif;
+ background:var(--card,var(--panel,#1f2027));color:var(--text,var(--fg,#eee));border:1px solid var(--line,#8885);box-shadow:0 8px 28px #0007}
+.gm-res a{font-weight:700;color:var(--acc,var(--accent,#f0a))}.gm-res b{font-weight:700}
+.gm-res button{border:0;background:none;color:inherit;font-size:18px;line-height:1;cursor:pointer;padding:2px 6px;border-radius:6px}
+@media (prefers-reduced-motion:no-preference){.gm-res{animation:gm-res-in .22s cubic-bezier(.2,.7,.2,1)}
+ .gm-res.gm-res-out{opacity:0;transition:opacity .3s}@keyframes gm-res-in{from{opacity:0;transform:translate(-50%,-8px)}}}
+@media print{.gm-res{display:none}}.qf{position:fixed;top:62px;left:50%;transform:translateX(-50%);z-index:900;display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(10,10,14,.88);border:1px solid #2a2a34;backdrop-filter:blur(8px);font:600 13px system-ui,sans-serif}
+.qf button{border:0;background:none;color:#b9bdd0;padding:6px 12px;border-radius:99px;cursor:pointer;font:inherit;white-space:nowrap}.qf button[aria-pressed=true]{background:#ff5fa8;color:#0b0b10}
+@media(max-width:600px){.qf{top:auto;bottom:74px;font-size:12px}.qf button{padding:6px 9px}}
+html[data-qf=main] [data-qk]:not([data-qk=main]),html[data-qf=sub] [data-qk=side],html[data-qf=side] [data-qk]:not([data-qk=side]){display:none!important}</style><!--/gs-motion--><!--gs-pending--><style>#gs-pend{position:fixed;right:14px;top:132px;z-index:900;width:270px;max-height:calc(100vh - 230px);display:flex;flex-direction:column;
+ background:var(--panel,var(--surface,#101016));color:var(--fg,#e8e8ee);border:1px solid var(--line,var(--border,#2a2a34));border-radius:12px;
+ box-shadow:0 14px 40px #0008;font-size:.88rem}
+#gs-pend[hidden]{display:none}
+#gs-pend>button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;padding:10px 12px;font-weight:700}
+#gs-pend>button:focus-visible{outline:2px solid var(--acc,var(--a1,#e0a));outline-offset:-2px;border-radius:12px}
+#gs-pend .pn-n{margin-left:auto;min-width:22px;padding:1px 7px;border-radius:999px;background:var(--acc,var(--a1,#e0a));color:#fff;text-align:center;font-size:.8rem}
+#gs-pend .pn-body{overflow:auto;padding:0 12px 10px;overscroll-behavior:contain}
+#gs-pend.min .pn-body{display:none}
+#gs-pend h5{margin:8px 0 4px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut,var(--muted,#9a9aa8))}
+#gs-pend ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+#gs-pend a{display:block;padding:4px 6px;border-radius:6px;color:inherit;text-decoration:none;line-height:1.3}
+#gs-pend a:hover,#gs-pend a:focus-visible{background:var(--surface-2,#ffffff12)}
+#gs-pend .pn-done{color:var(--mut,#9a9aa8);padding:6px 0}
+@media (max-width:1180px){#gs-pend{top:auto;right:auto;left:14px;bottom:86px;width:min(300px,calc(100vw - 28px));max-height:50vh}#gs-pend:not(.open) .pn-body{display:none}}
+@media (prefers-reduced-motion:no-preference){#gs-pend{animation:gm-rise .32s cubic-bezier(.2,.8,.2,1) backwards}}
+@media print{#gs-pend{display:none}}</style><!--/gs-pending--><style>/*gs-tocq*/.toc-q{margin:0 0 4px 10px}.toc-q summary{cursor:pointer;padding:3px 10px;font-size:13px;color:var(--muted)}.toc-q a{font-size:13px;padding:3px 10px}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap"><style>/*gs-fonts*/html:root,html[data-game],html[data-game][data-theme]{--display:'Anton','Impact','Arial Narrow',sans-serif;--sign:'Anton','Impact','Arial Narrow',sans-serif;--cond:'Inter Tight',system-ui,sans-serif;--body:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace}body{font-family:var(--body)}h1,h2,.mast h1{font-family:var(--display);font-weight:400;letter-spacing:.01em}.num,.facts b,.stat span,time,code,kbd{font-family:var(--mono);font-variant-numeric:tabular-nums}</style></head><body><main><p><a href="index.html#s-watches">← Back to the guide</a></p><section class="topic" id="s-watches"><h2>Luxury watches</h2><p class="sub">30 hidden luxury watches found so far (34 in the game, 17 each for <span class="ref cc" tabindex="0">Jason<span class="ipb refb" role="tooltip"><i>Character</i><b>Jason Duval</b><span>Played by Dylan Rourke</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Dylan%20Rourke&amp;s=nm" target="_blank" rel="noopener noreferrer">Dylan Rourke on IMDb</a></span></span></span> and <span class="ref cc" tabindex="0">Lucia<span class="ipb refb" role="tooltip"><i>Character</i><b>Lucia Caminos</b><span>Played by Manni L. Perez</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Manni%20L.%20Perez&amp;s=nm" target="_blank" rel="noopener noreferrer">Manni L. Perez on IMDb</a></span></span></span>) and 10 store watches. Best done after the story: finding 10 unlocks a cheat to move time forward and 20 one to pause the time of day, and both only work once the story is finished.</p><h3 class="sec">How watches work</h3><div class="trows"><div class="trow" id="s-watches-0-0"><span id="s-watches--rows-0"></span><label><input type="checkbox" data-ck="s-watches-0-0"><span><span class="tt">Two kinds</span></span></label><div class="meta"><span class="pri-high">High priority</span></div><div class="pd">Store watches are under Accessories in clothing stores. Luxury watches are only found: key valuables in gang hideouts, in homes and in safes. Look for the gold watch icon; the counter goes up out of 34 and the watch goes straight to your wardrobe.</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=46" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-21-map.jpg" alt="Map still from the video at 0:46"></a><figcaption>Map &middot; video 0:46</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=25" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-21-area.jpg" alt="Area still from the video at 0:25"></a><figcaption>Area &middot; video 0:25</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=21" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-0-1"><span id="s-watches--rows-1"></span><label><input type="checkbox" data-ck="s-watches-0-1"><span><span class="tt">Check an operation&#x27;s key valuables</span></span></label><div class="meta"><span class="pri-high">High priority</span></div><div class="pd">Hover over an illegal operation on the map: its card lists its key valuables, so you can see if a watch is inside before you go.</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=128" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-127-map.jpg" alt="Map still from the video at 2:08"></a><figcaption>Map &middot; video 2:08</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=134" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-127-area.jpg" alt="Area still from the video at 2:14"></a><figcaption>Area &middot; video 2:14</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=127" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-0-2"><span id="s-watches--rows-2"></span><label><input type="checkbox" data-ck="s-watches-0-2"><span><span class="tt">Missed one? Hideouts restock</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">A watch you missed in a gang hideout comes back later.</div></div><div class="trow" id="s-watches-0-3"><span id="s-watches--rows-3"></span><label><input type="checkbox" data-ck="s-watches-0-3"><span><span class="tt">Some are Lucia&#x27;s only</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">17 are women&#x27;s models that only Lucia can wear, 17 are Jason&#x27;s. The VR gamer&#x27;s safe watch needs you to be playing as Lucia.</div></div><div class="trow" id="s-watches-0-4"><span id="s-watches--rows-4"></span><label><input type="checkbox" data-ck="s-watches-0-4"><span><span class="tt">Watches over $1,000 need a bank account</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">Store watches over $1,000 can only be paid through BuckMe.</div></div><div class="trow" id="s-watches-0-5"><span id="s-watches--rows-5"></span><label><input type="checkbox" data-ck="s-watches-0-5"><span><span class="tt">Cheats: 10 and 20 watches</span></span></label><div class="meta"><span class="pri-high">High priority</span><a class="ui-dim ui-focus" href="#w-5">Chapter 5</a></div><div class="pd">10 watches unlock Move Time Forward and 20 unlock pausing the time of day; both work after the story.</div><p class="rew igtp"><b>&#128247; Photo tip:</b> <details class="ipop igt"><summary>&#128247; Cheat codes are back in GTA VI.</summary><span class="ipb" role="note"><a href="#s-photos--rows-7" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/gta6intel/Df4qEwsCqqe.jpg" alt="Picture by @gta6intel"></a><span>Cheat codes are back in GTA VI. There are 61 cheats in story mode. Swipe for 17 D-pad combos and their unlock requirements, including $250,000, infinite ammo and changing the weather. Finish the main story first. Some cheats also require a </span><span class="ipa"><a href="#s-photos--rows-7" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-7" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/Df4qEwsCqqe/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @gta6intel &#8599;</a></span></span></details> <details class="ipop igt"><summary>&#128247; Sold $500,000 worth of vehicles in GTA VI?</summary><span class="ipb" role="note"><a href="#s-photos--rows-24" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/gta6intel/DgF1wAIjqVk.jpg" alt="Picture by @gta6intel"></a><span>Sold $500,000 worth of vehicles in GTA VI? You can unlock Dark Mirror and flip the world upside down. Swipe for its D-pad input, plus Videotape, Drunk and Raise Wanted Level. Finish the story and make a manual save before trying any of them</span><span class="ipa"><a href="#s-photos--rows-24" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-24" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/DgF1wAIjqVk/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @gta6intel &#8599;</a></span></span></details></p></div></div><h3 class="sec">Hidden luxury watches (30)</h3><div class="trows"><div class="trow" id="s-watches-1-0"><span id="s-watches--rows-6"></span><label><input type="checkbox" data-ck="s-watches-1-0"><span><span class="tt">Ark Royal Quantum (Capri, blue bedroom)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Middle house in Capri: in a safe on a drawer in the master bedroom with blue walls. (Nerpah)</div><div class="pfigs"><figure><a href="https://youtu.be/jFBYIzSsMU8?t=154" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/jFBYIzSsMU8-150-area.jpg" alt="Area still from the video at 2:34"></a><figcaption>Area &middot; video 2:34</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/jFBYIzSsMU8?t=150" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-1"><span id="s-watches--rows-7"></span><label><input type="checkbox" data-ck="s-watches-1-1"><span><span class="tt">Crowex Octane Elite (Watson Bay house)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Corner house on the sand by the water next to Watson Bay: upstairs bedroom safe, code 1886 (the route video gives the same code for Palmer Fishing Warehouse). (Nerpah)</div><p class="rew wl"><b>Codes:</b> <span class="codechip" tabindex="0" data-tip="How to unlock: Corner house on the sand by the water next to Watson Bay: upstairs bedroom safe, code 1886 (the route video gives the same code for Palmer Fishing Warehouse)." aria-label="Safe 1886. How to unlock: Corner house on the sand by the water next to Watson Bay: upstairs bedroom safe, code 1886 (the route video gives the same code for Palmer Fishing Warehouse).">(Safe 1886)<span class="ctip">How to unlock: Corner house on the sand by the water next to <span class="ref rl" tabindex="0">Watson Bay<span class="ipb refb" role="tooltip"><i>Real life</i><b>Cedar Key</b><span>38 of 39 GTADB landmark matches here are in Cedar Key.</span></span></span>: upstairs bedroom safe, code 1886 (the route video gives the same code for Palmer Fishing Warehouse).</span></span></p><div class="pfigs"><figure><a href="https://youtu.be/jFBYIzSsMU8?t=104" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/jFBYIzSsMU8-100-area.jpg" alt="Area still from the video at 1:44"></a><figcaption>Area &middot; video 1:44</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/jFBYIzSsMU8?t=100" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-2"><span id="s-watches--rows-8"></span><label><input type="checkbox" data-ck="s-watches-1-2"><span><span class="tt">Ark Royal Quantum (Mariana County gang house)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">One of the only houses in the grassland of Mariana County, held by the La Polilla Negra gang: fight them, then it is on the desk with three monitors. (Nerpah)</div><div class="pfigs"><figure><a href="https://youtu.be/jFBYIzSsMU8?t=69" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/jFBYIzSsMU8-65-area.jpg" alt="Area still from the video at 1:09"></a><figcaption>Area &middot; video 1:09</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/jFBYIzSsMU8?t=65" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-3"><span id="s-watches--rows-9"></span><label><input type="checkbox" data-ck="s-watches-1-3"><span><span class="tt">Crowex Octane Elite</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Palmer Fishing Warehouse hideout, Bobcat Key: north building, upstairs. Route: fight through, then the upstairs safe code is 1886. (Grand Theft Guides, Getaway Goblin)</div><p class="rew wl"><b>Codes:</b> <span class="codechip" tabindex="0" data-tip="How to unlock: Route: fight through, then the upstairs safe code is 1886." aria-label="Safe 1886. How to unlock: Route: fight through, then the upstairs safe code is 1886.">(Safe 1886)<span class="ctip">How to unlock: Route: fight through, then the upstairs safe code is 1886.</span></span></p><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=237" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-233-area.jpg" alt="Area still from the video at 3:57"></a><figcaption>Area &middot; video 3:57</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=233" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-4"><span id="s-watches--rows-10"></span><label><input type="checkbox" data-ck="s-watches-1-4"><span><span class="tt">Orca</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Kingpin Bowling hideout, Port Gellhorn: small table in the back room. Route: back rooms, small table; the office safe code is 030. (Grand Theft Guides, Getaway Goblin) Nerpah: Bowling alley back room, round table in the corner.</div><p class="rew wl"><b>Codes:</b> <span class="codechip" tabindex="0" data-tip="How to unlock: the office safe code is 030." aria-label="Safe 030. How to unlock: the office safe code is 030.">(Safe 030)<span class="ctip">How to unlock: the office safe code is 030.</span></span></p><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=189" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-185-area.jpg" alt="Area still from the video at 3:09"></a><figcaption>Area &middot; video 3:09</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=185" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-5"><span id="s-watches--rows-11"></span><label><input type="checkbox" data-ck="s-watches-1-5"><span><span class="tt">Plutus</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Purple apartment block by the airport (Park apartments): upstairs, vanity table by the bathroom. (Grand Theft Guides; names as heard)</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-6"><span id="s-watches--rows-12"></span><label><input type="checkbox" data-ck="s-watches-1-6"><span><span class="tt">Ark Royal Assure (airport)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Vice City International Airport: lost and found room next to the information desk. (Grand Theft Guides; names as heard)</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-7"><span id="s-watches--rows-13"></span><label><input type="checkbox" data-ck="s-watches-1-7"><span><span class="tt">Ambassador Breakfast</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Abandoned Marbell Hotel, Crosstown: the safe code is on a note on the roof, the safe is downstairs. Route: wait for the haunting, then the safe code is 955214 (note on the roof) for the ground-floor safe. (Grand Theft Guides, Getaway Goblin) Nerpah: Downtown building: the six-digit code is on a pamphlet on the roof floor, the big safe is on the second floor.</div><p class="rew wl"><b>Codes:</b> <span class="codechip" tabindex="0" data-tip="How to unlock: Route: wait for the haunting, then the safe code is 955214 (note on the roof) for the ground-floor safe. Abandoned Marbell Hotel, Crosstown: the safe code is on a note on the roof, the safe is downstairs. (Grand Theft Guides, Getaway Goblin) Nerpah: Downtown building: the six-digit code is on a pamphlet on the roof floor, the big safe is on the second floor." aria-label="Safe 955214. How to unlock: Route: wait for the haunting, then the safe code is 955214 (note on the roof) for the ground-floor safe. Abandoned Marbell Hotel, Crosstown: the safe code is on a note on the roof, the safe is downstairs. (Grand Theft Guides, Getaway Goblin) Nerpah: Downtown building: the six-digit code is on a pamphlet on the roof floor, the big safe is on the second floor.">(Safe 955214)<span class="ctip">How to unlock: Route: wait for the haunting, then the safe code is 955214 (note on the roof) for the ground-floor safe. Abandoned Marbell Hotel, <span class="ref rl" tabindex="0">Crosstown<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami</b><span>58 of 58 GTADB landmark matches here are in Miami.</span></span></span>: the safe code is on a note on the roof, the safe is downstairs. (Grand Theft Guides, Getaway Goblin) Nerpah: Downtown building: the six-digit code is on a pamphlet on the roof floor, the big safe is on the second floor.</span></span></p><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=113" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-109-area.jpg" alt="Area still from the video at 1:53"></a><figcaption>Area &middot; video 1:53</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=109" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-8"><span id="s-watches--rows-14"></span><label><input type="checkbox" data-ck="s-watches-1-8"><span><span class="tt">Assure, white gold and sapphire pave</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Saber shipping hideout, Balsero: upstairs office. Route: ride the yellow lift to the roof, go in, on a table. (Grand Theft Guides, Getaway Goblin) Nerpah: Balsero gang hideout (yellow icon on the map): fight through, it is on the desk in an office.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=75" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-71-area.jpg" alt="Area still from the video at 1:15"></a><figcaption>Area &middot; video 1:15</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=71" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-9"><span id="s-watches--rows-15"></span><label><input type="checkbox" data-ck="s-watches-1-9"><span><span class="tt">Novak Lauret Haute Grandeur (Little Cuba)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Nightstand safe in a blue apartment block on NW 4th Avenue, Little Cuba. Route: find the bathroom with a card, then the room next to it; the safe code shows in Focus (note or screen), or use a sticky bomb. (Grand Theft Guides, Getaway Goblin) Nerpah: Big corner house by the water in Little Cuba: bedroom next to the bathroom, small safe on the left nightstand.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=56" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-52-area.jpg" alt="Area still from the video at 0:56"></a><figcaption>Area &middot; video 0:56</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=52" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-10"><span id="s-watches--rows-16"></span><label><input type="checkbox" data-ck="s-watches-1-10"><span><span class="tt">Submerged</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Pool deck at Lux Artemis Heights, by the loungers. Route: Koko Blvd penthouse, right side as you go in (the Crowex Submerged Ratface). (Grand Theft Guides, Getaway Goblin)</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=134" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-130-area.jpg" alt="Area still from the video at 2:14"></a><figcaption>Area &middot; video 2:14</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=130" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-11"><span id="s-watches--rows-17"></span><label><input type="checkbox" data-ck="s-watches-1-11"><span><span class="tt">Kaleidoscope</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Mansion on Casanova Island: upstairs bedroom, side table by the red chair. (Grand Theft Guides; names as heard) Nerpah: Same three islands: right island, house at the top by the water, round table in the master bedroom.</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-12"><span id="s-watches--rows-18"></span><label><input type="checkbox" data-ck="s-watches-1-12"><span><span class="tt">Crowex Ambassador (Vespucci)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Downstairs in a modern house on Vespucci Island. Route: in the bedroom next to the mansion&#x27;s upstairs table. (Grand Theft Guides, Getaway Goblin) Nerpah: Middle island again, top-left house on the water: table next to the speakers in the entrance area.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=163" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-159-area.jpg" alt="Area still from the video at 2:43"></a><figcaption>Area &middot; video 2:43</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=159" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-13"><span id="s-watches--rows-19"></span><label><input type="checkbox" data-ck="s-watches-1-13"><span><span class="tt">Ark Royal Assure Chrono (Midori Alto)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Upstairs table in a house on Midori Alto Island. (Grand Theft Guides; names as heard)</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-14"><span id="s-watches--rows-20"></span><label><input type="checkbox" data-ck="s-watches-1-14"><span><span class="tt">Novak Lauret Argonaut (Capri)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Capri villa off Vela Rota: on a bed next to the shopping bags. Route: on the master bedroom bed. (Grand Theft Guides, Getaway Goblin) Nerpah: Capri house near the water on the left: on the master bedroom bed next to shopping bags.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=207" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-203-area.jpg" alt="Area still from the video at 3:27"></a><figcaption>Area &middot; video 3:27</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=203" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-15"><span id="s-watches--rows-21"></span><label><input type="checkbox" data-ck="s-watches-1-15"><span><span class="tt">Ark Royal Assure (Capri)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Capri villa off Vela Rota: bedroom nightstand. Route: second-floor bedroom, right-side table. (Grand Theft Guides, Getaway Goblin) Nerpah: Middle house in Capri: master bedroom, little round table next to gift bags.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=213" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-209-area.jpg" alt="Area still from the video at 3:33"></a><figcaption>Area &middot; video 3:33</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=209" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-16"><span id="s-watches--rows-22"></span><label><input type="checkbox" data-ck="s-watches-1-16"><span><span class="tt">Novak Lauret Argonaut (Catalan Quay)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Waterfront house on Catalan Quay: over the roof to the second-floor room by the pool. Route: climb the roof, enter by the balcony, on the blue outdoor sofa. (Grand Theft Guides, Getaway Goblin) Nerpah: Last house on the Catalan Quay peninsula: second floor nearest the pool, on the nightstand; jump from the roof to stay unseen.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=37" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-33-area.jpg" alt="Area still from the video at 0:37"></a><figcaption>Area &middot; video 0:37</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=33" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-17"><span id="s-watches--rows-23"></span><label><input type="checkbox" data-ck="s-watches-1-17"><span><span class="tt">Assure (Waning Sands)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">House on Mame Circle by the lake, Waning Sands: on a desk. Route: on the bedroom dresser. (Grand Theft Guides, Getaway Goblin) Nerpah: House with its backyard on the pond: master bedroom dresser across from the bed.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=183" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-179-area.jpg" alt="Area still from the video at 3:03"></a><figcaption>Area &middot; video 3:03</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=179" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-18"><span id="s-watches--rows-24"></span><label><input type="checkbox" data-ck="s-watches-1-18"><span><span class="tt">Assure (Bell Point)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Flooded building in Bell Point: wade in, wall safe. (Grand Theft Guides; names as heard)</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-19"><span id="s-watches--rows-25"></span><label><input type="checkbox" data-ck="s-watches-1-19"><span><span class="tt">Ambassador Sprunk</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Forest Fern Cabin at Lake Tallaloka: upstairs bedroom. (Grand Theft Guides; names as heard) Nerpah: Possibly the same: a Crowex Ambassador in the lakeside cluster at the top of the map, right of Lummox County: bottom middle house, left nightstand.</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-20"><span id="s-watches--rows-26"></span><label><input type="checkbox" data-ck="s-watches-1-20"><span><span class="tt">Alcazar</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Party house on Dolphin Drive, Key Lento area: upstairs, first bedroom on the left. (Grand Theft Guides; names as heard)</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=164" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-map.jpg" alt="Map still from the video at 2:44"></a><figcaption>Map &middot; video 2:44</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=167" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-163-area.jpg" alt="Area still from the video at 2:47"></a><figcaption>Area &middot; video 2:47</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=163" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-21"><span id="s-watches--rows-27"></span><label><input type="checkbox" data-ck="s-watches-1-21"><span><span class="tt">Ark Royal Quantum, titanium and grey</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">House north-west of Manatee&#x27;s Rest (a man playing VR): safe by the bathroom; play as Lucia. Route: the safe code is on a note, or use a sticky bomb. (Grand Theft Guides, Getaway Goblin) Nerpah: Key Lento, upper right of the island, house facing the water: small safe on the second floor under the white shelves, no code needed (he calls it an Octane Elite).</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=219" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-215-area.jpg" alt="Area still from the video at 3:39"></a><figcaption>Area &middot; video 3:39</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=215" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-22"><span id="s-watches--rows-28"></span><label><input type="checkbox" data-ck="s-watches-1-22"><span><span class="tt">Watch in the Gulf Street storage room</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Storage room off Gulf Street: look for the gold watch icon. (Getaway Goblin&#x27;s route) Nerpah: Port Vice City by the cruise ships: big storage room, on the shelf behind a teal-blue book.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=48" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-44-area.jpg" alt="Area still from the video at 0:48"></a><figcaption>Area &middot; video 0:48</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=44" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-23"><span id="s-watches--rows-29"></span><label><input type="checkbox" data-ck="s-watches-1-23"><span><span class="tt">Watch in the NW 4th Ave safe</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">The safe in the NW 4th Avenue apartment: code from a note or screen (Focus), or a sticky bomb. (Getaway Goblin&#x27;s route)</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=64" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-60-area.jpg" alt="Area still from the video at 1:04"></a><figcaption>Area &middot; video 1:04</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=60" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-24"><span id="s-watches--rows-30"></span><label><input type="checkbox" data-ck="s-watches-1-24"><span><span class="tt">Watch at Casa Guardia</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Go in through the roof to the top-floor office. (Getaway Goblin&#x27;s route)</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=88" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-84-area.jpg" alt="Area still from the video at 1:28"></a><figcaption>Area &middot; video 1:28</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=84" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-25"><span id="s-watches--rows-31"></span><label><input type="checkbox" data-ck="s-watches-1-25"><span><span class="tt">Watch at Emilio&#x27;s Auto Center</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Search the room where two men are talking for the safe code. (Getaway Goblin&#x27;s route) Nerpah: Possibly the same spot: Rock Ridge building by the interstate crossing, two men to fight, small safe on the work desk, no code.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=101" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-97-area.jpg" alt="Area still from the video at 1:41"></a><figcaption>Area &middot; video 1:41</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=97" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-26"><span id="s-watches--rows-32"></span><label><input type="checkbox" data-ck="s-watches-1-26"><span><span class="tt">Watch at the Rialto Causeway house</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Upstairs bedroom; your 10th watch unlocks Move Time Forward. (Getaway Goblin&#x27;s route)</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=143" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-139-area.jpg" alt="Area still from the video at 2:23"></a><figcaption>Area &middot; video 2:23</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=139" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-27"><span id="s-watches--rows-33"></span><label><input type="checkbox" data-ck="s-watches-1-27"><span><span class="tt">Ark Royal Assure Krono (Vespucci mansion)</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Go in carefully; on the upstairs table. (Getaway Goblin&#x27;s route) Nerpah: The three small islands between Bayside and Vice Beach: middle island, bottom-right house, upstairs master bedroom by the vase of flowers.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=153" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-149-area.jpg" alt="Area still from the video at 2:33"></a><figcaption>Area &middot; video 2:33</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=149" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-28"><span id="s-watches--rows-34"></span><label><input type="checkbox" data-ck="s-watches-1-28"><span><span class="tt">Watch at the Leaf Links mansion</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">In the garage with the white door next to the golf cart. (Getaway Goblin&#x27;s route) Nerpah: Golf-course island on the far right: in the garage of the right-hand house, next to the Vapid Brimstone Golfer (an Ark Royal Quantum).</div><p class="rew igtp"><b>&#128247; Photo tip:</b> <details class="ipop igt"><summary>&#128247; 8 hidden car locations to check in GTA VI Rampant...</summary><span class="ipb" role="note"><a href="#s-photos--rows-30" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/gta6intel/DgQz767CNcL.jpg" alt="Picture by @gta6intel"></a><span>8 hidden car locations to check in GTA VI Rampant Stallion Garage west of the Leith River in Waning Sands. Brimstone Golfer Garage on the east side of Leaf Links. Albany Hermes Southwest side of Hamlet. Albany Devanity Garage at a large coa</span><span class="ipa"><a href="#s-photos--rows-30" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-30" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/DgQz767CNcL/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @gta6intel &#8599;</a></span></span></details> <details class="ipop igt"><summary>&#128247; 3 Unique Custom Cars &amp; Their Locations in GTA 6!</summary><span class="ipb" role="note"><a href="#s-photos--rows-184" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/wiildeyy/DgOXmK_tEyj.jpg" alt="Picture by @wiildeyy"></a><span>3 Unique Custom Cars &amp; Their Locations in GTA 6! Rocket Slamvan Watson Bay Brimstone Golfer Leaf Links Declasse Bobcat Manifest Canyon That Rocket Slamvan is a beast!</span><span class="ipa"><a href="#s-photos--rows-184" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-184" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/DgOXmK_tEyj/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @wiildeyy &#8599;</a></span></span></details></p><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=170" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-166-area.jpg" alt="Area still from the video at 2:50"></a><figcaption>Area &middot; video 2:50</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=166" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-1-29"><span id="s-watches--rows-35"></span><label><input type="checkbox" data-ck="s-watches-1-29"><span><span class="tt">Watch in north Capri</span></span></label><div class="meta"><span class="pri-med">Medium priority</span></div><div class="pd">Upstairs bedroom of a house near the Xero gas station. (Getaway Goblin&#x27;s route) Nerpah: Capri house on the far left corner, backyard on the ocean: second floor main bedroom, nightstand.</div><div class="pfigs"><figure><a href="https://youtu.be/AfwGgX6Dulk?t=231" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/AfwGgX6Dulk-227-area.jpg" alt="Area still from the video at 3:51"></a><figcaption>Area &middot; video 3:51</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/AfwGgX6Dulk?t=227" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div></div><h3 class="sec">Store watches (10)</h3><div class="trows"><div class="trow" id="s-watches-2-0"><span id="s-watches--rows-36"></span><label><input type="checkbox" data-ck="s-watches-2-0"><span><span class="tt">Taki-O digital watch (Jason, 4 colours)</span></span></label><div class="meta"><span>Jason</span><span class="pri-low">Low priority</span></div><div class="pd">$60. Mid, Ocean Beach (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=45" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-44-map.jpg" alt="Map still from the video at 0:45"></a><figcaption>Map &middot; video 0:45</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=48" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-44-area.jpg" alt="Area still from the video at 0:48"></a><figcaption>Area &middot; video 0:48</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=44" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-1"><span id="s-watches--rows-37"></span><label><input type="checkbox" data-ck="s-watches-2-1"><span><span class="tt">Taki-O digital watch (Lucia, 5 colours)</span></span></label><div class="meta"><span>Lucia</span><span class="pri-low">Low priority</span></div><div class="pd">$60. Mid, Ocean Beach; black and red $75 (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=45" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-44-map.jpg" alt="Map still from the video at 0:45"></a><figcaption>Map &middot; video 0:45</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=48" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-44-area.jpg" alt="Area still from the video at 0:48"></a><figcaption>Area &middot; video 0:48</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=44" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-2"><span id="s-watches--rows-38"></span><label><input type="checkbox" data-ck="s-watches-2-2"><span><span class="tt">Taki-O digital watch, thrift</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$31. Hamlet Thrift: cheaper ($31-44); Lucia also gets gunmetal ($31) and bronze ($39) (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=46" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-60-map.jpg" alt="Map still from the video at 0:46"></a><figcaption>Map &middot; video 0:46</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=64" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-60-area.jpg" alt="Area still from the video at 1:04"></a><figcaption>Area &middot; video 1:04</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=60" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-3"><span id="s-watches--rows-39"></span><label><input type="checkbox" data-ck="s-watches-2-3"><span><span class="tt">Gold and yellow Taki-O</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$96. Aleen&#x27;s Thrift, on sale (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=96" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-80-map.jpg" alt="Map still from the video at 1:36"></a><figcaption>Map &middot; video 1:36</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=84" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-80-area.jpg" alt="Area still from the video at 1:24"></a><figcaption>Area &middot; video 1:24</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=80" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-4"><span id="s-watches--rows-40"></span><label><input type="checkbox" data-ck="s-watches-2-4"><span><span class="tt">Triple chronograph, gold and chestnut leather</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$21. Bargain World, Port Gellhorn: the cheapest watch found, on sale (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=96" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-86-map.jpg" alt="Map still from the video at 1:36"></a><figcaption>Map &middot; video 1:36</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=90" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-86-area.jpg" alt="Area still from the video at 1:30"></a><figcaption>Area &middot; video 1:30</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=86" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-5"><span id="s-watches--rows-41"></span><label><input type="checkbox" data-ck="s-watches-2-5"><span><span class="tt">Triple chronograph, gold chainlink</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$1,889. NOLA: the most expensive store watch; bank account needed (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=96" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-map.jpg" alt="Map still from the video at 1:36"></a><figcaption>Map &middot; video 1:36</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=99" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-area.jpg" alt="Area still from the video at 1:39"></a><figcaption>Area &middot; video 1:39</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=95" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-6"><span id="s-watches--rows-42"></span><label><input type="checkbox" data-ck="s-watches-2-6"><span><span class="tt">Triple chronograph, platinum chainlink</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$1,159. NOLA; bank account needed (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=96" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-map.jpg" alt="Map still from the video at 1:36"></a><figcaption>Map &middot; video 1:36</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=99" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-area.jpg" alt="Area still from the video at 1:39"></a><figcaption>Area &middot; video 1:39</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=95" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-7"><span id="s-watches--rows-43"></span><label><input type="checkbox" data-ck="s-watches-2-7"><span><span class="tt">Classic analog watch, golden brown or golden black</span></span></label><div class="meta"><span class="pri-low">Low priority</span></div><div class="pd">$839. NOLA; can be paid in cash (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=96" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-map.jpg" alt="Map still from the video at 1:36"></a><figcaption>Map &middot; video 1:36</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=99" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-95-area.jpg" alt="Area still from the video at 1:39"></a><figcaption>Area &middot; video 1:39</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=95" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-8"><span id="s-watches--rows-44"></span><label><input type="checkbox" data-ck="s-watches-2-8"><span><span class="tt">Triple chronograph, gunmetal chainlink</span></span></label><div class="meta"><span>Jason</span><span class="pri-low">Low priority</span></div><div class="pd">$1,050. Ferruccio Tucci; bank account needed (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=129" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-113-map.jpg" alt="Map still from the video at 2:09"></a><figcaption>Map &middot; video 2:09</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=117" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-113-area.jpg" alt="Area still from the video at 1:57"></a><figcaption>Area &middot; video 1:57</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=113" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div><div class="trow" id="s-watches-2-9"><span id="s-watches--rows-45"></span><label><input type="checkbox" data-ck="s-watches-2-9"><span><span class="tt">A-Rasso analog watch, black or brown leather</span></span></label><div class="meta"><span>Lucia</span><span class="pri-low">Low priority</span></div><div class="pd">$1,450. Ferruccio Tucci: Lucia&#x27;s best store watch (Grand Theft Guides; prices as read in the video).</div><div class="pfigs"><figure><a href="https://youtu.be/sA206xi6EoA?t=129" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-113-map.jpg" alt="Map still from the video at 2:09"></a><figcaption>Map &middot; video 2:09</figcaption></figure><figure><a href="https://youtu.be/sA206xi6EoA?t=117" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/sA206xi6EoA-113-area.jpg" alt="Area still from the video at 1:57"></a><figcaption>Area &middot; video 1:57</figcaption></figure></div><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/sA206xi6EoA?t=113" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span></div></div><h3 class="sec">From Instagram<small>Tips this guide did not cover yet, each from one creator&#x27;s post (single source: check in game). Text is read from their picture; tap a picture for its map spot.</small></h3><div class="trows"><div class="trow" id="s-watches-3-0"><span id="s-watches--rows-46"></span><label><input type="checkbox" data-ck="s-watches-3-0"><span><span class="tt">Part 2 of the GTA VI watch hunt Four more watches with...</span></span></label><div class="meta"></div><details class="igfig"><summary title="Map and guide links for this picture"><img loading="lazy" decoding="async" src="instagram/gta6intel/DgTaQQUoBu-.jpg" alt="Part 2 of the GTA VI watch hunt Four more watches with..."><span class="igm">&#128247; Tap for map &amp; guide</span></summary><div class="igmenu"><span class="mut">No map place found in the caption yet (set "pin" for this post in unified/instagram_gta-6.json).</span><a href="https://www.instagram.com/p/DgTaQQUoBu-/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post by @gta6intel &#8599;</a><i class="igdk" hidden data-code="DgTaQQUoBu-" data-k=""></i></div></details><p class="igcr">Picture and caption: <b>@gta6intel</b> on Instagram &middot; 2026-11-18 &middot; <a href="https://www.instagram.com/p/DgTaQQUoBu-/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post &#8599;</a></p><div class="pd">Part 2 of the GTA VI watch hunt Four more watches with reported pickup spots. Emerald Royal Oak West Capri Silver Day-Date Northwest Capri Black Ceramic Royal Oak Vice City Airport Gold Omega Speedmaster Capri town centre Save this for your next trip to Capri. Emerald or Black Ceramic?</div></div><div class="trow" id="s-watches-3-1"><span id="s-watches--rows-47"></span><label><input type="checkbox" data-ck="s-watches-3-1"><span><span class="tt">Vicecity Easter Egg $1,400 + A Luxury Watch</span></span></label><div class="meta"></div><details class="igfig"><summary title="Map and guide links for this picture"><img loading="lazy" decoding="async" src="instagram/wiildeyy/DgOIVdhNrbL.jpg" alt="Vicecity Easter Egg $1,400 + A Luxury Watch"><span class="igm">&#128247; Tap for map &amp; guide</span></summary><div class="igmenu"><a class="igb1" href="map/index.html#pin=g998">&#128506; Show on the map</a><a href="map/index.html#pin=g998" target="_blank" rel="noopener" data-nopeek>Map in a new tab &#8599;</a><a href="https://www.instagram.com/p/DgOIVdhNrbL/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post by @wiildeyy &#8599;</a><i class="igdk" hidden data-code="DgOIVdhNrbL" data-k=""></i></div></details><p class="igcr">Picture and caption: <b>@wiildeyy</b> on Instagram &middot; 2026-11-26 &middot; <a href="https://www.instagram.com/p/DgOIVdhNrbL/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post &#8599;</a></p><div class="pd">Text in the picture: VICECITY / EASTER EGG / $1,400 + A LUXURY WATCH / Balsero / Rockridge / FIND THE / WORKSHOP / Vice City / in Vice City. / Little Cuba / Salton / User-defined hand / signal confirmed. / GO INSIDE / FLIP IT OFF / Enter through the grey door / Lock on and give it the finger / and speak to Domestobot. / to open its hidden com partment.</div></div><div class="trow" id="s-watches-3-2"><span id="s-watches--rows-48"></span><label><input type="checkbox" data-ck="s-watches-3-2"><span><span class="tt">Stars Certfi Rose Gold Rolex &amp; S10.000 Silver Card</span></span></label><div class="meta"></div><details class="igfig"><summary title="Map and guide links for this picture"><img loading="lazy" decoding="async" src="instagram/wiildeyy/DgTaB3wtUvP.jpg" alt="Stars Certfi Rose Gold Rolex &amp; S10.000 Silver Card"><span class="igm">&#128247; Tap for map &amp; guide</span></summary><div class="igmenu"><span class="mut">No map place found in the caption yet (set "pin" for this post in unified/instagram_gta-6.json).</span><a href="https://www.instagram.com/p/DgTaB3wtUvP/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post by @wiildeyy &#8599;</a><i class="igdk" hidden data-code="DgTaB3wtUvP" data-k=""></i></div></details><p class="igcr">Picture and caption: <b>@wiildeyy</b> on Instagram &middot; 2026-11-28 &middot; <a href="https://www.instagram.com/p/DgTaB3wtUvP/" target="_blank" rel="noopener noreferrer" data-nopeek>Original post &#8599;</a></p><div class="pd">Text in the picture: STARS CERTFI / ROSE GOLD ROLEX / &amp; S10.000 SILVER CARD / PORT VICECITY / HEAD TO PORT VICECITY / Climb the ladder beside / the terminal. / Port Vioe City / REACH THE GARAGE / Cross the rooftop,drop down / and lift the garage door. / COLLECT THE SILVER CARD / Look behind the desk for / the $10,000 card. / CLAIM THE WATCH / Check the bottom shelf by / the coloured binders. / GTAVI LOCATION GUIDE</div></div></div></section></main></body></html>

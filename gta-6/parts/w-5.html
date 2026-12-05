@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en" data-base="../" data-game="gta"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Part · GTA 6 Walkthrough: missables, secret items and every chapter</title><meta name="description" content="Fan-made GTA 6 walkthrough: all five chapters in order, per-chapter missables and secret items, choices, unique weapons, topic pages, video guides and a companion map."><meta name="color-scheme" content="light dark"><meta property="og:title" content="GTA 6 Walkthrough: missables, secret items and every chapter"><meta property="og:description" content="Fan-made GTA 6 walkthrough: all five chapters in order, per-chapter missables and secret items, choices, unique weapons, topic pages, video guides and a companion map."><meta property="og:type" content="website"><meta property="og:url" content="https://jcodomo.github.io/game-guides/gta-6/"><meta property="og:image" content="https://jcodomo.github.io/game-guides/gta-6/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>
+:root{--bg:oklch(97.5% 0.006 220);--surface:oklch(99.5% 0.003 220);--surface-2:oklch(95% 0.01 220);--fg:oklch(24% 0.03 230);
+--muted:oklch(46% 0.02 230);--border:oklch(88% 0.012 225);--border-strong:oklch(70% 0.02 225);--brand:oklch(42% 0.07 210);
+--accent:oklch(70% 0.14 75);--hit:oklch(88% 0.09 85);--gta:oklch(62% 0.21 355);--gta-2:oklch(74% 0.16 55);--ff:oklch(36% 0.06 215);
+--gone:oklch(52% 0.19 25);--risk:oklch(55% 0.13 70);
+--k-story:oklch(55% 0.12 250);--k-missable:oklch(55% 0.19 25);--k-time:oklch(62% 0.15 60);--k-ponr:oklch(45% 0.17 15);
+--k-finale:oklch(50% 0.15 300);--k-money:oklch(55% 0.13 150);--k-loot:oklch(58% 0.13 95);--k-choice:oklch(55% 0.14 320);
+--k-setup:oklch(55% 0.06 230);--k-optional:oklch(65% 0.02 230);
+--r1:6px;--r2:12px;--r3:18px;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;
+--display:"Anton",Georgia,serif;--sign:"Anton","Arial Narrow",sans-serif;
+--body:"Inter Tight",Verdana,sans-serif;--t-sm:14px;--t-base:16px;--t-md:19px;--t-lg:24px;--t-xl:clamp(34px,6vw,56px);
+--ease:cubic-bezier(.2,.7,.2,1);--d-fast:120ms;--d-base:200ms;
+--ui-focus-color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:oklch(17% 0.015 230);--surface:oklch(21% 0.016 230);
+--surface-2:oklch(25% 0.018 230);--fg:oklch(93% 0.01 220);--muted:oklch(72% 0.02 225);--border:oklch(32% 0.02 230);
+--border-strong:oklch(48% 0.02 230);--brand:oklch(78% 0.08 205);--accent:oklch(80% 0.12 80);--hit:oklch(42% 0.08 80);
+--gone:oklch(72% 0.15 25);--risk:oklch(80% 0.12 75)}}
+:root[data-theme="dark"]{--bg:oklch(17% 0.015 230);--surface:oklch(21% 0.016 230);--surface-2:oklch(25% 0.018 230);
+--fg:oklch(93% 0.01 220);--muted:oklch(72% 0.02 225);--border:oklch(32% 0.02 230);--border-strong:oklch(48% 0.02 230);
+--brand:oklch(78% 0.08 205);--accent:oklch(80% 0.12 80);--hit:oklch(42% 0.08 80);--gone:oklch(72% 0.15 25);--risk:oklch(80% 0.12 75)}
+:root[data-theme="light"]{color-scheme:light}:root[data-theme="dark"],:root[data-game="gta"]:not([data-theme="light"]){color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--t-base)/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}a:hover{text-decoration-thickness:2px}
+h1,h2,h3{text-wrap:balance}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:var(--s4);top:-60px;background:var(--surface);padding:var(--s2) var(--s3);border-radius:var(--r1);z-index:50}
+.skip:focus{top:var(--s2)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in oklch,var(--bg) 88%,transparent);backdrop-filter:blur(10px);
+border-bottom:1px solid var(--border)}
+.bar-in{max-width:1180px;margin:0 auto;padding:var(--s3) var(--s4);display:flex;gap:var(--s4);align-items:center}
+.brandmark{font:400 var(--t-md)/1 var(--display);color:var(--fg);text-decoration:none;white-space:nowrap;padding:6px 4px;border-radius:var(--r1)}.brandmark:hover{background:var(--surface-2)}
+.bar nav{display:flex;gap:var(--s1);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.bar nav a{padding:6px 10px;border-radius:var(--r1);color:var(--muted);text-decoration:none;font-size:var(--t-sm);white-space:nowrap}
+.bar nav a:hover{color:var(--fg);background:var(--surface-2)}
+.bar .sp{flex:1}
+.bar nav{min-width:0}.themebtn{flex:none}
+@media(max-width:640px){.bar nav{display:none}.bar .sp{display:none}.search.compact{max-width:none;flex:1}.bar-in{gap:var(--s3)}}
+.themebtn{border:1px solid var(--border);background:var(--surface);color:var(--fg);border-radius:var(--r1);padding:6px 10px;font:inherit;font-size:var(--t-sm);cursor:pointer}
+/* search */
+.search{position:relative;width:100%}
+.search input{width:100%;font:inherit;font-size:var(--t-md);color:var(--fg);background:var(--surface);border:1px solid var(--border-strong);
+border-radius:var(--r2);padding:14px 16px 14px 46px;outline:none}
+.search.compact input{font-size:var(--t-base);padding:8px 12px 8px 38px;border-radius:var(--r1)}
+.search svg.mag{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search.compact svg.mag{left:12px}
+.search kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:12px/1 var(--body);color:var(--muted);
+border:1px solid var(--border);border-radius:4px;padding:3px 6px}
+.search input:focus~kbd,.search input:not(:placeholder-shown)~kbd{display:none}
+.results{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--r2);
+box-shadow:0 18px 40px -18px oklch(20% 0.03 230 / .35);max-height:min(70vh,560px);overflow:auto;z-index:30;padding:var(--s1)}
+.results[hidden]{display:none}
+.results a{display:block;padding:10px 12px;border-radius:var(--r1);color:var(--fg);text-decoration:none}
+.results a[aria-selected="true"],.results a:hover{background:var(--surface-2)}
+.results .rt{font-weight:700}
+.results .rs{display:block;font-size:13px;color:var(--muted)}
+.results .rx{display:block;font-size:var(--t-sm);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.results mark{background:var(--hit);color:inherit;border-radius:2px}
+.results .none{padding:12px;color:var(--muted);font-size:var(--t-sm)}
+.search.compact{max-width:340px}
+/* layout */
+main{max-width:1180px;margin:0 auto;padding:var(--s7) var(--s4) var(--s8)}
+.hub{max-width:1040px}
+.hub h1{font:400 var(--t-xl)/1.05 var(--display);margin:0}
+.lede{color:var(--muted);max-width:60ch;margin:var(--s3) 0 var(--s5)}
+.hub .search{max-width:680px}
+.game{margin-top:var(--s8)}
+.game-h{display:flex;align-items:baseline;gap:var(--s3);flex-wrap:wrap;border-bottom:1px solid var(--border);padding-bottom:var(--s2);margin-bottom:var(--s5)}
+.game-h h2{font:400 var(--t-lg)/1.2 var(--display);margin:0}
+.game-h p{margin:0;color:var(--muted);font-size:var(--t-sm)}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--s5);align-items:stretch}
+@media(max-width:820px){.feature{grid-template-columns:minmax(0,1fr)}}
+a.lead{display:block;border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;background:var(--surface);color:inherit;text-decoration:none}
+a.lead svg{display:block;width:100%;height:auto}
+a.lead div{padding:var(--s4) var(--s5) var(--s5)}
+a.lead b{display:block;font:400 var(--t-lg)/1.2 var(--display)}
+a.lead span{display:block;color:var(--muted);margin-top:var(--s1)}
+a.lead:hover,a.card:hover{border-color:var(--border-strong)}
+.jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);align-content:start}
+.jump a{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:12px 14px;border:1px solid var(--border);
+border-radius:var(--r2);background:var(--surface);color:var(--fg);text-decoration:none;min-height:64px}
+.jump a span{font-weight:700}
+.jump a small{color:var(--muted);font-size:13px;line-height:1.3}
+.jump a.wide{grid-column:1/-1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--s4)}
+a.card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;background:var(--surface);color:inherit;text-decoration:none}
+a.card svg{display:block;width:100%;height:auto}
+a.card div{padding:var(--s3) var(--s4) var(--s4)}
+a.card b{display:block;font:400 var(--t-md)/1.25 var(--display)}
+a.card span{display:block;font-size:var(--t-sm);color:var(--muted);margin-top:var(--s1)}
+a.card em{display:inline-block;margin-top:var(--s2);font-style:normal;font-size:12px;font-weight:700;border:1px solid var(--border-strong);border-radius:99px;padding:1px 8px}
+footer.site{max-width:1180px;margin:0 auto;padding:var(--s5) var(--s4) var(--s7);border-top:1px solid var(--border);font-size:13px;color:var(--muted)}
+footer.site p{margin:0 0 var(--s2);max-width:90ch}
+/* walkthrough page */
+.hero{border-bottom:1px solid var(--border);background:var(--surface)}
+.hero-in{max-width:1180px;margin:0 auto;padding:var(--s7) var(--s4) var(--s6);display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:var(--s6);align-items:end}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}.hero-in svg{display:none}}
+.hero h1{font:800 clamp(44px,8vw,84px)/.92 var(--sign);letter-spacing:.01em;margin:0;text-transform:uppercase}
+.hero p{color:var(--muted);max-width:62ch;margin:var(--s3) 0 0}
+.hero svg{width:100%;height:auto;border-radius:var(--r2)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
+.chips a{display:inline-flex;gap:var(--s2);align-items:center;padding:6px 12px;border:1px solid var(--border);border-radius:99px;color:var(--fg);
+text-decoration:none;font-size:var(--t-sm);background:var(--bg)}
+.chips a b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--s4);display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--s6)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.toc{position:sticky;top:72px;align-self:start;max-height:calc(100vh - 90px);overflow:auto;padding:var(--s6) 0;font-size:var(--t-sm)}
+.toc p{margin:var(--s4) 0 var(--s1);color:var(--muted);font-size:13px}
+.toc a{display:block;padding:5px 10px;border-radius:var(--r1);color:var(--fg);text-decoration:none;line-height:1.35}
+.toc a:hover{background:var(--surface-2)}
+.toc a[aria-current="true"]{background:var(--surface-2);box-shadow:inset 2px 0 0 var(--gta)}
+.chapter,.topic,.vids{padding:var(--s7) 0 var(--s4);border-bottom:1px solid var(--border)}
+.chapter>header h2,.topic>h2,.vids>h2{font:800 clamp(32px,4.5vw,46px)/1 var(--sign);text-transform:uppercase;letter-spacing:.01em;margin:0}
+.chapter>header .num{display:block;font:700 var(--t-sm)/1 var(--body);color:var(--muted);margin-bottom:var(--s2)}
+.chapter>header p,.topic>p.sub{color:var(--muted);max-width:70ch;margin:var(--s3) 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);margin:var(--s4) 0 0;padding:0}
+.facts div{display:flex;flex-direction:column}
+.facts dt{font-size:13px;color:var(--muted)}.facts dd{margin:0;font-weight:700}
+.prog{height:4px;background:var(--surface-2);border-radius:99px;margin-top:var(--s4);overflow:hidden;max-width:480px}
+.prog i{display:block;height:100%;width:0;background:var(--gta);border-radius:99px;transition:width var(--d-base) var(--ease)}
+.progtxt{font-size:13px;color:var(--muted);margin-top:var(--s1)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:var(--s6);margin-top:var(--s6);align-items:start}
+@media(max-width:1100px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+h3.sec{font:700 var(--t-md)/1.3 var(--body);margin:var(--s6) 0 var(--s3)}
+h3.sec:first-child{margin-top:0}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s2)}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:var(--s3);padding:var(--s4);border:1px solid var(--border);border-radius:var(--r2);background:var(--surface)}
+.step .n{display:flex;flex-direction:column;align-items:center;gap:6px;font:700 var(--t-sm)/1 var(--body);color:var(--muted);font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--gta);margin:0;cursor:pointer;flex:none;transition:transform 90ms var(--ease),box-shadow var(--d-fast) var(--ease)}input[type=checkbox]:active{transition-duration:0s;transform:scale(.84);box-shadow:0 0 0 4px color-mix(in oklch,var(--gta) 25%,transparent)}input[type=checkbox]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media (prefers-reduced-motion:reduce){input[type=checkbox]:active{transform:none}}
+.step h4{font:700 var(--t-base)/1.35 var(--body);margin:0}
+.step p,.step .pd{margin:var(--s2) 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
+.kind{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--fg)}
+.kind::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--kc,var(--k-optional))}
+.k-story{--kc:var(--k-story)}.k-missable{--kc:var(--k-missable)}.k-timesensitive{--kc:var(--k-time)}.k-pointofnoreturn{--kc:var(--k-ponr)}
+.k-finale{--kc:var(--k-finale)}.k-money{--kc:var(--k-money)}.k-loot{--kc:var(--k-loot)}.k-choice{--kc:var(--k-choice)}.k-setup{--kc:var(--k-setup)}
+.pri-high{color:var(--fg);font-weight:700}
+.rew{font-size:var(--t-sm)}.rew b{font-weight:700}
+.vid{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-sm);font-weight:700;text-decoration:none;margin-top:var(--s2)}
+.vid svg{flex:none}
+.done:not(.step){opacity:.55}.step.done>.n,.step.done>div>:not(.aft){opacity:.55}.done h4,.done .tt{text-decoration:line-through;text-decoration-thickness:1px}
+.side{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-gutter:stable;padding-right:4px;display:flex;flex-direction:column;gap:var(--s4)}
+@media(max-width:1100px){.side{position:static}}
+.box{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.box.end{border-color:var(--border-strong)}
+.box h3{font:700 var(--t-base)/1.3 var(--body);margin:0}
+.box h4{font:700 13px/1.3 var(--body);margin:var(--s4) 0 var(--s2);display:flex;justify-content:space-between;gap:var(--s2)}
+.box h4 small{font-weight:400;color:var(--muted)}
+.box .intro{font-size:var(--t-sm);color:var(--muted);margin:var(--s2) 0 0}
+.box ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s2)}
+.box li label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);align-items:start;font-size:var(--t-sm);line-height:1.4;cursor:pointer}
+.box li small{display:block;color:var(--muted);font-size:12px}
+.h-gone{color:var(--gone)}.h-secret{color:var(--brand)}.h-rec{color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.tag.gone{color:var(--gone)}.tag.risk{color:var(--risk)}
+.wrap>main,.cgrid>div,.side{min-width:0}.wrap>main{margin:0}
+.tw{position:relative;max-width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:var(--r2);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:var(--t-sm)}
+th{text-align:left;font-size:13px;color:var(--muted);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:12px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.what{min-width:220px}td.what label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);cursor:pointer}
+td.what small{display:block;color:var(--muted);margin-top:2px}
+td .ty{font-size:12px;font-weight:700;color:var(--muted)}
+details.choice{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s3) var(--s4)}
+details.choice+details.choice{margin-top:var(--s2)}
+details.choice summary{cursor:pointer;font-weight:700}
+details.choice summary small{display:block;font-weight:400;color:var(--muted)}
+details.choice p{margin:var(--s2) 0 0}
+ul.plain{margin:0;padding-left:1.1em}ul.plain li+li{margin-top:var(--s1)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+.trows{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--s3)}
+.trow{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.trow label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--s2);font-weight:700;cursor:pointer;line-height:1.35}
+.trow p,.trow .pd{margin:var(--s2) 0 0;font-size:var(--t-sm)}
+.topic h3.sec small{display:block;font-weight:400;color:var(--muted);font-size:var(--t-sm);margin-top:2px}
+.vlist{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;gap:var(--s3)}
+.vlist li{border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);padding:var(--s4)}
+.vlist h4{margin:0;font:700 var(--t-base)/1.35 var(--body)}
+.vlist p{margin:var(--s1) 0 0;font-size:var(--t-sm);color:var(--muted)}
+.pts{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);margin-top:var(--s2)}
+.pts a{font-size:13px;text-decoration:none;border:1px solid var(--border);border-radius:99px;padding:2px 10px;color:var(--fg)}
+.pts a b{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400;margin-right:4px}
+.mapcta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s4);align-items:center;border:1px solid var(--border-strong);border-radius:var(--r2);
+background:var(--surface);padding:var(--s4) var(--s5);margin-top:var(--s6)}
+.mapcta p{margin:var(--s1) 0 0;color:var(--muted);font-size:var(--t-sm)}
+.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:10px 16px;border-radius:var(--r1);background:var(--fg);color:var(--bg);font-weight:700;text-decoration:none;white-space:nowrap}
+.mut{color:var(--muted)}
+.step:target,.trow:target,tr:target td,.vlist li:target{background:color-mix(in oklch,var(--accent) 16%,var(--surface))}
+.step:target,.trow:target,.vlist li:target{border-color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.prog i{transition:none}}
+@media print{.bar,.toc,.side .box:not(.end){display:none}.wrap{display:block}}
+.pfigs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.pfigs figure{margin:0;width:min(240px,48%)}
+.pfigs img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line,#333);display:block;background:#0004}
+.pfigs figcaption{font-size:12px;opacity:.75;margin-top:3px}
+
+.resume{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--s3);max-width:680px;margin-top:var(--s4)}
+@media(max-width:640px){.resume{grid-template-columns:minmax(0,1fr)}}
+.resume a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--r2);background:var(--surface);color:var(--fg);text-decoration:none}
+.resume a small{color:var(--muted);font-size:12px;font-weight:700}.resume a b{font:400 var(--t-md)/1.25 var(--display)}.resume a span{color:var(--muted);font-size:var(--t-sm)}
+.mine{display:flex;flex-direction:column;justify-content:center;gap:6px;font-size:var(--t-sm);color:var(--muted)}
+.mine div{display:flex;justify-content:space-between;gap:8px}.mine b{color:var(--fg);font-variant-numeric:tabular-nums}
+.road{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:0 0 var(--s5)}
+@media(max-width:820px){.road{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.road .rd{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border:1px dashed var(--border);border-radius:var(--r2);color:var(--muted);text-decoration:none;min-height:58px}
+.road .rd b{font:400 20px/1 var(--display)}.road .rd small{font-size:12px;line-height:1.25}
+.road a.rd.on{border-style:solid;color:var(--fg);background:var(--surface)}.road a.rd.on:hover{border-color:var(--border-strong)}
+.subh{font:700 var(--t-sm)/1.3 var(--body);color:var(--muted);margin:var(--s6) 0 var(--s3);text-transform:none}
+.jump.ffj{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.jump.ffj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+:root[data-game="gta"]{--bg:#0b0712;--surface:#130c1d;--surface-2:#1c1229;
+--border:#2a1d3a;--border-strong:#ff3d8b80;--fg:#eee8f6;--muted:#a99cbc;
+--brand:#27d3c3;--accent:#ff3d8b;--hit:#ff5fa833;--gone:oklch(75% 0.16 20);--risk:oklch(85% 0.13 80);
+--night:#000;--night-2:#000;--sun-a:#ffb347;--sun-b:#ff5fa8;
+--display:"Anton","Pricedown","Anton",Impact,sans-serif;--body:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+--sign:"Anton","Arial Narrow",sans-serif}
+[data-game="gta"] h1,[data-game="gta"] h2,[data-game="gta"] h3{font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1.02}
+[data-game="gta"] h4{font-family:var(--body);font-weight:600;text-transform:none}
+[data-game="gta"] body{background:radial-gradient(1200px 600px at 80% -10%,#3a1450 0%,transparent 60%),var(--bg);background-attachment:fixed}
+[data-game="gta"] .meta span,[data-game="gta"] small,[data-game="gta"] .crumb{font-family:var(--mono);font-size:.78em;letter-spacing:.04em}
+[data-game="gta"] .step,[data-game="gta"] .ql-q,[data-game="gta"] .tcard{border-radius:14px}
+.codechip{position:relative;display:inline-block;margin-left:4px;padding:0 6px;border-radius:4px;border:1px solid color-mix(in oklch,var(--accent) 55%,transparent);
+color:var(--accent);font:700 .92em/1.5 ui-monospace,Consolas,monospace;cursor:help;white-space:nowrap}
+.codechip .ctip{display:none;margin-top:4px;padding:7px 9px;border-radius:8px;background:var(--bg);border:1px solid var(--brand);color:var(--fg);
+font:400 14px/1.45 var(--body);white-space:normal}
+.codechip:hover,.codechip:focus{white-space:normal}.codechip:hover .ctip,.codechip:focus .ctip{display:block}
+.rew.find{color:var(--muted)}.rew.find b{color:var(--fg)}
+.clbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#000}
+.cl main p:not(.wl),.cl main .acts,.cl main .meta,.cl main details,.cl main figure,.cl main img,.cl main .lo,.cl main small,.cl main .rew.find,.cl main .lede{display:none!important}
+.cl main .step{padding-top:6px;padding-bottom:6px}.cl main .step h4{margin:0}.cl main .wl{margin:2px 0 0}
+.ref.rl::before{content:"";display:inline-block;width:.95em;height:.95em;margin-right:3px;vertical-align:-.12em;background:var(--brand);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 5l6-2.5 8 2.5 6-2.5v16.5l-6 2.5-8-2.5-6 2.5zm6 .3v12.4l8 2.5V7.8z' fill-rule='evenodd'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 5l6-2.5 8 2.5 6-2.5v16.5l-6 2.5-8-2.5-6 2.5zm6 .3v12.4l8 2.5V7.8z' fill-rule='evenodd'/%3E%3C/svg%3E") center/contain no-repeat}
+html .cf{font-size:12px}
+@media (max-width:600px){html .ipb{position:fixed;left:10px;right:10px;top:auto;bottom:10px;width:auto;max-width:none;max-height:62vh;overflow:auto;z-index:90;box-shadow:0 -6px 30px #000c}input[type=checkbox]{width:24px;height:24px}a.vid,a.src{min-height:34px;display:inline-flex;align-items:center;padding-top:0;padding-bottom:0}small{font-size:13px}}
+:root[data-game="gta"][data-theme="light"]{--bg:oklch(97% 0.014 75);--surface:oklch(99.3% 0.006 75);--surface-2:oklch(94% 0.022 70);
+--border:oklch(87% 0.025 60);--border-strong:oklch(66% 0.07 25);--fg:oklch(23% 0.045 310);--muted:oklch(46% 0.04 320);
+--brand:oklch(47% 0.17 355);--accent:oklch(64% 0.17 45);--hit:oklch(88% 0.1 60);--gone:oklch(50% 0.19 25);--risk:oklch(50% 0.13 65)}
+[data-game="gta"] .bar{background:color-mix(in oklch,var(--bg) 82%,transparent)}
+[data-game="gta"] .hero{position:relative;overflow:hidden;background:var(--night);border-bottom:0;color:#fff}
+[data-game="gta"] .hero .sun{position:absolute;right:-40px;bottom:0;width:min(520px,62vw);height:auto;pointer-events:none}
+[data-game="gta"] .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56px;background:var(--night-2);
+border-top:2px solid var(--sun-b)}
+[data-game="gta"] .hero-in{position:relative;z-index:1;grid-template-columns:minmax(0,1fr);padding-bottom:104px}
+[data-game="gta"] .hero h1{color:#fff;font-size:clamp(52px,9vw,104px)}
+[data-game="gta"] .hero p{color:#f4d9e8;max-width:56ch}
+[data-game="gta"] .hero .chips a{background:rgb(36 17 58 / .88);border-color:rgb(255 255 255 / .22);color:#fff}
+[data-game="gta"] .hero .chips a b{color:#ffc9de}
+[data-game="gta"] .hero .chips a:hover{background:rgb(255 255 255 / .12)}
+[data-game="gta"] .chapter>header .num{font:800 var(--t-md)/1 var(--sign);color:var(--accent);letter-spacing:.02em}
+[data-game="gta"] .chapter>header h2,[data-game="gta"] .topic>h2,[data-game="gta"] .vids>h2{font-size:clamp(38px,5.5vw,60px)}
+[data-game="gta"] .chapter>header h2::after,[data-game="gta"] .topic>h2::after,[data-game="gta"] .vids>h2::after{content:"";display:block;
+width:72px;height:3px;margin-top:12px;background:linear-gradient(90deg,var(--sun-b),var(--sun-a));border-radius:2px}
+[data-game="gta"] .step .n span{font:800 26px/1 var(--sign);color:var(--accent)}
+[data-game="gta"] .step{transition:border-color var(--d-base) var(--ease)}
+[data-game="gta"] .step:hover{border-color:var(--border-strong)}
+[data-game="gta"] .box.end{background:var(--surface-2);border-color:var(--border-strong)}
+[data-game="gta"] .box.end>h3{font:800 24px/1.05 var(--sign);text-transform:uppercase}
+[data-game="gta"] .mapcta{background:var(--surface-2)}
+[data-game="gta"] .btn{background:var(--accent);color:var(--night-2)}
+[data-game="gta"] .prog i{background:linear-gradient(90deg,var(--sun-b),var(--sun-a))}
+[data-game="gta"] .acts{display:flex;flex-wrap:wrap;gap:4px 16px}
+[data-game="gta"] .maplk{color:var(--accent)}
+.acts{display:flex;flex-wrap:wrap;gap:4px 16px}
+.stl>summary{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;text-decoration:none;padding:1px 9px;
+border-radius:99px;border:1px solid var(--border-strong);color:var(--fg)}
+.stl>summary::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--fg);opacity:.35;box-shadow:inset 0 0 0 2px var(--bg)}
+.stl[open]>summary{background:var(--surface-2)}
+.ipb ul{margin:0;padding-left:1.1em;font-size:13px}.ipb li+li{margin-top:4px}
+.lo{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--surface-2);font-size:14px}
+.lo b{display:block;font-size:13px;margin-bottom:4px}.lo ul{margin:0;padding-left:1.1em}.lo li+li{margin-top:2px}
+.ipop{display:inline;position:relative}.ipop>summary{display:inline;cursor:pointer;list-style:none;font-weight:700;text-decoration:underline dotted;text-underline-offset:3px}.ipop>summary::-webkit-details-marker{display:none}.ipop[open]>summary{text-decoration-style:solid}.ipop:not([open])>.ipb{display:none}.ipop::details-content{display:inline}.ipb{position:absolute;z-index:40;left:0;top:calc(100% + 6px);width:min(320px,80vw);display:flex;flex-direction:column;gap:6px;padding:12px 14px;border-radius:12px;font-weight:400;line-height:1.45;background:var(--ip-bg,#1d1530);color:var(--ip-fg,#f4ecf7);border:1px solid var(--ip-line,#ffffff33);box-shadow:0 16px 36px -14px #000a}.rl{font-size:.86em;opacity:.7}.ipb i{font-style:normal;font-size:12px;opacity:.75}.ipa{display:flex;flex-wrap:wrap;gap:6px}.ipm a{display:block;font-size:12.5px;color:inherit;padding:2px 0;text-decoration:underline dotted;text-underline-offset:2px}.ipm a:hover{text-decoration-style:solid}.ipb{max-height:min(70vh,520px);overflow:auto}.ipa a{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1px solid var(--ip-line,#ffffff44);color:inherit;text-decoration:none}.ipa a:hover{background:#ffffff1a}.igt>summary{font-weight:600}.ipb img{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:8px;margin:2px 0 6px;background:#0003}.igl .ipop>summary{font-weight:600}.igsep{opacity:.5}.igfig{display:block;margin:6px 0 8px;border-radius:10px;border:1px solid var(--line,#8884);position:relative}.igfig>summary{list-style:none;cursor:pointer;position:relative;display:block;border-radius:10px;overflow:hidden}.igfig>summary::-webkit-details-marker{display:none}.igfig>summary:focus-visible{outline:2px solid var(--acc,#e86);outline-offset:2px}.igfig img{display:block;width:100%;max-height:520px;object-fit:contain;background:#0004;transition:transform .25s ease}.igfig>summary:hover img{transform:scale(1.015)}.igfig .igm{position:absolute;left:8px;bottom:8px;padding:4px 10px;border-radius:99px;background:#000c;color:#fff;font-size:12px;font-weight:600}.igfig[open] .igm{background:var(--acc,#e86);color:#111}.igmenu{display:flex;flex-direction:column;gap:6px;padding:10px 12px 12px;animation:igin .18s ease-out}@keyframes igin{from{opacity:0;transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){.igmenu{animation:none}}.igmenu>a{font-weight:600}.igmenu .igb1{align-self:flex-start;padding:6px 12px;border-radius:99px;background:var(--acc,#e86);color:#111;text-decoration:none}.igh{margin-top:4px;font-size:13px}.igul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}.igul li{display:flex;gap:10px;justify-content:space-between;align-items:baseline;font-size:13px;border-top:1px solid var(--line,#8883);padding-top:4px}.igla{display:flex;gap:10px;flex:none;font-weight:600}.igcr{font-size:12px;opacity:.8;margin:0 0 6px}.ipb .ipa a+a{margin-left:10px}.igfig .ign{position:absolute;right:8px;top:8px;padding:2px 8px;border-radius:99px;background:#000c;color:#fff;font-size:12px;font-weight:600}.igstrip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scroll-snap-type:x mandatory}.igstrip a{flex:none;width:88px;scroll-snap-align:start;border-radius:6px;overflow:hidden;border:1px solid var(--line,#8884)}.igstrip img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .2s ease}.igstrip a:hover img{transform:scale(1.05)}.igg{margin:10px 0 22px}.igg-h{font-size:14px;margin:0 0 8px;opacity:.9}.igg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}.igg-c{position:relative;display:block;aspect-ratio:1;border-radius:8px;overflow:hidden;border:1px solid var(--line,#8884);background:#0003}.igg-c img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s ease}.igg-c:hover img,.igg-c:focus-visible img{transform:scale(1.06)}.igg-c:focus-visible{outline:2px solid var(--acc,#e86);outline-offset:2px}.igg-n{position:absolute;right:4px;top:4px;padding:0 6px;border-radius:99px;background:#000c;color:#fff;font:600 11px/18px system-ui,sans-serif}@media(prefers-reduced-motion:reduce){.igg-c img{transition:none}}.igdone{opacity:.6}.igdone .igfig>summary::after{content:'\2713  done';position:absolute;right:8px;bottom:8px;padding:3px 9px;border-radius:99px;background:#2a9d4a;color:#fff;font:600 12px system-ui,sans-serif}.igg-c.igdone::after{content:'\2713';position:absolute;left:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#2a9d4a;color:#fff;font:700 12px/18px system-ui,sans-serif;text-align:center}.igg-c.igdone{opacity:.5}
+#peek{width:min(1000px,96vw);max-width:none;max-height:92vh;padding:0;border:1px solid var(--border,var(--line));border-radius:16px;
+background:var(--surface,var(--panel));color:var(--fg);box-shadow:0 30px 90px #000c;overflow:hidden;flex-direction:column}
+#peek[open]{display:flex;animation:pkin .2s cubic-bezier(.2,.7,.2,1)}
+#peek::backdrop{background:#000b}
+@keyframes pkin{from{opacity:0;transform:translateY(10px) scale(.985)}}
+@media(prefers-reduced-motion:reduce){#peek[open]{animation:pkfade .15s linear}@keyframes pkfade{from{opacity:0}}}
+#peek.pk-map{width:96vw;height:92vh}#peek.pk-map .pk-b{padding:0;overflow:hidden;display:flex}
+.pk-map iframe{flex:1;width:100%;border:0;background:#000}
+.pk-h{display:flex;gap:8px;align-items:center;padding:10px 12px 10px 16px;border-bottom:1px solid var(--border,var(--line));flex:none}
+.pk-h h2{flex:1;min-width:0;margin:0;font-size:17px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk-h button,.pk-h a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;
+border:1px solid var(--border,var(--line));background:var(--surface-2,var(--panel2));color:var(--fg);font:600 13px/1 inherit;font-family:inherit;
+text-decoration:none;cursor:pointer;transition:transform .09s cubic-bezier(.2,.7,.2,1),border-color .12s}
+.pk-h button:hover,.pk-h a:hover{border-color:var(--accent,var(--a1))}
+.pk-h button:active,.pk-h a:active{transform:scale(.95)}
+.pk-h .pk-x{width:36px;padding:0;justify-content:center;font-size:20px}
+.pk-h [hidden]{display:none}
+.pk-b{flex:1;overflow:auto;padding:16px 20px 24px;overscroll-behavior:contain}
+.pk-vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;margin:0 0 16px}
+.pk-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pk-yt .vg-play{display:none}.pk-b .wthero{border:0;background:none;border-radius:0}.pk-b .wth{padding:0 0 6px}.pk-b .wth h1{display:none}.pk-b .wtbg{display:none}.pk-b .crumb,.pk-b .pn,.pk-b noscript{display:none}.pk-b .view{display:block}
+.pk-b>div>.step,.pk-b>div>li{list-style:none}.pk-b h1{font-size:26px;margin:.1em 0 .3em}
+.pk-note{font-size:13px;color:var(--muted,var(--mut));margin:-8px 0 14px}
+@media(max-width:640px){#peek{width:100vw;max-height:94vh;margin:auto 0 0;border-radius:16px 16px 0 0}
+#peek.pk-map{height:94vh}.pk-b{padding:14px 14px 22px}}
+.vgchip{display:inline-flex;align-items:center;gap:4px;margin:6px 6px 0 0;font-size:12.5px;font-weight:650;padding:4px 11px;border-radius:999px;
+text-decoration:none;border:1px solid color-mix(in srgb,#ff5fa8 50%,transparent);color:#ff8fc0;background:#ff5fa814}
+.vgchip:hover{background:#ff5fa82a}
+.vgcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin:8px 0 4px}
+.vgc{display:grid;grid-template-columns:124px minmax(0,1fr);gap:12px;align-items:start;padding:10px;border-radius:12px;text-decoration:none;
+color:var(--fg);background:var(--surface,var(--panel));border:1px solid var(--border,var(--line));transition:border-color .12s,transform .09s}
+.vgc:hover{border-color:var(--accent,var(--a1))}.vgc:active{transform:scale(.985)}
+.vgc-i{position:relative;display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000}
+.vgc-i img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.vgc-ph{display:grid;place-items:center;color:var(--accent,var(--a1));background:var(--surface-2,var(--panel2))}
+.vgc-b{display:flex;flex-direction:column;gap:3px;min-width:0}.vgc-b b{font-size:14px;line-height:1.3}
+.vgc-m{font-size:12px;color:var(--muted,var(--mut));font-variant-numeric:tabular-nums}
+.vgc-w{font-size:12.5px;line-height:1.4;color:var(--muted,var(--mut));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vg{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:22px;align-items:start}
+.vg-play{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;color:#fff;text-decoration:none}
+.vg-play img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .15s}.vg-play:hover img{opacity:1}
+.vg-pb{position:absolute;left:12px;bottom:12px;display:inline-flex;gap:6px;align-items:center;padding:9px 16px;border-radius:999px;background:#ff5fa8;color:#000;font-weight:700;font-size:14px}
+.vg-txt h3{margin:14px 0 6px;font-size:16px}.vg-fit{margin:0 0 6px}.vg-why{margin:0 0 6px}
+.vhow{margin:6px 0;padding-left:1.4em;font-size:15px;line-height:1.55}.vhow li{margin:5px 0}
+.vpts{margin:6px 0;padding-left:1.4em;font-size:14.5px;line-height:1.55}.vpts li{margin:5px 0}
+.vpts .ts{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;text-decoration:none;padding:1px 7px;border-radius:6px;
+background:var(--surface-2,var(--panel2));margin-right:4px;font-variant-numeric:tabular-nums}
+.pk-b .vg{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.vg{grid-template-columns:minmax(0,1fr)}.vgc{grid-template-columns:96px minmax(0,1fr)}}
+
+.cfinds{display:grid;gap:12px}.cfind{padding:14px 16px;border-radius:14px;background:var(--panel,var(--surface));border:1px solid var(--line,var(--border))}
+.cfind h3{margin:0 0 4px;font-size:16px}.cfind p{margin:.35em 0;font-size:14.6px}.cfind ul{margin:.35em 0;padding-left:1.2em;font-size:14.6px}
+.cmeta{font-size:12.5px!important;color:var(--mut,var(--muted))}.csrc summary{cursor:pointer;font-size:13px;font-weight:600}
+
+.vgchips{margin:6px 0 0}.vg{grid-template-columns:minmax(0,1fr);gap:8px}.vg .vg-play{aspect-ratio:auto;background:none;color:inherit;display:inline-block}
+.vg .vg-pb{position:static}.vlist>li>.vg{margin-top:6px}.vg-txt h3{font:700 15px/1.3 var(--body);text-transform:none;letter-spacing:0}
+.vlist>li{margin-bottom:var(--s5)}[data-game="gta"] .vg-pb{background:var(--accent);color:#000}
+
+.ch-ic{vertical-align:-3px;margin-right:4px;color:var(--pink,var(--accent,var(--a1,#ff5fa8)))}
+.ch-rw{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:.78rem;font-weight:700;
+ color:#1b1400;background:#f3c64b;white-space:nowrap;vertical-align:1px}
+.rw-ic{flex:none}
+.ql-flag{display:inline-flex;align-items:center;margin-left:4px;color:#f3c64b}.ql-flag.c{color:var(--pink,var(--accent,var(--a1,#ff5fa8)))}
+
+.ql{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b))}
+.ql-intro{color:var(--qm);margin:0 0 14px}.ql-h{margin:22px 0 10px;font-size:1.1rem}
+.ql-open,.ql-chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:8px;border:1px solid var(--qa);background:transparent;color:var(--qa);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;text-decoration:none;transition:background .15s,color .15s,transform .09s}
+.ql-open:hover,.ql-chip:hover{background:var(--qa);color:#0b0b10}.ql-open:active,.ql-chip:active{transform:scale(.97)}
+.ql-chip{--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));min-height:30px;padding:3px 10px;font-size:.84rem;margin:6px 6px 0 0}
+.ql-chips{display:block;margin:2px 0 0}
+.ql-lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ql-line,.ql-q{border:1px solid var(--qb);border-radius:10px;background:var(--qp)}
+.ql-line>summary,.ql-q>summary{cursor:pointer;padding:9px 12px;list-style-position:inside}.ql-line small,.ql-q small{color:var(--qm);font-weight:400}
+.ql-line ol{margin:0;padding:0 12px 10px 34px}.ql-line li{margin:3px 0}.ql-line a.done::after{content:" \2713";color:var(--qa)}
+.ql-all{display:grid;gap:8px}.ql-q[open]>summary{border-bottom:1px solid var(--qb)}
+.ql-body{padding:10px 14px 12px}.ql-meta{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:0 0 10px;font-size:.92rem}
+.ql-meta dt{color:var(--qm)}.ql-meta dd{margin:0}
+.ql-steps{margin:0;padding-left:22px}.ql-steps li{margin:0 0 10px}.ql-steps p,.ql-steps .pd{margin:2px 0 0}
+.ql-imgs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ql-imgs img{width:160px;max-width:48%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--qb);background:var(--qp2);cursor:zoom-in}
+.ql-imgs img.big{width:100%;max-width:100%;cursor:zoom-out}
+.ql-src,.ql-none{color:var(--qm);font-size:.86rem;margin:8px 0 0}
+#ql-pop{position:fixed;inset:0;z-index:4000;display:grid;place-items:center;background:#000a;padding:16px}#ql-pop[hidden]{display:none}
+.ql-box{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b));
+ width:min(760px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--qp);color:var(--fg,#e4e4ea);border:1px solid var(--qb);border-top:2px solid var(--qa);border-radius:12px;box-shadow:0 24px 60px #000c;animation:qlin .18s cubic-bezier(.2,.8,.2,1)}
+@keyframes qlin{from{opacity:0;transform:translateY(10px) scale(.985)}}
+.ql-top{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;padding:12px;border-bottom:1px solid var(--qb)}
+.ql-top label{display:grid;gap:3px;font-size:.74rem;color:var(--qm);text-transform:uppercase;letter-spacing:.06em;min-width:0}
+.ql-top select{width:100%;min-height:38px;padding:6px 8px;border-radius:8px;border:1px solid var(--qb);background:var(--qp2);color:inherit;font:inherit;font-size:.95rem;text-transform:none;letter-spacing:0}
+.ql-x{align-self:end;width:38px;height:38px;border-radius:8px;border:1px solid var(--qb);background:transparent;color:inherit;font-size:20px;cursor:pointer}.ql-x:hover{border-color:var(--qa);color:var(--qa)}
+.ql-main{overflow:auto;padding:14px 16px;overscroll-behavior:contain}.ql-main h2{margin:0 0 2px;font-size:1.35rem}.ql-main .ql-sub{color:var(--qm);margin:0 0 12px}
+.ql-main .ql-body{padding:0}
+.ql-foot{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--qb)}
+.ql-foot button{min-height:38px;padding:6px 14px;border-radius:8px;border:1px solid var(--qb);background:var(--qp2);color:inherit;font:inherit;font-weight:600;cursor:pointer;transition:transform .09s,border-color .15s}
+.ql-foot button:hover:not(:disabled){border-color:var(--qa)}.ql-foot button:active:not(:disabled){transform:scale(.97)}.ql-foot button:disabled{opacity:.4;cursor:default}
+.ql-foot .ql-pos{flex:1;text-align:center;color:var(--qm);font-size:.88rem}.ql-foot label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:.92rem}
+.ql-foot input{width:18px;height:18px;accent-color:var(--qa)}
+.ql-top select:focus-visible,.ql-x:focus-visible,.ql-foot button:focus-visible,.ql-open:focus-visible,.ql-chip:focus-visible{outline:2px solid var(--qa);outline-offset:2px}
+@media(max-width:600px){#ql-pop{padding:0;place-items:end stretch}.ql-box{width:100%;max-height:92vh;border-radius:14px 14px 0 0}.ql-top{grid-template-columns:1fr auto}.ql-top label:first-child{grid-column:1/-1}.ql-x{grid-row:2;grid-column:2}.ql-imgs img{width:calc(50% - 3px)}}
+.ql-treebox{margin:12px 0 0;border:1px solid var(--qb);border-radius:10px}
+.ql-treebox>summary{cursor:pointer;padding:8px 12px;font-weight:700;display:flex;align-items:center;gap:6px}
+.ql-treebox[open]>summary{border-bottom:1px solid var(--qb)}.ql-treebox>.ql-tree,.ql-treebox>.ql-award{margin:10px 12px}
+.ql-tree{margin:12px 0 0;padding:10px 12px;border:1px solid var(--qb);border-radius:10px;background:var(--qp2,var(--qp))}
+.ql-tree ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}.ql-tree li{display:grid;gap:2px}
+.qt-ln{color:var(--qm);font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}.qt-ln small{text-transform:none;letter-spacing:0}
+.qt-path{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}.qt-path a{color:var(--qa)}.qt-path i{color:var(--qm)}.qt-me{color:inherit}
+.ql-award{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--qa);border-radius:6px;background:color-mix(in oklab,var(--qa) 10%,transparent)}
+.ql-award p{margin:2px 0}.qt-none{color:var(--qm)}
+.qt-ch ul{margin:4px 0 8px;padding-left:20px}.qt-ch li{margin:3px 0}.qt-why{display:block;color:var(--qm);font-size:.9em}
+.qt-all{margin:6px 0 0}.qt-all>summary{cursor:pointer;color:var(--qa);font-weight:600}.qt-all ul{margin:6px 0 0;padding-left:20px}.qt-all li{margin:3px 0}
+.ql-line .qt-all{padding:0 12px 10px}
+.ql-subms{--qb:var(--line,var(--border,#2a2a34));--qm:var(--mut,var(--muted,#9a9aa8));--qa:var(--pink,var(--accent,var(--a1,#ff5fa8)));--qp:var(--panel,var(--surface,#0a0a0e));--qp2:var(--panel2,var(--surface-2,#14141b));
+ margin:10px 0 0;border:1px solid var(--qb);border-radius:10px;background:var(--qp)}
+.ql-subms>summary{cursor:pointer;padding:9px 12px;font-weight:600}.ql-subms>summary small{color:var(--qm);font-weight:400}
+.ql-sm{padding:10px 14px 12px;border-top:1px solid var(--qb)}.ql-sm h4{margin:0 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ql-sm h4 small{color:var(--qm);font-weight:400}.ql-sm .ql-chip{margin:0}
+@media(prefers-reduced-motion:reduce){.ql-box{animation:none}.ql-open,.ql-chip,.ql-foot button{transition:none}}
+
+/*
+ * better-design · interaction kit (CSS)
+ * The baseline motion every interactive element ships with. Not optional and not a polish
+ * pass: adopt it at the start of a UI, map the --ui-* tokens to DESIGN.md motion roles,
+ * then build components on top. Pair with interaction-kit.js (pointer highlight, size-aware
+ * press depth, keyboard press, segmented indicator, button states).
+ *
+ * Press model (all three layers together; one layer alone reads as "dead"):
+ *   1. Down, immediately (≤ 90 ms): the element compresses by a constant ~3 px per side
+ *      (scale set per element by JS; CSS fallback 0.96) and its fill shifts one step.
+ *   2. A soft highlight blooms from the exact press point.
+ *   3. Release: it springs back with a small overshoot (~16% of the travel, ≈ 1.006 scale),
+ *      settling in ~500 ms. The action itself never waits for the animation.
+ */
+
+:root {
+  /* Durations */
+  --ui-press-down: 80ms;
+  --ui-release: 520ms;
+  --ui-hover: 200ms;
+  --ui-focus: 160ms;
+  --ui-state: 260ms;
+  /* Easing */
+  --ui-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ui-ease-color: cubic-bezier(0.25, 0.1, 0.25, 1);
+  /* Damped springs as linear() curves (zeta 0.5 → 16% overshoot; zeta 0.75 → 3%). */
+  --ui-spring-pop: linear(0, 0.044, 0.155, 0.307, 0.475, 0.642, 0.794, 0.922, 1.023, 1.094, 1.139, 1.16, 1.162, 1.15, 1.129, 1.103, 1.075, 1.049, 1.025, 1.006, 0.991, 0.981, 0.976, 0.973, 0.974, 0.977, 0.981, 0.985, 0.989, 0.994, 0.997, 1, 1.002, 1.003, 1.004, 1.004, 1.004, 1.004, 1.003, 1.002, 1);
+  --ui-spring-snap: linear(0, 0.03, 0.105, 0.207, 0.32, 0.435, 0.545, 0.644, 0.732, 0.806, 0.867, 0.915, 0.953, 0.981, 1.001, 1.015, 1.023, 1.027, 1.028, 1.028, 1.026, 1.023, 1.02, 1.016, 1.013, 1.01, 1.008, 1.006, 1.004, 1.003, 1);
+  /* Colors (map to DESIGN.md roles) */
+  --ui-focus-ring: #2997ff;
+  --ui-highlight: rgb(255 255 255 / 0.22);      /* bloom on dark fills */
+  --ui-highlight-on-light: rgb(0 0 0 / 0.12);   /* bloom on light fills */
+}
+
+/* ── Press: the base for every button, link-button, chip, tile and icon button ──────── */
+.ui-press {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transform: scale(1);
+  transition:
+    transform var(--ui-release) var(--ui-spring-pop),
+    background-color var(--ui-hover) var(--ui-ease-color),
+    color var(--ui-hover) var(--ui-ease-color),
+    box-shadow var(--ui-hover) var(--ui-ease-color),
+    filter var(--ui-hover) var(--ui-ease-color),
+    outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out);
+}
+.ui-press:active:not(:disabled):not([aria-disabled="true"]),
+.ui-press[data-pressed] {
+  transform: scale(var(--ui-press-scale, 0.96));
+  filter: brightness(var(--ui-press-brightness, 0.92));
+  transition-duration: var(--ui-press-down);
+  transition-timing-function: var(--ui-ease-out);
+}
+/* Dark fills brighten instead of darkening. */
+.ui-press--on-dark { --ui-press-brightness: 1.18; }
+/* Large surfaces (tiles, cards, list rows) move less. */
+.ui-press--surface { --ui-press-scale: 0.985; }
+
+/* Highlight bloom from the press point (coordinates set by interaction-kit.js). */
+.ui-press::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--ui-px, 50%) var(--ui-py, 50%), var(--ui-bloom, var(--ui-highlight-on-light)) 0%, transparent var(--ui-bloom-r, 70%));
+  opacity: 0;
+  transition: opacity 600ms var(--ui-ease-out);
+}
+.ui-press--on-dark::after { --ui-bloom: var(--ui-highlight); }
+.ui-press[data-pressed]::after { opacity: 1; transition-duration: 90ms; }
+
+/* Hover: a fill step and the content's own micro-motion, never a lift. */
+@media (hover: hover) and (pointer: fine) {
+  .ui-press:hover:not(:disabled) { filter: brightness(var(--ui-hover-brightness, 0.96)); }
+  .ui-press--on-dark:hover:not(:disabled) { --ui-hover-brightness: 1.1; }
+  .ui-press:hover .ui-icon-nudge { transform: translateX(3px); }
+}
+.ui-icon-nudge { display: inline-block; transition: transform 300ms var(--ui-spring-snap); }
+
+/* Disabled: no press, no hover, visibly unavailable. */
+.ui-press:disabled, .ui-press[aria-disabled="true"] { cursor: not-allowed; opacity: 0.45; filter: none; }
+
+/* ── Focus: the ring grows into place instead of popping ─────────────────────────────── */
+.ui-focus { outline: 2px solid transparent; outline-offset: 6px; }
+/* Components below list the ring in their own transition; a bare .ui-focus gets its own.
+   Never give an element a second `transition` shorthand: the later one wins and silently
+   deletes the press and release animation. */
+.ui-focus:not(.ui-press, .ui-dim, .ui-switch, .ui-check, .ui-link, .ui-field, .ui-segmented > button) { transition: outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-focus:focus-visible { outline-color: var(--ui-focus-ring); outline-offset: 2px; }
+
+/* ── Link: underline draws from the reading start; press dims ───────────────────────── */
+.ui-link {
+  color: inherit; text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 320ms var(--ui-ease-out), opacity 120ms linear, outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out);
+}
+@media (hover: hover) and (pointer: fine) { .ui-link:hover { background-size: 100% 1px; } }
+.ui-link:focus-visible { background-size: 100% 1px; }
+.ui-link:active { opacity: 0.6; transition-duration: 320ms, 40ms, var(--ui-focus), var(--ui-focus); }
+
+/* ── Text action (nav links, "Learn more ›"): dims under the finger, eases back ───── */
+.ui-dim { transition: opacity 320ms var(--ui-ease-out), color var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-dim:active, .ui-dim[data-pressed] { opacity: 0.5; transition-duration: 40ms, var(--ui-hover), var(--ui-focus), var(--ui-focus); }
+@media (hover: hover) and (pointer: fine) { .ui-dim:hover .ui-icon-nudge { transform: translateX(3px); } }
+
+/* ── Switch: the thumb stretches under the finger, then travels with a snap spring ───── */
+.ui-switch { position: relative; width: 51px; height: 31px; border-radius: 99px; border: 0; padding: 0; cursor: pointer; flex: none;
+  background: var(--ui-switch-off, #39393d); transition: background-color var(--ui-state) var(--ui-ease-color), filter var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-switch[aria-checked="true"] { background: var(--ui-switch-on, #30d158); }
+.ui-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 99px; background: #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.25); transition: left 420ms var(--ui-spring-snap), width 160ms var(--ui-ease-out); }
+.ui-switch[aria-checked="true"]::after { left: 22px; }
+.ui-switch:active::after, .ui-switch[data-pressed]::after { width: 33px; }
+.ui-switch[aria-checked="true"]:active::after, .ui-switch[aria-checked="true"][data-pressed]::after { left: 16px; }
+
+/* ── Checkbox: the box compresses on press; the tick draws itself ───────────────────── */
+.ui-check { position: relative; display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; flex: none; cursor: pointer;
+  border: 1.5px solid var(--ui-check-border, #86868b); background: transparent;
+  transition: background-color 180ms var(--ui-ease-color), border-color 180ms var(--ui-ease-color), transform var(--ui-release) var(--ui-spring-pop), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out), box-shadow 300ms var(--ui-ease-out); }
+.ui-check:active { transform: scale(0.88); box-shadow: 0 0 0 5px var(--ui-check-halo, rgb(255 255 255 / 0.14)); transition-duration: 180ms, 180ms, var(--ui-press-down), var(--ui-focus), var(--ui-focus), 60ms; }
+.ui-check[aria-checked="true"] { background: var(--ui-check-on, #2997ff); border-color: var(--ui-check-on, #2997ff); }
+.ui-check svg { width: 14px; height: 14px; overflow: visible; }
+.ui-check path { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset 120ms var(--ui-ease-out); }
+.ui-check[aria-checked="true"] path { stroke-dashoffset: 0; transition: stroke-dashoffset 260ms var(--ui-ease-out) 60ms; }
+
+/* ── Segmented control / tabs: one indicator slides between options ─────────────────── */
+.ui-segmented { position: relative; display: inline-flex; padding: 3px; border-radius: 99px; background: var(--ui-seg-track, rgb(255 255 255 / 0.08)); isolation: isolate; }
+.ui-segmented > button { position: relative; z-index: 1; border: 0; background: none; color: inherit; font: inherit; padding: 8px 16px; border-radius: 99px; cursor: pointer;
+  opacity: 0.7; transition: opacity var(--ui-hover) var(--ui-ease-color), transform var(--ui-release) var(--ui-spring-pop), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+.ui-segmented > button[aria-selected="true"], .ui-segmented > button[aria-pressed="true"] { opacity: 1; }
+.ui-segmented > button:active { transform: scale(0.95); opacity: 0.55; transition-duration: var(--ui-hover), var(--ui-press-down), var(--ui-focus), var(--ui-focus); }
+.ui-segmented__indicator { position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 0; width: 0; border-radius: 99px; background: var(--ui-seg-indicator, rgb(255 255 255 / 0.16));
+  transform: translateX(var(--ui-seg-x, 0)); width: var(--ui-seg-w, 0); transition: transform 460ms var(--ui-spring-snap), width 460ms var(--ui-spring-snap); }
+
+@media (hover: hover) and (pointer: fine) {
+  .ui-switch:hover { filter: brightness(1.12); }
+  .ui-check:hover:not([aria-checked="true"]) { border-color: var(--ui-check-hover, #c7c7cc); }
+  .ui-segmented > button:hover:not([aria-selected="true"]):not([aria-pressed="true"]) { opacity: 0.9; }
+  /* A hover rule with :not() chains outranks a plain :active rule: restate the press after
+     it with the same chain, or the press is invisible while the pointer is over the item. */
+  .ui-segmented > button:hover:not([aria-selected="true"]):not([aria-pressed="true"]):active { opacity: 0.55; }
+}
+
+/* ── Button states: pending keeps its width; success confirms once ──────────────────── */
+.ui-btn-state { display: inline-grid; place-items: center; }
+.ui-btn-state > * { grid-area: 1 / 1; transition: opacity 180ms var(--ui-ease-out), transform 260ms var(--ui-spring-snap); }
+.ui-btn-state > .ui-state-pending, .ui-btn-state > .ui-state-done { opacity: 0; transform: translateY(6px) scale(0.9); }
+.ui-btn-state[data-state="pending"] > .ui-state-label, .ui-btn-state[data-state="done"] > .ui-state-label { opacity: 0; transform: translateY(-6px) scale(0.96); }
+.ui-btn-state[data-state="pending"] > .ui-state-pending, .ui-btn-state[data-state="done"] > .ui-state-done { opacity: 1; transform: none; }
+.ui-spinner { width: 16px; height: 16px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: ui-spin 700ms linear infinite; }
+@keyframes ui-spin { to { transform: rotate(360deg); } }
+
+/* ── Icon swap (copy → check, play → pause): the old icon leaves, the new one lands ─── */
+.ui-swap { display: inline-grid; place-items: center; }
+.ui-swap > * { grid-area: 1 / 1; transition: opacity 160ms var(--ui-ease-out), transform 380ms var(--ui-spring-pop); }
+.ui-swap > :last-child { opacity: 0; transform: scale(0.5) rotate(-30deg); }
+.ui-swap[data-swapped] > :first-child { opacity: 0; transform: scale(0.5) rotate(30deg); }
+.ui-swap[data-swapped] > :last-child { opacity: 1; transform: none; }
+
+/* ── Toggle icon pop (like, bookmark, star): one pop when it turns on ───────────────── */
+@keyframes ui-pop { 0% { transform: scale(1); } 35% { transform: scale(1.28); } 100% { transform: scale(1); } }
+[aria-pressed="true"] > .ui-pop-icon { animation: ui-pop 420ms var(--ui-ease-out); }
+
+/* ── Field: focus grows the ring; an error shakes once, with its text ───────────────── */
+.ui-field { transition: border-color var(--ui-hover) var(--ui-ease-color), box-shadow var(--ui-focus) var(--ui-ease-out); }
+.ui-field:focus-visible, .ui-field:focus { outline: none; border-color: var(--ui-focus-ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ui-focus-ring) 35%, transparent); }
+@keyframes ui-shake { 0%, 100% { transform: none; } 20% { transform: translateX(-5px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(2px); } }
+.ui-shake { animation: ui-shake 320ms var(--ui-ease-out); }
+
+/* ── Menus, popovers, dialogs: grow from their origin, leave faster ─────────────────── */
+.ui-pop-in {
+  transform-origin: var(--ui-origin, top center);
+  transition: opacity 200ms var(--ui-ease-out), transform 260ms var(--ui-spring-snap), overlay 200ms allow-discrete, display 200ms allow-discrete;
+}
+.ui-pop-in:not(:popover-open):not([open]) { opacity: 0; transform: scale(0.96) translateY(-4px); transition-duration: 140ms; }
+.ui-pop-in:popover-open, .ui-pop-in[open] { opacity: 1; transform: none; }
+@starting-style { .ui-pop-in:popover-open, .ui-pop-in[open] { opacity: 0; transform: scale(0.96) translateY(-4px); } }
+dialog.ui-pop-in::backdrop { background: rgb(0 0 0 / 0); transition: background-color 260ms var(--ui-ease-out), overlay 260ms allow-discrete, display 260ms allow-discrete; }
+dialog.ui-pop-in[open]::backdrop { background: rgb(0 0 0 / 0.5); }
+@starting-style { dialog.ui-pop-in[open]::backdrop { background: rgb(0 0 0 / 0); } }
+
+/* ── Disclosure: height animates to auto ────────────────────────────────────────────── */
+:root { interpolate-size: allow-keywords; }
+.ui-disclosure::details-content { block-size: 0; overflow: clip; transition: block-size 320ms var(--ui-ease-out), content-visibility 320ms allow-discrete; }
+.ui-disclosure[open]::details-content { block-size: auto; }
+.ui-disclosure summary { transition: background-color var(--ui-hover) var(--ui-ease-color), outline-offset var(--ui-focus) var(--ui-ease-out), outline-color var(--ui-focus) var(--ui-ease-out); }
+@media (hover: hover) and (pointer: fine) { .ui-disclosure summary:hover { background-color: var(--ui-row-hover, rgb(255 255 255 / 0.04)); } }
+.ui-disclosure summary:active { background-color: var(--ui-row-press, rgb(255 255 255 / 0.08)); transition-duration: 60ms, var(--ui-focus), var(--ui-focus); }
+.ui-disclosure summary .ui-chevron { display: inline-block; transition: transform 320ms var(--ui-spring-snap); }
+.ui-disclosure[open] summary .ui-chevron { transform: rotate(90deg); }
+
+/* ── Reduced motion: keep every state change visible, drop travel, scale and springs ── */
+@media (prefers-reduced-motion: reduce) {
+  .ui-press, .ui-check, .ui-segmented > button, .ui-icon-nudge, .ui-swap > *, .ui-btn-state > * { transition-property: background-color, color, filter, opacity, box-shadow, outline-offset, outline-color; }
+  .ui-press:active:not(:disabled):not([aria-disabled="true"]), .ui-press[data-pressed], .ui-check:active, .ui-segmented > button:active { transform: none; }
+  .ui-switch::after, .ui-segmented__indicator, .ui-pop-in, .ui-disclosure::details-content { transition-duration: 0.01ms; }
+  [aria-pressed="true"] > .ui-pop-icon, .ui-shake { animation: none; }
+  .ui-swap > :last-child, .ui-swap[data-swapped] > :first-child, .ui-btn-state > * { transform: none; }
+}
+
+:root[data-game="gta"][data-pal="vice86"]:not([data-theme="light"]){--bg:oklch(17% 0.04 215);--surface:oklch(21% 0.045 215);--surface-2:oklch(25.5% 0.05 212);--border:oklch(33% 0.05 210);--border-strong:oklch(58% 0.09 190);--fg:oklch(96% 0.012 200);--muted:oklch(81% 0.04 195);--brand:oklch(86% 0.12 180);--accent:oklch(75% 0.17 350);--hit:oklch(42% 0.1 190);--night:#0b3442;--night-2:#062530;--sun-a:#ffd1a9;--sun-b:#ff6fae;--ip-bg:#0f3a47;--ip-line:#7fe3d055}:root[data-game="gta"][data-pal="vice86"][data-theme="light"]{--bg:oklch(97.5% 0.02 50);--surface:oklch(99.5% 0.006 60);--surface-2:oklch(94% 0.03 185);--border:oklch(87% 0.03 190);--border-strong:oklch(62% 0.1 190);--fg:oklch(25% 0.05 220);--muted:oklch(45% 0.045 210);--brand:oklch(48% 0.11 190);--accent:oklch(57% 0.2 355);--hit:oklch(88% 0.08 185);--night:#0b3442;--night-2:#062530;--sun-a:#ffd1a9;--sun-b:#ff6fae}:root[data-game="gta"][data-pal="vicenow"]:not([data-theme="light"]){--bg:oklch(13% 0.02 265);--surface:oklch(17% 0.025 265);--surface-2:oklch(21% 0.03 268);--border:oklch(29% 0.035 268);--border-strong:oklch(55% 0.16 320);--fg:oklch(96% 0.01 260);--muted:oklch(77% 0.03 260);--brand:oklch(86% 0.14 200);--accent:oklch(69% 0.26 330);--hit:oklch(40% 0.16 320);--night:#070a1a;--night-2:#04050f;--sun-a:#2de2ff;--sun-b:#ff2bd6;--ip-bg:#101530;--ip-line:#2de2ff44}:root[data-game="gta"][data-pal="vicenow"][data-theme="light"]{--bg:oklch(98% 0.005 260);--surface:oklch(100% 0 0);--surface-2:oklch(95% 0.012 260);--border:oklch(89% 0.012 260);--border-strong:oklch(60% 0.18 320);--fg:oklch(18% 0.03 265);--muted:oklch(44% 0.03 265);--brand:oklch(50% 0.2 330);--accent:oklch(52% 0.14 225);--hit:oklch(90% 0.08 320);--night:#070a1a;--night-2:#04050f;--sun-a:#2de2ff;--sun-b:#ff2bd6}
+.sun stop:first-child{stop-color:var(--sun-a)}.sun stop:last-child{stop-color:var(--sun-b)}.sun rect{fill:var(--night)}
+[data-game="gta"] .hero .chips a{background:color-mix(in oklch,var(--night) 88%,transparent)}
+.pal{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;font-size:13px;color:#fff}
+.pal>span{opacity:.8;margin-right:2px}
+.pal button{font:700 13px/1 inherit;font-family:inherit;color:#fff;background:color-mix(in oklch,var(--night) 70%,transparent);border:1px solid rgb(255 255 255 / .25);
+ border-radius:99px;padding:8px 12px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.pal button i{width:22px;height:10px;border-radius:99px;display:inline-block}
+.pal button[aria-pressed="true"]{border-color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.pal button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+:root[data-pal="vice86"] [data-game="gta"] .hero h1,[data-pal="vice86"] .hero h1{text-shadow:3px 3px 0 var(--sun-b),6px 6px 0 #0fb9b1}
+[data-pal="vicenow"] .hero h1{text-shadow:0 0 18px color-mix(in oklch,var(--sun-b) 70%,transparent)}
+.ref{position:relative;display:inline;text-decoration:underline dotted;text-decoration-color:var(--accent);text-underline-offset:3px;cursor:help;border-radius:3px}
+.ref:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ref.cc{text-decoration-color:var(--brand)}
+.ref.cc.first::after{content:"new";font:800 9px/1 var(--body,inherit);text-transform:uppercase;letter-spacing:.04em;vertical-align:super;margin-left:2px;color:var(--brand)}
+html[data-game="gta"]{overflow-x:clip}
+.ref .refb{display:none;max-width:calc(100vw - 24px);text-decoration:none;cursor:auto}
+.ref .refb::before{content:"";position:absolute;left:0;right:0;top:-8px;height:8px}
+.ref:hover>.refb,.ref:focus>.refb,.ref:focus-within>.refb{display:flex}
+.refb b{font-size:14px}.refb>span{font-size:13px}
+.aft{margin-top:12px;border:1px solid var(--border-strong);border-radius:12px;background:var(--surface-2)}
+.aft>summary{cursor:pointer;list-style:none;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-height:44px}
+.aft>summary::-webkit-details-marker{display:none}
+.aft>summary span{font-weight:800;color:var(--accent)}.aft>summary span::before{content:"+ ";}.aft[open]>summary span::before{content:"– "}
+.aft>summary small{color:var(--muted);font-size:13px}
+.aft>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:12px}
+.aftb{padding:0 14px 14px;font-size:14px}
+.aftb h5,.acard h5{margin:14px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.aftb ul,.acard ul{margin:0;padding-left:1.1em}.aftb li+li,.acard li+li{margin-top:4px}
+.aftb a,.acard a,.todo a{font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;margin-left:6px;white-space:nowrap}
+.aftb a:hover,.acard a:hover,.todo a:hover{text-decoration:underline}
+.aftb .nb,.acard .nb{margin:8px 0 0;font-size:12px}
+.todo{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.todo li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.todo.ord{counter-reset:o}.todo.ord li::before{counter-increment:o;content:counter(o);font:800 14px/1 var(--sign,inherit);color:var(--accent);min-width:1.2em}
+.cf{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 6px;border-radius:99px;border:1px solid var(--border-strong);flex:none}
+.cf-high{background:color-mix(in oklch,var(--brand) 22%,transparent)}.cf-medium{opacity:.9}.cf-low{opacity:.65;border-style:dashed}
+.code{font:700 13px/1 ui-monospace,Consolas,monospace;padding:2px 6px;border-radius:6px;background:var(--surface);border:1px solid var(--border-strong)}
+.box.rlbox ul,.box.cast ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.box.rlbox small,.box.cast small{display:block;color:var(--muted);font-size:12px}
+.box.cast a{font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;margin-right:8px}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin-top:20px}
+.acard{border:1px solid var(--border);border-radius:12px;background:var(--surface);padding:16px;min-width:0}
+.acard h3{margin:0;font-size:22px}.acard header p{margin:4px 0 0;font-size:14px}
+.stars{display:block;color:var(--risk);font-size:13px;letter-spacing:1px}.stars i{font-style:normal;opacity:.25}
+.also{font-size:14px;margin:10px 0 0}.robt td{vertical-align:top}.robt td:nth-child(2){min-width:220px}.robt td:nth-child(3){min-width:150px}
+a.src{display:inline-block;margin:2px 8px 0 0;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}a.src:hover{text-decoration:underline}
+.jt td:nth-child(2){min-width:0}.jt td:nth-child(3){min-width:0;white-space:nowrap}.jt td:nth-child(4){min-width:210px}
+.jtips{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.gd{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px}.gd a{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;border:1px solid var(--border-strong);color:var(--fg);text-decoration:none;white-space:nowrap}.gd a:hover{border-color:var(--accent)}
+.m-stealth{color:var(--brand)}.m-loud{color:var(--gone)}.how{display:block;margin-top:4px;color:var(--muted)}
+</style><script>try{var p=localStorage.getItem("gg-pal");if(p)document.documentElement.setAttribute("data-pal",p)}catch(e){}</script><!--gs-motion--><style>:root{--gm-fast:110ms;--gm-mid:220ms;--gm-slow:320ms;--gm-out:cubic-bezier(.2,.8,.2,1);
+ --gm-in:cubic-bezier(.4,0,1,1);--gm-spring:cubic-bezier(.3,1.45,.55,1);--gm-acc:var(--acc,var(--a1,#e0a))}
+/* rendering: skip work for what is off screen (size is remembered once seen) */
+section.chapter,section.topic,section.vids,.ffw section,main>section.sec{content-visibility:auto;contain-intrinsic-size:auto 1600px}
+.vgc{content-visibility:auto;contain-intrinsic-size:auto 220px}
+section:target,section:has(:target){content-visibility:visible}
+/* lazy images fade in once decoded */
+html.gm img[loading=lazy]:not(.gm-ld){opacity:0}
+@media (prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ html.gm img.gm-ld{animation:gm-fade var(--gm-slow) var(--gm-out)}
+ ::view-transition-old(root){animation:gm-out var(--gm-fast) var(--gm-in) both}
+ ::view-transition-new(root){animation:gm-rise var(--gm-slow) var(--gm-out) both}
+ /* a view opening (plain :target, so it works with JavaScript off) */
+ .view:target,.view:has(:target),main:not(:has(.view:target,.view :target)) #home{animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ /* first screen: hero and home cards settle in, at most a short stagger */
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(-n+8){animation:gm-rise var(--gm-slow) var(--gm-out) backwards}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(2){animation-delay:30ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(3){animation-delay:60ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(4){animation-delay:90ms}
+ :where(#home .chc,#home .card,.hub a,.chcards>*):nth-child(n+5){animation-delay:120ms}
+ /* press: compress fast, spring back on release */
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,summary,.quick a,[role=button]){transition:transform var(--gm-mid) var(--gm-spring),background-color var(--gm-mid) var(--gm-out),color var(--gm-mid) var(--gm-out),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ :where(button,.act,.chip,a.chip,.tabs a,.vgchip,.vid,.ref,.btn,.quick a,[role=button]):active,:where(button,.act,.chip,.vgchip,.btn,[role=button]).gm-p{transform:scale(.95);transition-duration:var(--gm-fast);transition-timing-function:var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a):active{transform:scale(.985);transition:transform var(--gm-fast) var(--gm-out)}
+ :where(.card,.tcard,.chc,.vgc,.hub a){transition:transform var(--gm-mid) var(--gm-spring),box-shadow var(--gm-mid) var(--gm-out),border-color var(--gm-mid) var(--gm-out)}
+ /* ticked boxes pop */
+ input[type=checkbox]:checked{animation:gm-pop var(--gm-mid) var(--gm-spring)}
+ /* a jumped-to row glows once */
+ :where(.step,.trow,.tcard,tr,li.vg,.cfi):target{animation:gm-glow 1.4s var(--gm-out) .15s backwards}
+ /* popups: dialogs and their backdrop */
+ dialog[open]:not(#peek){animation:gm-pop-in var(--gm-mid) var(--gm-out)}
+ dialog[open]::backdrop{animation:gm-fade var(--gm-mid) var(--gm-out)}
+ #results:not([hidden]){animation:gm-drop var(--gm-mid) var(--gm-out)}
+}
+/* disclosures open by height (browsers that can animate to auto) */
+@supports (interpolate-size:allow-keywords){
+ @media (prefers-reduced-motion:no-preference){
+  :root{interpolate-size:allow-keywords}
+  details::details-content{block-size:0;overflow-y:clip;opacity:0;transition:block-size var(--gm-mid) var(--gm-out),opacity var(--gm-mid) var(--gm-out),content-visibility var(--gm-mid) allow-discrete}
+  details[open]::details-content{block-size:auto;opacity:1}
+ }
+}
+@media (prefers-reduced-motion:reduce){
+ .view:target,.view:has(:target){animation:gm-fade 120ms linear backwards}
+}
+@keyframes gm-rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes gm-out{to{opacity:0}}
+@keyframes gm-fade{from{opacity:0}}
+@keyframes gm-drop{from{opacity:0;transform:translateY(-6px)}}
+@keyframes gm-pop-in{from{opacity:0;transform:translateY(8px) scale(.97)}}
+@keyframes gm-pop{0%{transform:scale(.8)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes gm-glow{0%{box-shadow:0 0 0 3px color-mix(in oklab,var(--gm-acc) 70%,transparent)}100%{box-shadow:0 0 0 14px transparent}}.gm-res{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:99990;display:flex;gap:10px;align-items:center;
+ width:max-content;max-width:min(640px,calc(100vw - 32px));padding:9px 10px 9px 14px;border-radius:12px;font:14px/1.4 system-ui,sans-serif;
+ background:var(--card,var(--panel,#1f2027));color:var(--text,var(--fg,#eee));border:1px solid var(--line,#8885);box-shadow:0 8px 28px #0007}
+.gm-res a{font-weight:700;color:var(--acc,var(--accent,#f0a))}.gm-res b{font-weight:700}
+.gm-res button{border:0;background:none;color:inherit;font-size:18px;line-height:1;cursor:pointer;padding:2px 6px;border-radius:6px}
+@media (prefers-reduced-motion:no-preference){.gm-res{animation:gm-res-in .22s cubic-bezier(.2,.7,.2,1)}
+ .gm-res.gm-res-out{opacity:0;transition:opacity .3s}@keyframes gm-res-in{from{opacity:0;transform:translate(-50%,-8px)}}}
+@media print{.gm-res{display:none}}.qf{position:fixed;top:62px;left:50%;transform:translateX(-50%);z-index:900;display:flex;gap:2px;padding:3px;border-radius:99px;background:rgba(10,10,14,.88);border:1px solid #2a2a34;backdrop-filter:blur(8px);font:600 13px system-ui,sans-serif}
+.qf button{border:0;background:none;color:#b9bdd0;padding:6px 12px;border-radius:99px;cursor:pointer;font:inherit;white-space:nowrap}.qf button[aria-pressed=true]{background:#ff5fa8;color:#0b0b10}
+@media(max-width:600px){.qf{top:auto;bottom:74px;font-size:12px}.qf button{padding:6px 9px}}
+html[data-qf=main] [data-qk]:not([data-qk=main]),html[data-qf=sub] [data-qk=side],html[data-qf=side] [data-qk]:not([data-qk=side]){display:none!important}</style><!--/gs-motion--><!--gs-pending--><style>#gs-pend{position:fixed;right:14px;top:132px;z-index:900;width:270px;max-height:calc(100vh - 230px);display:flex;flex-direction:column;
+ background:var(--panel,var(--surface,#101016));color:var(--fg,#e8e8ee);border:1px solid var(--line,var(--border,#2a2a34));border-radius:12px;
+ box-shadow:0 14px 40px #0008;font-size:.88rem}
+#gs-pend[hidden]{display:none}
+#gs-pend>button{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;padding:10px 12px;font-weight:700}
+#gs-pend>button:focus-visible{outline:2px solid var(--acc,var(--a1,#e0a));outline-offset:-2px;border-radius:12px}
+#gs-pend .pn-n{margin-left:auto;min-width:22px;padding:1px 7px;border-radius:999px;background:var(--acc,var(--a1,#e0a));color:#fff;text-align:center;font-size:.8rem}
+#gs-pend .pn-body{overflow:auto;padding:0 12px 10px;overscroll-behavior:contain}
+#gs-pend.min .pn-body{display:none}
+#gs-pend h5{margin:8px 0 4px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut,var(--muted,#9a9aa8))}
+#gs-pend ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+#gs-pend a{display:block;padding:4px 6px;border-radius:6px;color:inherit;text-decoration:none;line-height:1.3}
+#gs-pend a:hover,#gs-pend a:focus-visible{background:var(--surface-2,#ffffff12)}
+#gs-pend .pn-done{color:var(--mut,#9a9aa8);padding:6px 0}
+@media (max-width:1180px){#gs-pend{top:auto;right:auto;left:14px;bottom:86px;width:min(300px,calc(100vw - 28px));max-height:50vh}#gs-pend:not(.open) .pn-body{display:none}}
+@media (prefers-reduced-motion:no-preference){#gs-pend{animation:gm-rise .32s cubic-bezier(.2,.8,.2,1) backwards}}
+@media print{#gs-pend{display:none}}</style><!--/gs-pending--><style>/*gs-tocq*/.toc-q{margin:0 0 4px 10px}.toc-q summary{cursor:pointer;padding:3px 10px;font-size:13px;color:var(--muted)}.toc-q a{font-size:13px;padding:3px 10px}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap"><style>/*gs-fonts*/html:root,html[data-game],html[data-game][data-theme]{--display:'Anton','Impact','Arial Narrow',sans-serif;--sign:'Anton','Impact','Arial Narrow',sans-serif;--cond:'Inter Tight',system-ui,sans-serif;--body:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace}body{font-family:var(--body)}h1,h2,.mast h1{font-family:var(--display);font-weight:400;letter-spacing:.01em}.num,.facts b,.stat span,time,code,kbd{font-family:var(--mono);font-variant-numeric:tabular-nums}</style></head><body><main><p><a href="index.html#w-5">← Back to the guide</a></p><section class="chapter" id="w-5" aria-labelledby="w-5-h"><header><span class="num">Chapter 5</span><h2 id="w-5-h">Top of the World, Ma</h2><p>The final chapter: 7 main missions (Game8, GamesRadar); PowerPyx lists 10 entries because it also counts tasks like paying <span class="ref cc" tabindex="0">Abe<span class="ipb refb" role="tooltip"><i>Character</i><b>Abraham Gonzalez</b><span>Played by Nick Pupo</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Nick%20Pupo&amp;s=nm" target="_blank" rel="noopener noreferrer">Nick Pupo on IMDb</a></span></span></span>. The saved guides do not describe the ending, and neither does this page.</p><dl class="facts"><div><dt>Main missions</dt><dd>7</dd></div><div><dt>Play as</dt><dd><span class="ref cc" tabindex="0">Jason<span class="ipb refb" role="tooltip"><i>Character</i><b>Jason Duval</b><span>Played by Dylan Rourke</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Dylan%20Rourke&amp;s=nm" target="_blank" rel="noopener noreferrer">Dylan Rourke on IMDb</a></span></span></span> and <span class="ref cc" tabindex="0">Lucia<span class="ipb refb" role="tooltip"><i>Character</i><b>Lucia Caminos</b><span>Played by Manni L. Perez</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Manni%20L.%20Perez&amp;s=nm" target="_blank" rel="noopener noreferrer">Manni L. Perez on IMDb</a></span></span></span></dd></div><div><dt>Final mission</dt><dd>The End of the Road</dd></div><div><dt>After</dt><dd>Cheats unlock</dd></div></dl><div class="prog" aria-hidden="true"><i></i></div><p class="progtxt" aria-live="polite"></p></header><div class="cgrid"><div><h3 class="sec">In order</h3><ol class="steps"><li class="step" id="w-5-s1" data-qk="main"><div class="n"><span>1</span><input type="checkbox" data-ck="w-5-s-0" aria-label="Step 1 done: Bird in the Hand, Taking Liberties"></div><div><span id="w-5--steps-0"></span><h4>Bird in the Hand, Taking Liberties</h4><div class="meta"><details class="ipop stl"><summary title="Stealth spots close to this step: tap">Stealth nearby</summary><span class="ipb" role="note"><b>Stealth spots nearby</b><ul><li><a href="map/index.html#pin=g299" target="_blank" rel="noopener">Guardia Brothers VF5</a></li><li><a href="map/index.html#pin=o2125" target="_blank" rel="noopener">Guardia Brothers VF5 (silenced unique)</a></li><li><a href="map/index.html#pin=g289" target="_blank" rel="noopener">Get Your Wheels, then Join a Street Race</a></li></ul><b>Always</b><ul><li>Stay crouched and check with Focus (both sticks) before you move: it shows enemies and cameras through walls.</li><li>Use a suppressed weapon; one loud shot alerts the area and calls the police.</li><li>Knock people out instead of killing (it is not a kill) and drag bodies out of patrol routes; take out cameras and anyone who could phone the police.</li></ul><a class="stl-more" href="#s-stealth">All stealth tips and spots</a></span></details><span class="kind k-story">Story</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">The chapter opens.</div><p class="rew find"><b>How to find it:</b> next to <b>Calle Creativa</b> in <span class="ref rl" tabindex="0">Little Cuba<span class="ipb refb" role="tooltip"><i>Real life</i><b>Little Havana</b><span>Best guess from the name and fan comparisons.</span></span></span>. Real-world counterpart (GTADB): Cubaocho Museum &amp; Performing Arts Center, 1465 SW 8th St #106, Miami, FL 33135, USA.</p><p class="rew find"><b>Real Florida (best guess):</b> <i>Where it sits:</i> Little Havana (by position: nearest area is <span class="ref rl" tabindex="0">Little Cuba<span class="ipb refb" role="tooltip"><i>Real life</i><b>Little Havana</b><span>Best guess from the name and fan comparisons.</span></span></span>); next to the real QQ8J+FGV Miami. <i>Modelled on:</i> the real place at QQ8J+FGV Miami.</p><p class="ql-chips"><a class="ql-chip" href="#q-bird-in-the-hand" data-q="bird-in-the-hand" title="Step-by-step guide for Bird in the Hand">Mission guide: Bird in the Hand</a><a class="ql-chip" href="#q-taking-liberties" data-q="taking-liberties" title="Step-by-step guide for Taking Liberties">Mission guide: Taking Liberties</a></p><details class="ql-subms"><summary>Missions in this step (2)</summary><div class="ql-sm"><h4>Bird in the Hand <a class="ql-chip" href="#q-bird-in-the-hand" data-q="bird-in-the-hand">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 4 &quot;Starting from Zero&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> The first mission of Chapter 5, straight after Starting from Zero.</li><li><b>Get changed at the wardrobe</b> Change at the wardrobe and take note of the penthouse layout.</li><li><b>Meet Giorgio</b> Giorgio is in the gym: downstairs, through the door near the lifts.</li><li><b>Fly to the coast guard base</b> Fly the helicopter to the coast guard base.</li><li><b>Scope out the coast guard base</b> As Lucia, look at the marked spots, starting with the guards by the open garage door.</li><li><b>Fly to the bridge</b> Fly to the bridge on the west edge of Vice City.</li><li><b>Fly to meet with Kevin</b> Head south towards Key Lento; the flight is cut short.</li><li><b>Get on the boat</b> Skydive over the air base and parachute to the boat.</li><li><b>Go to the military base</b> Take the boat to the spot south of the military base.</li><li><b>Follow Vinny</b> At night, follow Vinny in. Night vision can be switched on and off.</li><li><b>Open the grate</b> Cut the bars of the grate.</li><li><b>Follow Vinny</b> Follow Vinny through the sewer into the base.</li><li><b>Go to the hangar</b> Move above ground to the hangar, staying in cover: guards are everywhere.</li><li><b>Get to the roof hatch</b> Climb the ladders at the side of the building and enter the roof hatch.</li><li><b>Open the hangar doors</b> As Lucia, use the console at the end of the walkway to open the hangar doors.</li><li><b>Hold off the military</b> Hold off the soldiers while the helicopter is rolled out.</li><li><b>Get in the chopper</b></li><li><b>Defend the helicopter</b> Keep defending in the air; enemy helicopters come from the sides.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>1 of 9</small></span><span class="qt-path"><i>Start</i> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Bird in the Hand</b> <b aria-hidden="true">&rarr;</b> <a href="#q-taking-liberties" data-q="taking-liberties">Taking Liberties</a></span></li><li><span class="qt-ln">Giorgio <small>1 of 2</small></span><span class="qt-path"><i>Start</i> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Bird in the Hand</b> <b aria-hidden="true">&rarr;</b> <a href="#q-taking-liberties" data-q="taking-liberties">Taking Liberties</a></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-taking-liberties" data-q="taking-liberties">Taking Liberties</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No set reward: finishing it opens <a href="#q-taking-liberties" data-q="taking-liberties">Taking Liberties</a>.</p></div></details></div><div class="ql-sm"><h4>Taking Liberties <a class="ql-chip" href="#q-taking-liberties" data-q="taking-liberties">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Bird in the Hand&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Starts back at the penthouse after Bird in the Hand.</li><li><b>Meet with Giorgio</b> Giorgio is in the spa room near the gym; follow him when he gets out.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>2 of 9</small></span><span class="qt-path"><a href="#q-bird-in-the-hand" data-q="bird-in-the-hand">Bird in the Hand</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Taking Liberties</b> <b aria-hidden="true">&rarr;</b> <a href="#q-doggie-bag" data-q="doggie-bag">Doggie Bag</a></span></li><li><span class="qt-ln">Giorgio <small>2 of 2</small></span><span class="qt-path"><a href="#q-bird-in-the-hand" data-q="bird-in-the-hand">Bird in the Hand</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Taking Liberties</b> <b aria-hidden="true">&rarr;</b> <i>End of questline</i></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-doggie-bag" data-q="doggie-bag">Doggie Bag</a>, <a href="#q-vc-baby" data-q="vc-baby">VC Baby</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No reward listed for this mission.</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g236" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span><p class="vgchips"><a class="vgchip" href="#v-c0tCSU3JR3k" data-peek title="Video guide: VC Baby (Talk to Mattia): Full Quest (WoW Quests)">&#9654; Video guide: VC Baby (Talk to Mattia): Full Quest</a></p></div></li><li class="step" id="w-5-s2" data-qk="main"><div class="n"><span>2</span><input type="checkbox" data-ck="w-5-s-1" aria-label="Step 2 done: Doggie Bag and VC Baby"></div><div><span id="w-5--steps-1"></span><h4>Doggie Bag and VC Baby</h4><div class="meta"><span class="kind k-story">Story</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">Meet Vinny, then talk to <span class="ref cc" tabindex="0">Mattia<span class="ipb refb" role="tooltip"><i>Character</i><b>Mattia Tauro</b><span>Played by Massi Pregoni</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Massi%20Pregoni&amp;s=nm" target="_blank" rel="noopener noreferrer">Massi Pregoni on IMDb</a></span></span></span>.</div><p class="ql-chips"><a class="ql-chip" href="#q-doggie-bag" data-q="doggie-bag" title="Step-by-step guide for Doggie Bag">Mission guide: Doggie Bag</a><a class="ql-chip" href="#q-vc-baby" data-q="vc-baby" title="Step-by-step guide for VC Baby">Mission guide: VC Baby</a></p><details class="ql-subms"><summary>Missions in this step (2)</summary><div class="ql-sm"><h4>Doggie Bag <small>Meet Vinny</small> <a class="ql-chip" href="#q-doggie-bag" data-q="doggie-bag">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Taking Liberties&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> You can now move around the penthouse. Talk to Vinny on the balcony.</li><li><b>Board the ship</b> As Lucia, sneak aboard the ship through the open garage ahead.</li><li><b>Take the elevator to the top deck</b> Work up to the next main area and take the lift to the top deck.</li><li><b>Find Rocco</b> Outside, follow the path south-east, knocking out guards.</li><li><b>Give Rocco the drugged biscuit</b> When Rocco comes close, focus on him and feed him the drugged biscuit.</li><li><b>Pick up Rocco</b> Pick him up once he is asleep.</li><li><b>Get to the landing zone</b> The landing zone is at the far south-east end of the ship.</li><li><b>Get in the helicopter</b></li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>3 of 9</small></span><span class="qt-path"><a href="#q-taking-liberties" data-q="taking-liberties">Taking Liberties</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Doggie Bag</b> <b aria-hidden="true">&rarr;</b> <a href="#q-vc-baby" data-q="vc-baby">VC Baby</a></span></li><li><span class="qt-ln">Vinny <small>1 of 2</small></span><span class="qt-path"><i>Start</i> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Doggie Bag</b> <b aria-hidden="true">&rarr;</b> <a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No set reward: finishing it opens <a href="#q-vc-baby" data-q="vc-baby">VC Baby</a>, <a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a>.</p></div></details></div><div class="ql-sm"><h4>VC Baby <small>Talk to Mattia</small> <a class="ql-chip" href="#q-vc-baby" data-q="vc-baby">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Taking Liberties&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Go to where Kat and Mattia are sitting in the penthouse.</li><li><b>Follow Mattia</b> Mattia asks for help getting to Kat. Your answer changes nothing.</li><li><b>Wait for Lucia to distract Dardan</b> Lucia distracts Dardan in the living room.</li><li><b>Steal the key fob</b> When she throws his phone in the pool, take the key fob from the couch.</li><li><b>Go back to Mattia</b></li><li><b>Use an elevator to find a vehicle</b> Ride the car lift to the garage and take any of Giorgio&#x27;s cars.</li><li><b>Get Mattia to the hospital</b> Drive Mattia to the hospital in the north-east: just under four minutes, which is generous.</li><li><b>Follow Mattia</b></li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>4 of 9</small></span><span class="qt-path"><a href="#q-doggie-bag" data-q="doggie-bag">Doggie Bag</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">VC Baby</b> <b aria-hidden="true">&rarr;</b> <a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a></span></li><li><span class="qt-ln">Mattia <small>2 of 2</small></span><span class="qt-path"><a href="#q-day-release" data-q="day-release">Day Release</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">VC Baby</b> <b aria-hidden="true">&rarr;</b> <i>End of questline</i></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No reward listed for this mission.</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g237" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></div></li><li class="step" id="w-5-s3" data-qk="main"><div class="n"><span>3</span><input type="checkbox" data-ck="w-5-s-2" aria-label="Step 3 done: Operation Savage Glory"></div><div><span id="w-5--steps-2"></span><h4>Operation Savage Glory</h4><div class="meta"><details class="ipop stl"><summary title="Stealth spots close to this step: tap">Stealth nearby</summary><span class="ipb" role="note"><b>Stealth spots nearby</b><ul><li><a href="map/index.html#pin=o2433" target="_blank" rel="noopener">Quarter Mile ES9 (silenced unique)</a></li><li><a href="map/index.html#pin=g300" target="_blank" rel="noopener">Quarter Mile ES9</a></li></ul><b>Always</b><ul><li>Stay crouched and check with Focus (both sticks) before you move: it shows enemies and cameras through walls.</li><li>Use a suppressed weapon; one loud shot alerts the area and calls the police.</li><li>Knock people out instead of killing (it is not a kill) and drag bodies out of patrol routes; take out cameras and anyone who could phone the police.</li></ul><a class="stl-more" href="#s-stealth">All stealth tips and spots</a></span></details><span class="kind k-story">Story</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">Unlocks two more garages: NE 15th Street Garage (2 spots) and Pegassi Residences Garage (3 spots).</div><p class="rew"><b>Reward / unlocks:</b> Snow Storm trophy, 2 garages</p><p class="ql-chips"><a class="ql-chip" href="#q-operation-savage-glory" data-q="operation-savage-glory" title="Step-by-step guide for Operation Savage Glory">Mission guide: Operation Savage Glory</a></p><details class="ql-subms"><summary>Missions in this step (1) <small>1 with rewards</small></summary><div class="ql-sm"><h4>Operation Savage Glory <a class="ql-chip" href="#q-operation-savage-glory" data-q="operation-savage-glory">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Doggie Bag&quot; &amp; &quot;VC Baby&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Starts at the penthouse once Doggie Bag and VC Baby are both done.</li><li><b>Meet up with Vinny</b> Vinny waits upstairs.</li><li><b>Go to the bridge</b> As Lucia, take the boat to the bridge.</li><li><b>Get on the bridge pier</b> Dock beside the pier and climb out.</li><li><b>Plant explosives on the pillar</b> Move the gadget over the pillar until its light shows the right spot, then plant the charge.</li><li><b>Clear the cargo ship</b> As Jason, clear the cargo ship&#x27;s deck from the air with an unlimited-ammo sniper rifle.</li><li><b>Follow Rocco</b> Land and follow Rocco, clearing enemies so he can move.</li><li><b>Find the cargo</b> Open the container he stops at with the Cut-off Tool.</li><li><b>Follow Rocco</b> Carry on behind Rocco; a helicopter pulls alongside on the left.</li><li><b>Plant explosives on the container</b> Plant charges on the side of the container midway up the ship.</li><li><b>Break into the container</b> Open the last container and throw in the charges.</li><li><b>Wait for the helicopter to arrive</b> Hold the deck with Rocco until the helicopter arrives.</li><li><b>Board the helicopter</b> Board it on the left.</li><li><b>Detonate the explosives</b> Detonate.</li><li><b>Use the controls to raise the bridge</b> As Lucia, knock out the operator upstairs in the bridge control building and raise the bridge.</li><li><b>Dive off the bridge</b> Put on the scuba mask, jump off and follow Vinny underwater.</li><li><b>Plant explosives on the boat</b> Place the charges under the boat.</li><li><b>Enter the tunnel</b> Unscrew every bolt of the grate with the drill.</li><li><b>Enter the National Coast Guard Offices</b> Go round the building to the right, keeping away from the buildings.</li><li><b>Open the shutter door</b> Work through to the large garage room and deal with the two guards inside.</li><li><b>Fly to the National Coast Guard base</b> As Jason, fly inland to the base and snipe from the helicopter.</li><li><b>Defend the cargo</b> As Lucia, hold off enemies while the truck drags the cargo out.</li><li><b>Protect Kevin from the RPG operator</b> As Jason, shoot the man with the RPG on the roof.</li><li><b>Attach the winch</b> As Lucia, attach the hook to the cargo.</li><li><b>Defend the helicopter</b> Ride the cargo net and keep shooting as the helicopter lifts off.</li><li><b>Leave the penthouse when ready</b> You get everything back from before Chapter 5, a penthouse and $50,000. Leave when ready.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards<span class="ql-flag" title="Has a reward"><svg class="rw-ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.35 12H8a4 4 0 0 1-4-4V5h3V3zm0 4H6v1a2 2 0 0 0 1 1.73V7zm10 0v2.73A2 2 0 0 0 18 8V7h-1z"/></svg></span></summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>5 of 9</small></span><span class="qt-path"><a href="#q-vc-baby" data-q="vc-baby">VC Baby</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Operation Savage Glory</b> <b aria-hidden="true">&rarr;</b> <a href="#q-honest-abe" data-q="honest-abe">Honest Abe</a></span></li><li><span class="qt-ln">Vinny <small>2 of 2</small></span><span class="qt-path"><a href="#q-doggie-bag" data-q="doggie-bag">Doggie Bag</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Operation Savage Glory</b> <b aria-hidden="true">&rarr;</b> <i>End of questline</i></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-honest-abe" data-q="honest-abe">Honest Abe</a></span></li></ul></div><div class="ql-award"><p><b>Reward:</b> $50,000 + Pegassi Residences penthouse + all weapons/equipment/outfits etc are returned to you + Snow Storm trophy/achievement</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g238" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></div></li><li class="step" id="w-5-s4" data-qk="sub"><div class="n"><span>4</span><input type="checkbox" data-ck="w-5-s-3" aria-label="Step 4 done: Ultimate Edition: &#x27;95 Grotti Cheetah"></div><div><span id="w-5--steps-3"></span><h4>Ultimate Edition: &#x27;95 Grotti Cheetah</h4><div class="meta"><details class="ipop stl"><summary title="Stealth spots close to this step: tap">Stealth nearby</summary><span class="ipb" role="note"><b>Stealth spots nearby</b><ul><li><a href="map/index.html#pin=o1739" target="_blank" rel="noopener">Cockroach Xtreme 556 Assault Rifle (silenced unique)</a></li></ul><b>Always</b><ul><li>Stay crouched and check with Focus (both sticks) before you move: it shows enemies and cameras through walls.</li><li>Use a suppressed weapon; one loud shot alerts the area and calls the police.</li><li>Knock people out instead of killing (it is not a kill) and drag bodies out of patrol routes; take out cameras and anyone who could phone the police.</li></ul><a class="stl-more" href="#s-stealth">All stealth tips and spots</a></span></details><span class="kind k-setup">Setup</span><span>Both</span><span class="pri-med">Medium priority</span></div><div class="pd">Only if you own it. Parked in the garage beneath the Pegassi Residences building; a task in the Exploration section of the map index points to it.</div><p class="rew find"><b>How to find it:</b> next to <b>Pegassi Residences North Tower</b> in <span class="ref rl" tabindex="0">Tequesta<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami (named after the Tequesta people of the Miami River)</b><span>52 of 52 GTADB landmark matches here are in Miami.</span></span></span> Retreat. Real-world counterpart (GTADB): Aston Martin Residences, 300 Biscayne Blvd Way, Miami, FL 33131, USA.</p><p class="rew find"><b>Real Florida (best guess):</b> <i>Where it sits:</i> PortMiami (by position: nearest area is <span class="ref rl" tabindex="0">Port Vice City<span class="ipb refb" role="tooltip"><i>Real life</i><b>PortMiami</b><span>26 of 26 GTADB landmark matches here are in Miami.</span></span></span>); next to the real Aston Martin Residences. <i>Modelled on:</i> the real place at Aston Martin Residences.</p><div class="pfigs"><figure><a href="https://youtu.be/XkcuU4m4GdY?t=219" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/XkcuU4m4GdY-200-map.jpg" alt="Map still from the video at 3:39"></a><figcaption>Map &middot; video 3:39</figcaption></figure><figure><a href="https://youtu.be/XkcuU4m4GdY?t=204" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/XkcuU4m4GdY-200-area.jpg" alt="Area still from the video at 3:24"></a><figcaption>Area &middot; video 3:24</figcaption></figure></div><p class="rew"><b>Reward / unlocks:</b> &#x27;95 Grotti Cheetah</p><span class="acts"><a class="vid ui-dim ui-focus" href="https://www.youtube.com/watch?v=XkcuU4m4GdY" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a><a class="vid maplk ui-dim ui-focus" href="map/#pin=g239" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></div></li><li class="step" id="w-5-s5" data-qk="main"><div class="n"><span>5</span><input type="checkbox" data-ck="w-5-s-4" aria-label="Step 5 done: Honest Abe, Unfinished Business, Pay Abe&#x27;s Fee"></div><div><span id="w-5--steps-4"></span><h4>Honest Abe, Unfinished Business, Pay Abe&#x27;s Fee</h4><div class="meta"><details class="ipop stl"><summary title="Stealth spots close to this step: tap">Stealth nearby</summary><span class="ipb" role="note"><b>Stealth spots nearby</b><ul><li><a href="map/index.html#pin=o2125" target="_blank" rel="noopener">Guardia Brothers VF5 (silenced unique)</a></li><li><a href="map/index.html#pin=g299" target="_blank" rel="noopener">Guardia Brothers VF5</a></li><li><a href="map/index.html#pin=g293" target="_blank" rel="noopener">Boobie&#x27;s laptop: Del Rio Boulevard Garage + Vanessa&#x27;s Growler</a></li></ul><b>Always</b><ul><li>Stay crouched and check with Focus (both sticks) before you move: it shows enemies and cameras through walls.</li><li>Use a suppressed weapon; one loud shot alerts the area and calls the police.</li><li>Knock people out instead of killing (it is not a kill) and drag bodies out of patrol routes; take out cameras and anyone who could phone the police.</li></ul><a class="stl-more" href="#s-stealth">All stealth tips and spots</a></span></details><span class="kind k-story">Story</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">Negotiate a deal with <span class="ref cc" tabindex="0">Abe<span class="ipb refb" role="tooltip"><i>Character</i><b>Abraham Gonzalez</b><span>Played by Nick Pupo</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Nick%20Pupo&amp;s=nm" target="_blank" rel="noopener noreferrer">Nick Pupo on IMDb</a></span></span></span>, then pay his fee again.</div><p class="ql-chips"><a class="ql-chip" href="#q-honest-abe" data-q="honest-abe" title="Step-by-step guide for Honest Abe">Mission guide: Honest Abe</a><a class="ql-chip" href="#q-unfinished-business" data-q="unfinished-business" title="Step-by-step guide for Unfinished Business">Mission guide: Unfinished Business</a></p><details class="ql-subms"><summary>Missions in this step (2)</summary><div class="ql-sm"><h4>Honest Abe <small>Negotiate a Deal with Abe</small> <a class="ql-chip" href="#q-honest-abe" data-q="honest-abe">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Tequesta Retreat</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Operation Savage Glory&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Starts when you first leave the penthouse.</li><li><b>Meet Abe in his office</b> Meet Abe at his Downtown office: a cutscene, then you are free to roam.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>6 of 9</small></span><span class="qt-path"><a href="#q-operation-savage-glory" data-q="operation-savage-glory">Operation Savage Glory</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Honest Abe</b> <b aria-hidden="true">&rarr;</b> <a href="#q-unfinished-business" data-q="unfinished-business">Unfinished Business</a></span></li><li><span class="qt-ln">Abe <small>1 of 2</small></span><span class="qt-path"><i>Start</i> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Honest Abe</b> <b aria-hidden="true">&rarr;</b> <a href="#q-protective-custody" data-q="protective-custody">Protective Custody</a></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-unfinished-business" data-q="unfinished-business">Unfinished Business</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No set reward: finishing it opens <a href="#q-unfinished-business" data-q="unfinished-business">Unfinished Business</a>.</p></div></details></div><div class="ql-sm"><h4>Unfinished Business <a class="ql-chip" href="#q-unfinished-business" data-q="unfinished-business">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Lucretia Law Firm (Abe Gonzalez)</dd><dt>Who</dt><dd>Both together</dd><dt>Needs</dt><dd>Finished Chapter 5 &quot;Honest Abe (Negotiate a Deal with Abe)&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Added to the story list after Honest Abe.</li><li><b>Use the time to tie up loose ends</b> Last chance to free-roam before the ending; afterwards you are returned to this point.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>7 of 9</small></span><span class="qt-path"><a href="#q-honest-abe" data-q="honest-abe">Honest Abe</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Unfinished Business</b> <b aria-hidden="true">&rarr;</b> <a href="#q-protective-custody" data-q="protective-custody">Protective Custody</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No set reward: finishing it opens <a href="#q-protective-custody" data-q="protective-custody">Protective Custody</a>.</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g240" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></div></li><li class="step" id="w-5-s6" data-qk="main"><div class="n"><span>6</span><input type="checkbox" data-ck="w-5-s-5" aria-label="Step 6 done: Protective Custody"></div><div><span id="w-5--steps-5"></span><h4>Protective Custody</h4><div class="meta"><details class="ipop stl"><summary title="Stealth spots close to this step: tap">Stealth nearby</summary><span class="ipb" role="note"><b>Stealth spots nearby</b><ul><li><a href="map/index.html#pin=g299" target="_blank" rel="noopener">Guardia Brothers VF5</a></li><li><a href="map/index.html#pin=g289" target="_blank" rel="noopener">Get Your Wheels, then Join a Street Race</a></li><li><a href="map/index.html#pin=o2125" target="_blank" rel="noopener">Guardia Brothers VF5 (silenced unique)</a></li></ul><b>Always</b><ul><li>Stay crouched and check with Focus (both sticks) before you move: it shows enemies and cameras through walls.</li><li>Use a suppressed weapon; one loud shot alerts the area and calls the police.</li><li>Knock people out instead of killing (it is not a kill) and drag bodies out of patrol routes; take out cameras and anyone who could phone the police.</li></ul><a class="stl-more" href="#s-stealth">All stealth tips and spots</a></span></details><span class="kind k-story">Story</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">Meet with <span class="ref cc" tabindex="0">Abe<span class="ipb refb" role="tooltip"><i>Character</i><b>Abraham Gonzalez</b><span>Played by Nick Pupo</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Nick%20Pupo&amp;s=nm" target="_blank" rel="noopener noreferrer">Nick Pupo on IMDb</a></span></span></span>.</div><p class="rew find"><b>How to find it:</b> next to <b>Park</b> in <span class="ref rl" tabindex="0">Vice City<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami</b><span>600 of 641 GTADB landmark matches here are in Miami.</span></span></span>.</p><p class="rew find"><b>Real Florida (best guess):</b> <i>Where it sits:</i> Miami (by position: nearest area is <span class="ref rl" tabindex="0">Vice City<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami</b><span>600 of 641 GTADB landmark matches here are in Miami.</span></span></span>); next to the real ?. </p><p class="ql-chips"><a class="ql-chip" href="#q-protective-custody" data-q="protective-custody" title="Step-by-step guide for Protective Custody">Mission guide: Protective Custody</a></p><details class="ql-subms"><summary>Missions in this step (1)</summary><div class="ql-sm"><h4>Protective Custody <a class="ql-chip" href="#q-protective-custody" data-q="protective-custody">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Vice City, Downtown</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Pay Abe&#x27;s Fee&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> Point of no return: this and the final mission play back to back.</li><li><b>Go to the penthouse</b> Drive back to the penthouse.</li><li><b>Sink the 8-ball</b> As Lucia, try to sink the shot Dardan left on the pool table.</li><li><b>Go to the drop location</b> As Jason, walk to the far south-east corner of Panos Plaza.</li><li><b>Sit on the bench</b> Sit on the marked bench.</li><li><b>Return to Dardan</b></li><li><b>Go to the cell</b> As Jason in the police station, walk to the marked cell with Fitzroy. Lucia is then ambushed.</li><li><b>Escape the ambush</b> Grab a dropped weapon and deal with the gang members coming in.</li><li><b>Go to the precinct</b> As Lucia, ride the bike south on the highway towards Jason.</li><li><b>Escape the precinct</b> Fitzroy lets Jason out: follow her left down the hallway.</li><li><b>Barricade the door with the lockers</b> Close the door on the left and push a locker in front of it.</li><li><b>Escape upstairs</b> Upstairs you shove a gang member off the stairs and take his gun.</li><li><b>Go to the east exit</b> Head for the east side; enemies come from side rooms and up the stairs, and ammo is short.</li><li><b>Escape over the railing</b> Run to the railing in the far room.</li><li><b>Go to the armory</b> Follow Fitzroy back to the armoury on the right.</li><li><b>Defend the precinct</b> Uncuffed, use the long guns in the armoury on the enemies in the street.</li><li><b>Clear a path to the warehouse</b> Fight to the warehouse in the alley.</li><li><b>Survive the NOOSE assault</b> Hold the warehouse door against the NOOSE assault.</li><li><b>Get to Jason</b> As Lucia on the edge of Hamlet, make your way to Jason past the patrol cars.</li><li><b>Take out Méndez&#x27; task force</b> Take out the marked members of Mendez&#x27; task force outside the warehouse.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards</summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>8 of 9</small></span><span class="qt-path"><a href="#q-unfinished-business" data-q="unfinished-business">Unfinished Business</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Protective Custody</b> <b aria-hidden="true">&rarr;</b> <a href="#q-the-end-of-the-road" data-q="the-end-of-the-road">The End of the Road</a></span></li><li><span class="qt-ln">Abe <small>2 of 2</small></span><span class="qt-path"><a href="#q-honest-abe" data-q="honest-abe">Honest Abe</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">Protective Custody</b> <b aria-hidden="true">&rarr;</b> <i>End of questline</i></span></li><li><span class="qt-ln">Opens up</span><span class="qt-path"><a href="#q-the-end-of-the-road" data-q="the-end-of-the-road">The End of the Road</a></span></li></ul></div><div class="ql-award"><p class="qt-none">No reward listed for this mission.</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g241" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></div></li><li class="step" id="w-5-s7" data-qk="sub"><div class="n"><span>7</span><input type="checkbox" data-ck="w-5-s-6" aria-label="Step 7 done: Make a manual save before the last mission"></div><div><span id="w-5--steps-6"></span><h4>Make a manual save before the last mission</h4><div class="meta"><span class="kind k-setup">Setup</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">There is no mission replay in GTA 6, so PowerPyx recommends a manual save at the start and end of every chapter. Rockstar says there are &#x27;a lot more than two&#x27; endings (Game8 news).</div></div></li><li class="step" id="w-5-s8" data-qk="sub"><div class="n"><span>8</span><input type="checkbox" data-ck="w-5-s-7" aria-label="Step 8 done: Tequesta Retreat penthouse: 8 free supercars and a helicopter"></div><div><span id="w-5--steps-7"></span><h4>Tequesta Retreat penthouse: 8 free supercars and a helicopter</h4><div class="meta"><span class="kind k-loot">Loot</span><span>Both</span><span class="pri-med">Medium priority</span></div><div class="pd">In the last few missions you get the penthouse in the tower on the small diamond-shaped island (<span class="ref rl" tabindex="0">Tequesta<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami (named after the Tequesta people of the Miami River)</b><span>52 of 52 GTADB landmark matches here are in Miami.</span></span></span> Retreat). It has a helicopter on the helipad, three living floors (pool table, games console, kitchen, sauna, hot tub, wardrobe) and two sky garages with eight supercars plus a scooter and motorbikes that are already registered to you; wrecked ones respawn. Grab the Zombix and adrenaline on the bottom floor. One video says it took about 45 hours to get here.</div><p class="rew wl"><b>Where in <span class="ref rl" tabindex="0">Leonida<span class="ipb refb" role="tooltip"><i>Real life</i><b>Florida</b><span>1 of 7 GTADB landmark matches here are in Pensacola Beach.</span></span></span>:</b> <span class="ref rl" tabindex="0">Tequesta<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami (named after the Tequesta people of the Miami River)</b><span>52 of 52 GTADB landmark matches here are in Miami.</span></span></span> Retreat tower, <span class="ref rl" tabindex="0">Vice City<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami</b><span>600 of 641 GTADB landmark matches here are in Miami.</span></span></span></p><div class="pfigs"><figure><a href="https://youtu.be/W8CMy_yTZIM?t=290" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="frames/W8CMy_yTZIM-286-area.jpg" alt="Area still from the video at 4:50"></a><figcaption>Area &middot; video 4:50</figcaption></figure></div><p class="rew"><b>Reward / unlocks:</b> Penthouse, 8 supercars, helicopter</p><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/W8CMy_yTZIM?t=286" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Watch video</a></span><p class="vgchips"><a class="vgchip" href="#v-W8CMy_yTZIM" data-peek title="Video guide: Penthouse guide and free supercar garage">&#9654; Video guide: Penthouse guide and free supercar garage</a></p></div></li><li class="step" id="w-5-s9" data-qk="main"><div class="n"><span>9</span><input type="checkbox" data-ck="w-5-s-8" aria-label="Step 9 done: The End of the Road"></div><div><span id="w-5--steps-8"></span><h4>The End of the Road</h4><div class="meta"><span class="kind k-finale">Finale</span><span>Both</span><span class="pri-high">High priority</span></div><div class="pd">The final mission (PowerPyx name; GamesRadar redacts it).</div><p class="rew find"><b>How to find it:</b> next to <b><span class="ref cc" tabindex="0">Brian<span class="ipb refb" role="tooltip"><i>Character</i><b>Brian Heder</b><span>Played by Stephen Root</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Stephen%20Root&amp;s=nm" target="_blank" rel="noopener noreferrer">Stephen Root on IMDb</a></span></span></span>&#x27;s Boat Works &amp; Marina</b> in <span class="ref rl" tabindex="0">Key Lento<span class="ipb refb" role="tooltip"><i>Real life</i><b>Key Largo, with bits of Islamorada</b><span>30 of 54 GTADB landmark matches here are in Key Largo.</span></span></span>. Real-world counterpart (GTADB): Marina Club at Blackwater Sound, 103950 Overseas Hwy, Key Largo, FL 33037, USA.</p><p class="rew find"><b>Real Florida (best guess):</b> <i>Where it sits:</i> Key Largo, with bits of Islamorada (by position: nearest area is <span class="ref rl" tabindex="0">Key Lento<span class="ipb refb" role="tooltip"><i>Real life</i><b>Key Largo, with bits of Islamorada</b><span>30 of 54 GTADB landmark matches here are in Key Largo.</span></span></span>); next to the real Marina Club at Blackwater Sound. <i>Modelled on:</i> the real place at Marina Club at Blackwater Sound.</p><p class="rew"><b>Reward / unlocks:</b> You Gotta Know When to Get Off trophy</p><p class="ql-chips"><a class="ql-chip" href="#q-the-end-of-the-road" data-q="the-end-of-the-road" title="Step-by-step guide for The End of the Road">Mission guide: The End of the Road</a></p><details class="ql-subms"><summary>Missions in this step (1) <small>1 with rewards</small></summary><div class="ql-sm"><h4>The End of the Road <a class="ql-chip" href="#q-the-end-of-the-road" data-q="the-end-of-the-road">Follow the questline</a></h4><dl class="ql-meta"><dt>Starts</dt><dd>Mariana County, Key Lento</dd><dt>Who</dt><dd>Either</dd><dt>Needs</dt><dd>Complete Chapter 5 &quot;Protective Custody&quot;</dd></dl><ol class="ql-steps"><li><b>How it starts</b> The last mission, straight after Protective Custody.</li><li><b>Choose weapons and leave the area</b> At Brian&#x27;s hangar take whatever weapons you want.</li><li><b>Attack the penthouse</b> As Lucia on the helicopter&#x27;s turret, clear the enemies around the penthouse.</li><li><b>Find a way to Giorgio&#x27;s office</b> Jason gets out: fight to the office at the back of the floor.</li><li><b>Use the computer</b> Plug Cal&#x27;s equipment into the computer behind the desk.</li><li><b>Distract the helicopter</b> As Lucia, shoot at the enemy helicopter.</li><li><b>Cover Jason</b> Cover Jason from the air.</li><li><b>Get back to Giorgio&#x27;s office</b> As Jason, cross the floor back to the office.</li><li><b>Retrieve the hard drive</b> Pick the hard drive up off the floor.</li><li><b>Escape from the helicopter</b> As Lucia on the crane, run to the far end and jump into the penthouse as it falls.</li><li><b>Get to Lucia</b> As Jason, follow the lift shaft down to the garage and clear it.</li><li><b>Rescue Lucia</b> Help Lucia out from under the rubble.</li><li><b>Find a way out</b> Switch between the two as you fight to the far side.</li><li><b>Evade the helicopter</b> In the car, keep accelerating round the outside of the building to dodge the helicopter&#x27;s fire.</li><li><b>Get in the elevator</b></li><li><b>Drive to Cal&#x27;s house</b> Drive to Cal&#x27;s house.</li><li><b>Go to Fleming Key</b> Drive south to Fleming Key, where the final choice sets the ending.</li><li><b>GTA 6 Endings</b> The choices decide the ending; &#x27;Swim for it&#x27; is the one PowerPyx calls the good ending. The 100% checklist unlocks afterwards.</li></ol><details class="ql-treebox"><summary>Mission tree, choices and rewards<span class="ql-flag" title="Has a reward"><svg class="rw-ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.35A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.35 12H8a4 4 0 0 1-4-4V5h3V3zm0 4H6v1a2 2 0 0 0 1 1.73V7zm10 0v2.73A2 2 0 0 0 18 8V7h-1z"/></svg></span></summary><div class="ql-tree"><b>Mission tree</b><ul><li><span class="qt-ln">Main story: Chapter 5 <small>9 of 9</small></span><span class="qt-path"><a href="#q-protective-custody" data-q="protective-custody">Protective Custody</a> <b aria-hidden="true">&rarr;</b> <b class="qt-me">The End of the Road</b> <b aria-hidden="true">&rarr;</b> <i>End of questline</i></span></li></ul></div><div class="ql-award"><p><b>Reward:</b> 100% Checklist unlocked + You Gott Know When to Get Off trophy/achievement</p></div></details></div></details><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g242" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span><p class="vgchips"><a class="vgchip" href="#v-hkY4adjfST8" data-peek title="Video guide: 10 Worst Choices in GTA 6 (Big Dan Gaming)">&#9654; Video guide: 10 Worst Choices in GTA 6</a></p></div></li><li class="step" id="w-5-s10" data-qk="side"><div class="n"><span>10</span><input type="checkbox" data-ck="w-5-s-9" aria-label="Step 10 done: After the story: cheats and clean-up"></div><div><span id="w-5--steps-9"></span><h4>After the story: cheats and clean-up</h4><div class="meta"><span class="kind k-optional">Optional</span><span>Both</span><span class="pri-low">Low priority</span></div><div class="pd">Cheats only work after you beat the story and meet each cheat&#x27;s own requirement. Using one disables trophies and saving, so keep a separate save. All Strangers &amp; Freaks questlines are still available in free roam.</div><p class="rew igtp"><b>&#128247; Photo tip:</b> <details class="ipop igt"><summary>&#128247; Cheat codes are back in GTA VI.</summary><span class="ipb" role="note"><a href="#s-photos--rows-7" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/gta6intel/Df4qEwsCqqe.jpg" alt="Picture by @gta6intel"></a><span>Cheat codes are back in GTA VI. There are 61 cheats in story mode. Swipe for 17 D-pad combos and their unlock requirements, including $250,000, infinite ammo and changing the weather. Finish the main story first. Some cheats also require a </span><span class="ipa"><a href="#s-photos--rows-7" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-7" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/Df4qEwsCqqe/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @gta6intel &#8599;</a></span></span></details> <details class="ipop igt"><summary>&#128247; Sold $500,000 worth of vehicles in GTA VI?</summary><span class="ipb" role="note"><a href="#s-photos--rows-24" data-peek="Photo spot" title="Show this photo with its map and guide links"><img loading="lazy" decoding="async" src="instagram/gta6intel/DgF1wAIjqVk.jpg" alt="Picture by @gta6intel"></a><span>Sold $500,000 worth of vehicles in GTA VI? You can unlock Dark Mirror and flip the world upside down. Swipe for its D-pad input, plus Videotape, Drunk and Raise Wanted Level. Finish the story and make a manual save before trying any of them</span><span class="ipa"><a href="#s-photos--rows-24" data-peek="Photo spot">Show photo</a><a href="#s-photos--rows-24" data-nopeek>Go to Photo spots</a><a href="https://www.instagram.com/p/DgF1wAIjqVk/" target="_blank" rel="noopener noreferrer" data-nopeek>Post by @gta6intel &#8599;</a></span></span></details></p><details class="choice ui-disclosure"><summary>More detail (1)<small>In our words, from IGN's walkthrough and the credited videos.</small></summary><ul><li>For 100%: at least 70 of the 80 challenges (The Long Road trophy), 300 stunts across all stunt types (130 are stunt jumps, 53 of them in Vice-Dale County; 250 count for Cunning Stunts), and 108 WAiNK scans (31 landmarks, 35 curiosities, 23 sculptures, 4 Peewees billboards, 15 No Flusher tags). Activities include 39 races, 12 shooting ranges and 42 drone races (IGN).</li></ul></details><span class="acts"><a class="vid ui-dim ui-focus" href="https://www.ign.com/wikis/gta-6/GTA_6_100_Percent_Guide" target="_blank" rel="noopener noreferrer" title="IGN's guide for 100% guide (ign.com)">IGN: 100% guide &#8599;</a><a class="vid ui-dim ui-focus" href="https://www.ign.com/wikis/gta-6/Challenges" target="_blank" rel="noopener noreferrer" title="IGN's guide for Challenges (ign.com)">IGN: Challenges &#8599;</a><a class="vid ui-dim ui-focus" href="https://www.ign.com/wikis/gta-6/Stunt_Jumps" target="_blank" rel="noopener noreferrer" title="IGN's guide for Stunt Jumps (ign.com)">IGN: Stunt Jumps &#8599;</a><a class="vid ui-dim ui-focus" href="https://www.ign.com/wikis/gta-6/WAiNK_Locations" target="_blank" rel="noopener noreferrer" title="IGN's guide for WAiNK locations (ign.com)">IGN: WAiNK locations &#8599;</a></span><p class="vgchips"><a class="vgchip" href="#v-_PQ-sV42wVs" data-peek title="Video guide: The creepiest hidden location">&#9654; Video guide: The creepiest hidden location</a><a class="vgchip" href="#v-sA206xi6EoA" data-peek title="Video guide: Every Watch: All 34 Luxury Watches and Every Store (Grand Theft Guides)">&#9654; Video guide: Every Watch: All 34 Luxury Watches and Every Store</a><a class="vgchip" href="#v-AfwGgX6Dulk" data-peek title="Video guide: Route for 20 Luxury Watches: Pause Time Cheat (Getaway Goblin)">&#9654; Video guide: Route for 20 Luxury Watches: Pause Time Cheat</a><a class="vgchip" href="#v-jFBYIzSsMU8" data-peek title="Video guide: All 34 Luxury Watch Locations: the 20 Found So Far (Nerpah)">&#9654; Video guide: All 34 Luxury Watch Locations: the 20 Found So Far</a></p></div></li></ol><h3 class="sec" id="w-5-vg">Video guides for this chapter <small>7 videos; each opens in a popup with the player and its key moments</small></h3><div class="vgcards"><a class="vgc" href="#v-W8CMy_yTZIM" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/W8CMy_yTZIM/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>Penthouse guide and free supercar garage</b><span class="vgc-m">Chapter 5 · step 8</span><span class="vgc-w">What the end-game penthouse gives you.</span></span></a><a class="vgc" href="#v-_PQ-sV42wVs" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/_PQ-sV42wVs/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>The creepiest hidden location</b><span class="vgc-m">Chapter 5 · step 10</span><span class="vgc-w">The bird-cult island near Mile Zero Air Station.</span></span></a><a class="vgc" href="#v-sA206xi6EoA" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/sA206xi6EoA/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>Every Watch: All 34 Luxury Watches and Every Store (Grand Theft Guides)</b><span class="vgc-m">Chapter 5 · step 10 · 5:51</span><span class="vgc-w">A post-game job: the watch cheats (move time forward at 10, pause time at 20) only work after the story. Most watches are key valuables in hideouts and homes.</span></span></a><a class="vgc" href="#v-AfwGgX6Dulk" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/AfwGgX6Dulk/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>Route for 20 Luxury Watches: Pause Time Cheat (Getaway Goblin)</b><span class="vgc-m">Chapter 5 · step 10 · 4:31</span><span class="vgc-w">Best done after the story, when the cheats it unlocks work: one run through 20 watch spots (10th: Move Time Forward, 20th: pause time).</span></span></a><a class="vgc" href="#v-jFBYIzSsMU8" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/jFBYIzSsMU8/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>All 34 Luxury Watch Locations: the 20 Found So Far (Nerpah)</b><span class="vgc-m">Chapter 5 · step 10 · 9:22</span><span class="vgc-w">A third watch route, grouped by area (Capri cluster, the three islands, downtown); the cheats it builds toward work after the story.</span></span></a><a class="vgc" href="#v-hkY4adjfST8" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/hkY4adjfST8/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>10 Worst Choices in GTA 6 (Big Dan Gaming)</b><span class="vgc-m">Chapter 5 · step 9 · 15:56</span><span class="vgc-w">Covers choices from every chapter, but numbers 8-10 spoil the ending, so it sits at the end of the story.</span></span></a><a class="vgc" href="#v-c0tCSU3JR3k" data-peek><span class="vgc-i"><img loading="lazy" referrerpolicy="no-referrer" src="https://i.ytimg.com/vi/c0tCSU3JR3k/mqdefault.jpg" alt=""></span><span class="vgc-b"><b>VC Baby (Talk to Mattia): Full Quest (WoW Quests)</b><span class="vgc-m">Chapter 5 · step 1 · 11:49</span><span class="vgc-w">The whole Mattia mission, including the choice to drive him to the hospital.</span></span></a></div><h3 class="sec" id="w-5-mi">Missables this chapter</h3><div class="tw"><table><thead><tr><th>What</th><th>Type</th><th>Lost when</th><th>Status</th><th><span class="vh">Video</span></th></tr></thead><tbody><tr id="w-5-m1"><td class="what"><label><input type="checkbox" data-ck="w-5-m-0"><span><span class="tt"><b>A save before The End of the Road</b></span><small>Most side content stays open after the story and nothing for the 100% checklist is missable (PowerPyx); a save lets you replay the ending.</small></span></label></td><td><span class="ty">Save</span></td><td>The final mission</td><td><span class="tag risk">Can be lost</span></td><td></td></tr><tr id="w-5-m2"><td class="what"><label><input type="checkbox" data-ck="w-5-m-1"><span><span class="tt"><b>Endings tied to your criminal profile</b></span><small>Claims from videos; keep a clean save.</small></span></label></td><td><span class="ty">Story</span></td><td>Irredeemable is permanent on that save</td><td><span class="tag risk">Can be lost</span></td><td></td></tr></tbody></table></div><h3 class="sec" id="w-5-sh">Shops in this area: hair, outfits, guns and mods</h3><div class="tw"><table><thead><tr><th>Shop or spot</th><th>Type</th><th>Where</th><th><span class="vh">Links</span></th></tr></thead><tbody><tr><td class="what"><span id="w-5--shops-0"></span><b>Ledford Motorcycle Workshop</b><small>Choppers and classic American bikes.</small></td><td><span class="ty">Mod shop</span></td><td>Grayson, <span class="ref rl" tabindex="0">Lummox County<span class="ipb refb" role="tooltip"><i>Real life</i><b>the north Georgia mountains around Blue Ridge and Tallulah Falls</b><span>2 of 9 GTADB landmark matches here are in Blue Ridge.</span></span></span></td><td></td></tr><tr><td class="what"><span id="w-5--shops-1"></span><b>One-Eyed Willie&#x27;s Auto Shop</b><small>Off-road builds and hand-painted liveries.</small></td><td><span class="ty">Mod shop (Ultimate)</span></td><td>North of <span class="ref rl" tabindex="0">Lake Leonida<span class="ipb refb" role="tooltip"><i>Real life</i><b>Lake Okeechobee</b><span>Best guess from the name and fan comparisons.</span></span></span></td><td><span class="acts"><a class="vid maplk ui-dim ui-focus" href="map/#pin=g243" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></td></tr><tr><td class="what"><span id="w-5--shops-2"></span><b>Stock 305: the last Ultimate clothes</b><small>Much of the Ultimate Edition clothing only unlocks in Chapters 4-5.</small></td><td><span class="ty">Clothes (Ultimate)</span></td><td><span class="ref rl" tabindex="0">Stockyard<span class="ipb refb" role="tooltip"><i>Real life</i><b>Miami&#x27;s industrial west side</b><span>27 of 27 GTADB landmark matches here are in Miami.</span></span></span></td><td><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/TE-krTd3hLo?t=66" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Video</a></span></td></tr><tr><td class="what"><span id="w-5--shops-3"></span><b>Hidden tattoos up north</b><small>Graffiti Point (park tower) and Beached Cargo (Featherstone Islands).</small></td><td><span class="ty">Tattoo</span></td><td><span class="ref rl" tabindex="0">Lummox County<span class="ipb refb" role="tooltip"><i>Real life</i><b>the north Georgia mountains around Blue Ridge and Tallulah Falls</b><span>2 of 9 GTADB landmark matches here are in Blue Ridge.</span></span></span></td><td><span class="acts"><a class="vid ui-dim ui-focus" href="https://youtu.be/CXw3pPTAr5g?t=1209" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>Video</a><a class="vid maplk ui-dim ui-focus" href="map/#pin=g244" target="_blank" rel="noopener" title="Opens the map at this place in a new tab"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Map</a></span></td></tr></tbody></table></div><h3 class="sec" id="w-5-fa">Best farm spots</h3><div class="tw"><table><thead><tr><th>Where</th><th>Payout</th><th>Priority</th><th><span class="vh">Video</span></th></tr></thead><tbody><tr><td class="what"><span id="w-5--farms-0"></span><b>Large bank vaults</b><small>Buy <span class="ref cc" tabindex="0">Yasmani<span class="ipb refb" role="tooltip"><i>Character</i><b>Yasmani Cabrera</b><span>Played by Hiram Delgado</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Hiram%20Delgado&amp;s=nm" target="_blank" rel="noopener noreferrer">Hiram Delgado on IMDb</a></span></span></span>&#x27;s security-van tips to find the vans.</small></td><td>up to $205,000 per bank</td><td>High</td><td></td></tr><tr><td class="what"><span id="w-5--farms-1"></span><b><span class="ref cc" tabindex="0">Randy<span class="ipb refb" role="tooltip"><i>Character</i><b>Randy Kozlov</b><span>Played by Serge Didenko</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Serge%20Didenko&amp;s=nm" target="_blank" rel="noopener noreferrer">Serge Didenko on IMDb</a></span></span></span>&#x27;s Wishlist</b><small>Finish the list for Supply &amp; Demand.</small></td><td>some cars over $20,000 each</td><td>Medium</td><td></td></tr></tbody></table></div><div class="two" style="margin-top:32px"><div><h3 class="sec">Unlocked this chapter</h3><ul class="plain"><li>NE 15th Street Garage and Pegassi Residences Garage (Operation Savage Glory)</li><li>&#x27;95 Grotti Cheetah (Ultimate Edition)</li><li>Cheats (after the story, each with its own requirement)</li></ul></div><div><h3 class="sec">Trophies</h3><ul class="plain"><li><b>Snow Storm</b> <span class="mut">Complete Operation Savage Glory.</span></li><li><b>You Gotta Know When to Get Off</b> <span class="mut">Complete the final mission.</span></li><li><b>Strangers &amp; Freaks</b> <span class="mut">Complete 8 counting stranger questlines (<span class="ref cc" tabindex="0">Kirk<span class="ipb refb" role="tooltip"><i>Character</i><b>Kirk</b><span>Played by Jim Burke</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Jim%20Burke&amp;s=nm" target="_blank" rel="noopener noreferrer">Jim Burke on IMDb</a></span></span></span>, Kyle, <span class="ref cc" tabindex="0">Yago<span class="ipb refb" role="tooltip"><i>Character</i><b>Yago Jimenez</b><span>Played by Victor Almanzar</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Victor%20Almanzar&amp;s=nm" target="_blank" rel="noopener noreferrer">Victor Almanzar on IMDb</a></span></span></span> and <span class="ref cc first" tabindex="0">Pilot Pete<span class="ipb refb" role="tooltip"><i>First appearance · Character</i><b>Pilot Pete</b><span>Played by Carl Palmer</span><span class="ipa"><a href="https://www.imdb.com/find/?q=Carl%20Palmer&amp;s=nm" target="_blank" rel="noopener noreferrer">Carl Palmer on IMDb</a></span></span></span> count).</span></li><li><b>A Long Road</b> <span class="mut">Reach 100% completion.</span></li></ul></div></div></div><aside class="side" aria-label="Chapter 5 checklists"><div class="box rlbox"><h3>Real-life places</h3><ul><li><b>Little Cuba</b> is Little Havana<small>Guess from the name</small></li><li><b>Tequesta</b> is Miami (named after the Tequesta people of the Miami River)<small>Matched from GTADB landmarks</small></li><li><b>Port Vice City</b> is PortMiami<small>Matched from GTADB landmarks</small></li><li><b>Vice City</b> is Miami<small>Matched from GTADB landmarks</small></li><li><b>Leonida</b> is Florida<small>Matched from GTADB landmarks</small></li><li><b>Key Lento</b> is Key Largo, with bits of Islamorada<small>Matched from GTADB landmarks</small></li><li><b>Lummox County</b> is the north Georgia mountains around Blue Ridge and Tallulah Falls<small>Matched from GTADB landmarks</small></li><li><b>Lake Leonida</b> is Lake Okeechobee<small>Guess from the name</small></li><li><b>Stockyard</b> is Miami&#x27;s industrial west side<small>Matched from GTADB landmarks</small></li></ul></div><div class="box cast"><h3>New faces this chapter</h3><ul><li><b>Pilot Pete</b><small>Played by Carl Palmer</small><a href="https://www.imdb.com/find/?q=Carl%20Palmer&amp;s=nm" target="_blank" rel="noopener noreferrer">Palmer on IMDb</a></li></ul></div><div class="box end" id="w-5-end"><h3>Do these before The End of the Road</h3><p class="intro">Most side content stays open after the story (PowerPyx), so the only must-do is a save you can come back to.</p><h4 class="h-gone">Absolutely missable <small>2</small></h4><ul><li><label><input type="checkbox" data-ck="w-5-m-0"><span><span class="tt">A save before The End of the Road</span><small>The final mission</small></span></label></li><li><label><input type="checkbox" data-ck="w-5-m-1"><span><span class="tt">Endings tied to your criminal profile</span><small>Irredeemable is permanent on that save</small></span></label></li></ul><h4 class="h-rec">Recommended, not missable <small>3</small></h4><ul><li><label><input type="checkbox" data-ck="w-5-b-1"><span><span class="tt">Want every ending? Stay out of Psycho and Irredeemable (one video&#x27;s claim)</span></span></label></li><li><label><input type="checkbox" data-ck="w-5-b-2"><span><span class="tt">Collect the &#x27;95 Grotti Cheetah (Ultimate Edition)</span></span></label></li><li><label><input type="checkbox" data-ck="w-5-b-3"><span><span class="tt">Keep a clean save without cheats for trophies</span></span></label></li></ul></div><div class="box"><h3>Do not forget</h3><ul style="margin-top:12px"><li><label><input type="checkbox" data-ck="w-5-f-0"><span><span class="tt">Bank vaults keep paying: up to $205,000 each</span></span></label></li><li><label><input type="checkbox" data-ck="w-5-f-1"><span><span class="tt">100% checklist: there are far more than 100 optional tasks, so you can still finish after the story</span></span></label></li><li><label><input type="checkbox" data-ck="w-5-f-2"><span><span class="tt">Unique weapons: Detonated lists 123 of 127 so far; 29 have no known location yet</span></span></label></li></ul></div></aside></div></section></main></body></html>
